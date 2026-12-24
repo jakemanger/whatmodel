@@ -36,8 +36,8 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 (Dec '24)](deepseek-v3.md), 
 <pre>
 test               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2025 (maker)</a>   59.6%  █·●▄····▄··█ beats 2/6    medium · avg 56%        31%  sharp · at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2024 (maker)</a>   70.0%  ▁▂·▂▁▂▂▄●▅▆▁ beats 38/88  medium · avg 58%        17%  sharp · at its level · small run
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">MATH-500 (maker)</a>    94.8%  ▁▃▂▃▆▇▅●█▄▂▁ beats 58/91  very easy · avg 92%     11%  maxed out · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">AIME 2024 (maker)</a>   70.0%  ▁▁·▂▁▂▂▄●▅▅▁ beats 38/89  medium · avg 58%        17%  sharp · at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-Deep-32B/blob/4e9a4c20b6c3f9093777bfe6a98b2be508abb919/README.md#evaluation">MATH-500 (maker)</a>    94.8%  ▁▃▂▃▆▆▄●█▄▁▁ beats 59/93  very easy · avg 92%     11%  maxed out · small run
 </pre>
 
 </details>

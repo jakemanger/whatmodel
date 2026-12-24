@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄█▆●▅▃▅▂▁▁   #155 of 341     17%     11
-coding          ▁▁▁▃▆█▇●▅▄▂▁   #176 of 493    9.5%      6
-chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #121 of 417    4.9%      2
+coding          ▁▁▁▃▆██●▅▄▂▁   #178 of 494    9.5%      6
+chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #122 of 418    4.9%      2
 math            ▁▂▃▆▇▄●▅▂▁▁▁   #150 of 467     27%      4
 web search      ●▁▂▅▃█▄▃▁▁▁▁    #88 of 90*    1.9%      1
 </pre>
@@ -44,7 +44,7 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #176 of 493 · 9.5% of its score</summary>
+<details><summary>coding · #178 of 494 · 9.5% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -60,13 +60,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #121 of 417 · 4.9% of its score</summary>
+<details><summary>chat &amp; writing · #122 of 418 · 4.9% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>              1410.8  ▁▁▁▃▃▂▄▇▅●▇▁ beats 257/400  avg 1267          3.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>              1410.8  ▁▁▁▃▃▂▄▇▅●▇▁ beats 258/401  avg 1267          3.0%  blunt
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">IFEval prompt-level strict</a>   85.4%  ●██··█·█···█ beats 0/5      easy · avg 74%    1.9%  several runs
 </pre>
 
@@ -103,12 +103,12 @@ test                result  vs the others in its run  difficulty           count
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">GPQA Diamond</a>                         77.0%  █··██·●█···█ beats 3/5      hard · avg 43%           14%  sharp · at its level · several runs
 <a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Humanity's Last Exam</a>                 14.8%  ▄····▄·●·▄·▄ beats 3/5      very hard · avg 4.2%    7.0%  several runs
-<a href="https://arxiv.org/html/2508.06471v1">GPQA (subset unspecified) (maker)</a>    79.1%  ▂▁▂▂▄▃▆▃▅█●▃ beats 97/108   hard · avg 48%          4.5%  sharp · at its level · small run · seve…
+<a href="https://arxiv.org/html/2508.06471v1">GPQA (subset unspecified) (maker)</a>    79.1%  ▂▁▂▂▄▃▆▃▅█●▃ beats 97/108   hard · avg 48%          4.4%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">MMLU-Pro</a>                             81.5%  ●·▄···█·▄··▄ beats 0/5      medium · avg 57%        4.3%  several runs
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">MMLU-Redux</a>                           89.9%  █●██··█····█ beats 1/5      easy · avg 75%          2.5%  typical
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1229.2  ▁·▂▁▄▅▅●█▄▁▁ beats 36/62    avg 1045                2.3%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">ZebraLogic</a>                           90.9%  ●█··█·██···█ beats 0/5      easy · avg 77%          2.1%  maxed out
-<a href="https://arxiv.org/html/2508.06471v1">MMLU (maker)</a>                         90.0%  ▁▁▁▁▁▂▂▅█▇▅● beats 219/225  medium · avg 71%        1.6%  small run
+<a href="https://arxiv.org/html/2508.06471v1">MMLU (maker)</a>                         90.0%  ▁▁▁▁▁▂▂▅█▇▆● beats 221/227  medium · avg 71%        1.6%  small run
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">OJBench</a>                              19.0%  ●······▄▄·▄█ beats 0/5      very hard · avg 13%     1.4%  at its level
 <a href="https://huggingface.co/spaces/zai-org/RPC-Bench/blob/e9313f371c1646c5c711581490e01fcf165ebfab/data/leaderboard.json">RPC-Bench overall, text input (Z.…</a>   25.7%  ▄··▄●·▄▄█·▄▄ beats 2/8      very hard · avg 12%     1.3%  typical
 <a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">VitaBench</a>                            26.8%  █····██·●█·█ beats 3/5      very hard · avg 9.2%    1.3%  typical
@@ -129,10 +129,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="card-meituan-longcat-flash-thinking"></a><a href="https://huggingface.co/meituan-longcat/LongCat-Flash-Thinking/blob/7c9aad1e2daceaeab3a5a03deedb8e11e7a7819f/README.md">Meituan LongCat-Flash-Thinking model ca…</a>       18   41% ▇▇▇▇▇
-<a name="report-2508.06471v1"></a><a href="https://arxiv.org/html/2508.06471v1">GLM-4.5 Team (submitted / maker-reporte…</a>       16   20% ▇▇
+<a name="report-2508.06471v1"></a><a href="https://arxiv.org/html/2508.06471v1">GLM-4.5 Team (submitted / maker-reporte…</a>       16   21% ▇▇
 <a name="primeintellect-intellect3-card-eval"></a><a href="https://huggingface.co/PrimeIntellect/INTELLECT-3/blob/ff39d4a4688989f3f28868923d030c28e1b7d81c/README.md#evaluation">Prime Intellect INTELLECT-3 model card:…</a>        6   20% ▇▇
 <a name="card2-zai-org-glm-4-6"></a><a href="https://huggingface.co/zai-org/GLM-4.6/blob/be72194883d968d7923a07e2f61681ea9a2826d1/README.md">zai-org/GLM-4.6 model card (submitted /…</a>        7   11% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    3% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    3% ▇
 <a name="eqbench3-canonical-results"></a><a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 canonical leaderboard results</a>        1    2% ▇
 <a name="zai-rpc-bench-leaderboard"></a><a href="https://huggingface.co/spaces/zai-org/RPC-Bench/blob/e9313f371c1646c5c711581490e01fcf165ebfab/data/leaderboard.json">RPC-Bench leaderboard (submitted / make…</a>        1    1% ▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-11-03/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        1    1% ▇

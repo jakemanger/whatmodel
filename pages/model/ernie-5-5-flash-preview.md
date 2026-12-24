@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      6
-coding       ▁▁▁▃▆█▇▆▅●▂▁      #47 of 508*     98%      2
+coding       ▁▁▁▃▆██▇▅●▂▁      #48 of 509*     98%      2
 web search                  not ranked yet       —      1
 </pre>
 
@@ -27,21 +27,21 @@ web search                  not ranked yet       —      1
 test                             result  vs the others in its run  difficulty            counts  why
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">BrowseComp (maker)</a>                87.4%  ▁·▃▁▂▄██▄▄●▄ beats 53/59  very hard · avg 12%        —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁···▁··▁▁▅▆● beats 33/52                             —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Terminal-Bench 4.0 (maker)</a>        46.5%  ▁·▁▁·▁▄▆▅█●▃ beats 37/50  very hard · avg 0.6%       —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">MCP-Atlas (public set) (maker)</a>    84.6%  ▁·▁▂▁·▂▁█▄▅● beats 44/44  hard · avg 33%             —  not counted yet: no other model in the …
-<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Toolathlon-Verified (maker)</a>       75.0%  ▁·▁▁▄▃··▁▃●▇ beats 14/21  hard · avg 24%             —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Terminal-Bench 4.0 (maker)</a>        46.5%  ▁·▁▁·▁▃▅▅█●▃ beats 38/51  very hard · avg 0.6%       —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">MCP-Atlas (public set) (maker)</a>    84.6%  ▁·▁▂·▁▂█▆▄●▁ beats 44/47  hard · avg 33%             —  not counted yet: no other model in the …
+<a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">Toolathlon-Verified (maker)</a>       75.0%  ▁·▁▁▃▂··▁▂●▇ beats 14/23  hard · avg 24%             —  not counted yet: no other model in the …
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">APEX-Agents (pass@1) (maker)</a>      64.2%  ▅··▃▃█▃·▃·●▃ beats 9/11   very hard · avg 2.2%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>coding · #47 of 508 · 98% of its score</summary>
+<details><summary>coding · #48 of 509 · 98% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1616.8  ▁▂▃▅▅▆▆●▅▃▁▁ beats 111/155  avg 1002       98%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>        1617.0  ▁▂▃▄▅▆▆●▅▃▁▁ beats 111/156  avg 1002       98%  sharp
 <a href="https://ernie.baidu.com/release/ernie-5-5-flash-preview/">DeepSWE v1.1 (resolved) (maker)</a>   71.2%  ▁···▁··▁▁▅▆● beats 33/52                     —  not counted yet: no other model in the …
 </pre>
 
@@ -73,7 +73,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             2% ▇
 weighted average                        = 74.0
 </pre>

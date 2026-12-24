@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁●▄█▆▆▅▃▅▂▁▁   #331 of 341*    5.2%      1
-chat &amp; writing  ▁▁▁●▅▄▆█▆█▇▁   #376 of 417*    9.3%      2
+chat &amp; writing  ▁▁▁●▅▄▆█▆▇▇▁   #377 of 418*    9.3%      2
 math            █··········●       #1 of 2*     18%      1
 </pre>
 
@@ -32,7 +32,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #376 of 417 · 9.3% of its score</summary>
+<details><summary>chat &amp; writing · #377 of 418 · 9.3% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K</a>   26.8%  ▂▂▂▁▃●▄▆▇█▇▄ beats 56/217  easy · avg 83%     18%  sharp · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K</a>   26.8%  ▂▂▂▁▃●▄▆▇█▇▄ beats 56/218  easy · avg 83%     18%  sharp · small run
 </pre>
 
 </details>

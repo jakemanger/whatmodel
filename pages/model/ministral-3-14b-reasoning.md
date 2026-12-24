@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #286 of 341*    3.0%      2
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #271 of 493     10%      2
-chat &amp; writing  ▁▁▁▄▅●▆█▆█▇▁   #324 of 417*    0.8%      1
+agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #287 of 341*    3.0%      2
+coding          ▁▁▁▃▆█●▇▅▄▂▁    #273 of 494     10%      2
+chat &amp; writing  ▁▁▁▄▅●▆█▆▇▇▁   #325 of 418*    0.8%      1
 math            █·····█····●        #1 of 3     27%      2
 </pre>
 
-<details><summary>agent tasks · #286 of 341 · 3.0% of its score</summary>
+<details><summary>agent tasks · #287 of 341 · 3.0% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #271 of 493 · 10% of its score</summary>
+<details><summary>coding · #273 of 494 · 10% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [InternLM2.5 20B Chat](internlm2-5-20b-chat.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #324 of 417 · 0.8% of its score</summary>
+<details><summary>chat &amp; writing · #325 of 418 · 0.8% of its score</summary>
 
 Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                              result  vs the others in its run   difficulty 
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2025 (maker)</a>   85.0%  ▁·▁▁▂▃▅▇█●▃▂ beats 103/144  easy · avg 69%     15%  sharp · small run · several runs
-<a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2024 (maker)</a>   89.8%  ▁▂·▂▁▂▂▄█▅●▁ beats 74/88    easy · avg 77%     12%  sharp · small run · several runs
+<a href="https://huggingface.co/mistralai/Ministral-3-8B-Reasoning-2512/blob/81eaece1948f3875421d9a45bc55487d10e2d894/README.md">AIME 2024 (maker)</a>   89.8%  ▁▁·▂▁▂▂▄█▅●▁ beats 75/89    easy · avg 77%     12%  sharp · small run · several runs
 </pre>
 
 </details>
@@ -76,7 +76,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   48.1%  ▂▃▅▂▆▃●▅█▅▃▆ beats 13/34    medium · avg 42%    7.0%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   93.2%  ▂·▂▂·▂·▃▃·●▃ beats 10/14    easy · avg 81%      4.5%  typical
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), val…</a>   86.9%  ▂··▂▂·▂▆▆█·● beats 14/15    medium · avg 65%    3.1%  at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           84.4%  ▁▁▂▁▂▄●▅▆▇█▄ beats 20/71    easy · avg 78%      3.0%  typical
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">MMLU-Redux</a>                           84.4%  ▁▁▂▁▂▄●▆▆▇█▄ beats 20/72    easy · avg 78%      2.9%  typical
 <a href="https://arxiv.org/html/2606.08071v1">SurgiQ surgical MCQ (zero-shot, l…</a>   63.5%  ▂···▂▂·▃▂▃█● beats 13/17    medium · avg 53%    2.0%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Thinking/blob/a7311550557e93cc706ab5dd3d879c1a11703ab4/README.md">GSM-Plus</a>                             86.5%  ▁··▃▁▁·▃▁●█▁ beats 9/17     easy · avg 84%      1.4%  blunt
 </pre>

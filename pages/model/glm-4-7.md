@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█▆▆●▃▅▂▁▁   #125 of 341     34%     11
-coding          ▁▁▁▃▆█▇▆●▄▂▁   #105 of 493     19%      4
-chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #78 of 417*    3.7%      1
+agent tasks     ▁▁▄█▆▆●▃▅▂▁▁   #126 of 341     34%     11
+coding          ▁▁▁▃▆██▇●▄▂▁   #108 of 494     19%      4
+chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #77 of 418*    3.7%      1
 math            ▁▂▃▆▇▄█●▂▁▁▁    #97 of 467     15%      7
 web search      ▁▁▂●▃█▄▃▁▁▁▁     #78 of 90     10%      4
 </pre>
 
-<details><summary>agent tasks · #125 of 341 · 34% of its score</summary>
+<details><summary>agent tasks · #126 of 341 · 34% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Hy3 preview (295B-A21B)](hy3-preview.md) here, though they rank lower overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Nova 2 Pro (Preview)](nova-2-pro.md), [Mistral Medium 3.5 (128B)](mistral-medium-3-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
@@ -44,13 +44,13 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #105 of 493 · 19% of its score</summary>
+<details><summary>coding · #108 of 494 · 19% of its score</summary>
 
-Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
+Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o4-mini](o4-mini.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1435.7  ▁▂▃▅▅●▆█▅▃▁▁ beats 56/155   avg 1002            8.4%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1435.7  ▁▂▃▄▅●▆█▅▃▁▁ beats 56/156   avg 1002            8.3%  sharp
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">SWE-bench Verified (maker)</a>           73.8%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 108/152  hard · avg 27%      5.1%  sharp · at its level · small run · seve…
 <a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">SWE-bench Multilingual (maker)</a>       66.7%  ▁··▂▁▃●█▃▂▁▁ beats 30/70    hard · avg 29%      3.4%  at its level · small run · several runs
 <a href="https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md">LiveCodeBench v6 (window unspecif…</a>   84.9%  ▂▂▄▃▆▇▆▇▇●▅▅ beats 60/78    medium · avg 50%    1.8%  small run
@@ -58,13 +58,13 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #78 of 417 · 3.7% of its score</summary>
+<details><summary>chat &amp; writing · #77 of 418 · 3.7% of its score</summary>
 
-Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [Gemma 4 31B](gemma-4-31b.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank lower overall.
+Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [Gemma 4 31B](gemma-4-31b.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1441.5  ▁▁▁▃▃▂▄▇▅●▇▁ beats 309/400  avg 1267      3.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1441.4  ▁▁▁▃▃▂▄▇▅●▇▁ beats 308/401  avg 1267      3.7%  blunt
 </pre>
 
 </details>
@@ -105,17 +105,17 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         83.3%  ▁▁▁▁▂▃▅▄▄●█▃ beats 139/242  hard · avg 40%           13%  sharp · several runs
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 93/180   very hard · avg 5.7%    4.1%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                21.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 93/180   very hard · avg 5.7%    4.2%  sharp · noisy
 <a href="https://arxiv.org/html/2602.15763v2">Humanity's Last Exam (maker)</a>         24.8%  ▁▁▁▄▆▇●█▆▂▂▁ beats 65/122   very hard · avg 5.0%    3.8%  small run · several runs
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   62.0%  ▂▃▅▂▆▃█▅█▅▃● beats 31/34    medium · avg 42%        3.5%  blunt · at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1271.3  ▁·▂▁▄▅▅▃●▄▁▁ beats 39/62    avg 1045                2.8%  typical
 <a href="https://huggingface.co/spaces/zai-org/RPC-Bench/blob/e9313f371c1646c5c711581490e01fcf165ebfab/data/leaderboard.json">RPC-Bench overall, text input (Z.…</a>   28.8%  ▄··▄▄·●▄█·▄▄ beats 3/8      very hard · avg 12%     1.7%  at its level
 <a href="https://arxiv.org/html/2602.15763v2">LongBench v2 (maker)</a>                 59.1%  ▂·▁·▂▂▂▃▃▄●▅ beats 25/38    very hard · avg 36%     1.7%  at its level · small run
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">ResearchRubrics</a>                      62.0%  ███··██·●··█ beats 5/6      hard · avg 35%          1.7%  at its level
-<a href="https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md">MMLU-Pro (maker)</a>                     84.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 175/203  medium · avg 57%        1.6%  small run
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    32.2%  ▁▃▂▂●█▄▄▄·▁▁ beats 34/114   very hard · avg 6.6%    1.5%  at its level · noisy
+<a href="https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md">MMLU-Pro (maker)</a>                     84.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 177/205  medium · avg 57%        1.6%  small run
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    32.2%  ▁▃▂▂●█▄▄▄·▁▁ beats 34/114   very hard · avg 6.5%    1.5%  at its level · noisy
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">GAIA (no-file subset)</a>                61.9%  ●▃····█▃···▃ beats 0/6      medium · avg 51%        0.8%  typical
-<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">CyberGym (maker)</a>                     23.5%  ●··▂··▂██·▄▂ beats 0/13     hard · avg 22%          0.7%  at its level · small run
+<a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">CyberGym (maker)</a>                     23.5%  ●··▂··▂██·▆▂ beats 0/14     hard · avg 22%          0.7%  at its level · small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   88.3%  ▁▂▁▂●█▂▃▃▃▁▁ beats 30/100   very easy · avg 90%     0.0%  blunt
 </pre>
 
@@ -131,7 +131,7 @@ source                                    results  share of the score
 <a name="report-2602.15763v2"></a><a href="https://arxiv.org/html/2602.15763v2">GLM-5 Team (submitted / maker-reported)</a>        10   18% ▇▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        4   14% ▇▇
 <a name="card2-zai-org-glm-5"></a><a href="https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md">zai-org/GLM-5 model card (submitted / m…</a>        8   14% ▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   12% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   12% ▇
 <a name="paper-2605.01417v1"></a><a href="https://arxiv.org/html/2605.01417v1">Medmarks: A Comprehensive Open-Source L…</a>        1    3% ▇
 <a name="eqbench3-canonical-results"></a><a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 canonical leaderboard results</a>        1    3% ▇
 <a name="card2-stepfun-ai-step-3-5-flash"></a><a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">stepfun-ai/Step-3.5-Flash model card</a>            2    2% ▇

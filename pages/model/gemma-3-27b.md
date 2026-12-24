@@ -17,10 +17,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄●▆▆▅▃▅▂▁▁   #276 of 341    6.3%      7
-coding              ▁▁▁▃▆●▇▆▅▄▂▁   #322 of 493     14%     11
-chat &amp; writing      ▁▁▁▄▅▄▆█●█▇▁   #167 of 417    6.6%      6
+coding              ▁▁▁▃▆●█▇▅▄▂▁   #323 of 494     14%     11
+chat &amp; writing      ▁▁▁▄▅▄▆█●▇▇▁   #168 of 418    6.6%      6
 math                ▁▂▃▆▇●█▅▂▁▁▁   #237 of 467     15%      8
-vision &amp; documents  ▁▁▂▂▁▂●▂▅▇█▄   #123 of 164     10%     14
+vision &amp; documents  ▁▁▂▂▂●▂▄▆█▃▁   #128 of 169     10%     14
 </pre>
 
 <details><summary>agent tasks · #276 of 341 · 6.3% of its score</summary>
@@ -32,7 +32,7 @@ test                             result  vs the others in its run   difficulty  
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – airline (maker)</a>            39.0%  ▃·●··▃·····█ beats 1/5     medium · avg 44%        1.3%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">τ²-bench Telecom (maker)</a>           3.1%  ●····█··▄·▄▄ beats 0/5     hard · avg 15%          1.2%  sharp · noisy
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Terminal-Bench Hard (maker)</a>        4.0%  █●··█·█·█··█ beats 1/5     very hard · avg 5.3%    1.1%  sharp · too hard for it
-<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   29.5%  ▁▁▁▂█●▅▅▆▂▂▂ beats 29/77   hard · avg 32%          1.1%  at its level
+<a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">BFCL V4 (December 2025 archive)</a>   29.5%  ▁▁▁▂█●▅▅▆▂▂▂ beats 29/77   hard · avg 32%          1.0%  at its level
 <a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">τ²-bench aggregate (maker)</a>        16.2%  ●·▄··▄····█▄ beats 0/5     medium · avg 37%        0.8%  at its level
 <a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-06-14/score/data_overall.csv">BFCL v3</a>                           59.1%  ▁▁▁▁▁▃▅█●▄▁▁ beats 80/114  medium · avg 52%        0.5%  blunt · at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – retail (maker)</a>              6.6%  ●····▄··▄·▄█ beats 0/5     medium · avg 43%        0.4%  at its level · noisy
@@ -40,7 +40,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #322 of 493 · 14% of its score</summary>
+<details><summary>coding · #323 of 494 · 14% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -53,7 +53,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   43.0%  ▄··█·●··▄█·▄ beats 3/7      hard · avg 35%          1.3%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>   29.7%  ▁···▁▁●█▇▃▄▁ beats 5/39     hard · avg 24%          1.2%  at its level
 <a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results.csv">WebApp1K-React pass@1 (onekq-ai)</a>     65.5%  ▃▁▁█▁▄●▃▄▇▁▄ beats 15/31    medium · avg 43%        1.1%  sharp · at its level · noisy
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         74.4%  ▁▁▁▃▅█▆▆●▁▂▁ beats 83/93    easy · avg 72%          1.1%  typical
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         74.4%  ▁▁▁▃▅█▆▆●▂▂▁ beats 83/94    easy · avg 72%          1.1%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">SciCode (maker)</a>                      21.0%  ●▄·······▄▄▄ beats 0/5      hard · avg 22%          0.8%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">LiveCodeBench v6 (Feb–May 2025) (…</a>   29.1%  ●··▄·▄···▄·█ beats 0/5      medium · avg 45%        0.7%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>               54.4%  ▂·······▂▂█● beats 8/11     medium · avg 44%        0.4%  at its level
@@ -61,13 +61,13 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #167 of 417 · 6.6% of its score</summary>
+<details><summary>chat &amp; writing · #168 of 418 · 6.6% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [Nemotron 3 Super 120B-A12B](nemotron-3-super-120b-a12b.md), [MiniMax-M2](minimax-m2.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1365.4  ▁▁▁▃▃▂▄▇●█▇▁ beats 210/400  avg 1267               2.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1365.5  ▁▁▁▃▃▂▄▇●█▇▁ beats 210/401  avg 1267               2.0%  blunt
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   15.0%  ▂·▃●▅·▃█▆▂▂▂ beats 5/22     very hard · avg 14%    1.8%  sharp
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>       63.4%  ▃▃·▁▁█▇▅·●·▁ beats 21/22    medium · avg 42%       1.6%  sharp · at its level
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   69.9%  ▆▂▂▆▂▂▃█●▃·▂ beats 19/22    hard · avg 21%         0.5%  sharp · at its level · noisy
@@ -95,14 +95,14 @@ test                          result  vs the others in its run   difficulty     
 
 </details>
 
-<details><summary>vision &amp; documents · #123 of 164 · 10% of its score</summary>
+<details><summary>vision &amp; documents · #128 of 169 · 10% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1160.2  ▁▁▂▂▂▂▃●▅▆██ beats 54/160  avg 1070               1.5%  blunt
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MMMU Pro (maker)</a>                     49.7%  █●·█····█·██ beats 1/5     medium · avg 50%       1.4%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1160.0  ▁▁▂▂▁▂●▃▅█▄▁ beats 54/167  avg 1071               1.4%  blunt
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   43.0%  ▄··█·●··▄█·▄ beats 3/7     hard · avg 35%         1.3%  at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">InfographicVQA (maker)</a>               70.6%  ▄●·······█·▄ beats 2/5     easy · avg 72%         1.2%  typical
 <a href="https://arxiv.org/html/2607.02770v1#S2.T6">MATH-Vision (maker)</a>                  46.0%  ●█·█·····███ beats 0/5     medium · avg 55%       1.1%  at its level
@@ -123,10 +123,10 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         47.7%  ▁▁▁▁▂▃●▄▄▇█▃ beats 61/242   hard · avg 40%          6.4%  sharp · at its level · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         47.7%  ▁▁▁▁▂▃●▄▄▇█▃ beats 61/242   hard · avg 40%          6.5%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2501.00656v3">MMLU</a>                                 81.8%  ▁▂·▁·▁▁█·▃●▅ beats 16/22    easy · avg 77%          5.0%  at its level · several runs
 <a href="https://arxiv.org/html/2501.00656v3">BIG-Bench Hard</a>                       83.7%  ▁▄·▁▁·▅█·▄●▁ beats 20/22    medium · avg 74%        4.8%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4610  ▁▄▃▃●▄█▃▅▁▁▁ beats 12/30    avg 0.427               4.4%  sharp
+<a href="https://arxiv.org/html/2605.01417v1">Medmarks-V mean win rate (19 veri…</a>  0.4610  ▁▄▃▃●▄█▃▅▁▁▁ beats 12/30    avg 0.427               4.3%  sharp
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   46.1%  ▂▃▅▂▆●█▅█▅▃▆ beats 11/34    medium · avg 42%        2.0%  blunt · at its level
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">MMLU-Pro (maker)</a>                     67.6%  ▄··●···▄··▄▄ beats 1/5      medium · avg 62%        1.9%  at its level
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   84.5%  ▁▁●▁█▄▃▃▆▂▂▂ beats 4/49     easy · avg 78%          1.7%  at its level
@@ -175,8 +175,8 @@ source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">Epoch AI</a>                                        4   10% ▇
 <a name="paper-2605.01417v1"></a><a href="https://arxiv.org/html/2605.01417v1">Medmarks: A Comprehensive Open-Source L…</a>        2    6% ▇
 <a name="report-2503.19786v1"></a><a href="https://arxiv.org/html/2503.19786v1">Gemma Team (submitted / maker-reported)</a>         5    3% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    3% ▇
 <a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    3% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    3% ▇
 <a name="aider-polyglot-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot benchmark runs</a>                   1    3% ▇
 <a name="webapp1k-leaderboard"></a><a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K models leaderboard</a>                     2    2% ▇
 <a name="arena-hard-auto-readme-v2"></a><a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard-Auto v2.0-Preview leaderboard</a>        2    2% ▇
@@ -202,7 +202,7 @@ prior: pull toward the middle                        0% ▇
 weighted average                                   = 52.4
 </pre>
 
-<sub>Licences: Gemma Team ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Google DeepMind Gemma 3 270M IT model card ([CC-BY-4.0](../../licenses/cards-final-NOTICE.txt)) · 2 OLMo 2 Furious ([CC BY 4.0](../../licenses/paper-2501.00656v3-CC-BY-4.0.txt)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks ([CC BY 4.0](../../licenses/paper-2605.01417v1-CC-BY-4.0.txt)) · Gemma Team ([CC BY 4.0](../../licenses/report-2503.19786v1.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Roblox LLM Leaderboard ([MIT](../../licenses/roblox-llm-leaderboard-MIT.txt)) · Aider polyglot benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · WebApp1K models leaderboard ([MIT](../../licenses/webapp1k-leaderboard-MIT.txt)) · Arena-Hard-Auto v2.0-Preview leaderboard ([Apache-2.0](../../licenses/arena-hard-auto-Apache-2.0.txt)) · MIMIC Clinical Decision Making leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Korean Canonical Legal Benchmark: Toward Knowledge-Independent Evaluation of LLMs’ Legal Reasoning Capabilities ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt)) · SpeakLeash CPTUB ([MIT](../../licenses/hf-leaderboard-spaces-MIT.txt)) · Reassessing High-Performing LLMs on Polish Medical Exams: True Competence or Bias-Driven Performance? ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · EQ-Bench 3 canonical leaderboard results ([MIT](../../licenses/eqbench3-MIT.txt)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt)) · Inception Arabic/Hindi leaderboards ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · allenai/Olmo-3.1-32B-Think model card ([Apache-2.0](../../licenses/allenai--Olmo-3.1-32B-Think.txt)) · google/gemma-4-31B-it model card ([Apache-2.0](../../licenses/google--gemma-4-31B-it.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · LongSocialBench: Do Long-Context LLMs Understand Online Discussion Threads? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · VMMU: A Vietnamese Multitask Multimodal Understanding and Reasoning Benchmark ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · TranslateGemma Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>
+<sub>Licences: Gemma Team ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Google DeepMind Gemma 3 270M IT model card ([CC-BY-4.0](../../licenses/cards-final-NOTICE.txt)) · 2 OLMo 2 Furious ([CC BY 4.0](../../licenses/paper-2501.00656v3-CC-BY-4.0.txt)) · Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks ([CC BY 4.0](../../licenses/paper-2605.01417v1-CC-BY-4.0.txt)) · Gemma Team ([CC BY 4.0](../../licenses/report-2503.19786v1.txt)) · Roblox LLM Leaderboard ([MIT](../../licenses/roblox-llm-leaderboard-MIT.txt)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Aider polyglot benchmark runs ([Apache-2.0](../../licenses/aider-polyglot-runs-Apache-2.0.txt)) · WebApp1K models leaderboard ([MIT](../../licenses/webapp1k-leaderboard-MIT.txt)) · Arena-Hard-Auto v2.0-Preview leaderboard ([Apache-2.0](../../licenses/arena-hard-auto-Apache-2.0.txt)) · MIMIC Clinical Decision Making leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · Korean Canonical Legal Benchmark: Toward Knowledge-Independent Evaluation of LLMs’ Legal Reasoning Capabilities ([CC BY 4.0](../../licenses/cards-final-NOTICE.txt)) · SpeakLeash CPTUB ([MIT](../../licenses/hf-leaderboard-spaces-MIT.txt)) · Reassessing High-Performing LLMs on Polish Medical Exams: True Competence or Bias-Driven Performance? ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · Berkeley Function Calling Leaderboard result archive ([Apache-2.0](../../licenses/bfcl-result-archive-v4-Apache-2.0.txt)) · EQ-Bench 3 canonical leaderboard results ([MIT](../../licenses/eqbench3-MIT.txt)) · BRIDGE Medical Leaderboard ([MIT](../../licenses/bridge-medical-leaderboard-MIT.txt)) · Inception Arabic/Hindi leaderboards ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · VisEditBench: Can Vision-Language Models Edit Visualization Code from Multimodal Feedback? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Persian LLM Leaderboard v2 ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · allenai/Olmo-3.1-32B-Think model card ([Apache-2.0](../../licenses/allenai--Olmo-3.1-32B-Think.txt)) · google/gemma-4-31B-it model card ([Apache-2.0](../../licenses/google--gemma-4-31B-it.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE)) · LongSocialBench: Do Long-Context LLMs Understand Online Discussion Threads? ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Open Portuguese LLM Leaderboard ([Apache-2.0](../../licenses/hf-leaderboard-spaces-Apache-2.0.txt)) · VMMU: A Vietnamese Multitask Multimodal Understanding and Reasoning Benchmark ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · TranslateGemma Technical Report ([CC BY 4.0](http://creativecommons.org/licenses/by/4.0/)) · Vectara hallucination leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0))</sub>
 
 ## How to run it
 

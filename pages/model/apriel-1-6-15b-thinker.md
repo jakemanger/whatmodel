@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄●▆▆▅▃▅▂▁▁    #234 of 341     32%      3
-coding              ▁▁▁▃▆█●▆▅▄▂▁   #218 of 493*     59%      2
-vision &amp; documents  ▁▁▂▂▁▂▄●▅▇█▄   #106 of 164*     13%      2
+coding              ▁▁▁▃▆█●▇▅▄▂▁   #219 of 494*     59%      2
+vision &amp; documents  ▁▁▂▂▂▃●▄▆█▃▁   #111 of 169*     13%      2
 </pre>
 
 <details><summary>agent tasks · #234 of 341 · 32% of its score</summary>
@@ -29,24 +29,24 @@ Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 (
 test                        result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Retail (maker)</a>      66.7%  █▄··●··▄·▄·▄ beats 3/6    medium · avg 38%        13%  at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>   23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%     10%  sharp · at its level
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline (maker)</a>     58.0%  ▄▄······▄●▄▄ beats 4/6    hard · avg 30%         9.5%  at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">τ²-bench Airline (maker)</a>     58.0%  ▄▄······▄●▄▄ beats 4/6    hard · avg 30%         9.4%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #218 of 493 · 59% of its score</summary>
+<details><summary>coding · #219 of 494 · 59% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   37.7%  ●▄····▄··█·▄ beats 0/6    very hard · avg 8.9%     50%  sharp · at its level
+<a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">Aider polyglot (225 exercises, tw…</a>   37.7%  ●▄····▄··█·▄ beats 0/6    very hard · avg 8.8%     50%  sharp · at its level
 <a href="https://huggingface.co/ServiceNow-AI/Apriel-1.6-15b-Thinker/blob/5810d5f1723032300131e677450d7f95a15a05e7/README.md">SWE-bench Verified (maker)</a>           23.0%  ●·█▄·······█ beats 1/6    very hard · avg 11%      10%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #106 of 164 · 13% of its score</summary>
+<details><summary>vision &amp; documents · #111 of 169 · 13% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank lower overall.
 

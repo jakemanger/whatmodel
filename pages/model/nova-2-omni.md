@@ -6,7 +6,7 @@
 
 Amazon · released 2025-11 · closed weights
 
-**score 64.7** ±6.4 · #169 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 64.8** ±6.4 · #168 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                   results  share of the score
 <a name="amazon-tau2-verified"></a><a href="https://github.com/amazon-agi/tau2-bench-verified/blob/864350a8971a8f8ee9e7b8472e2edc380a806b0c/README.md">Amazon AGI (submitted / maker-reported)</a>        1   82% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                      18% ▇▇
-weighted average                                  = 64.7
+weighted average                                  = 64.8
 </pre>
 
 <sub>Licences: Amazon AGI ([MIT](../../licenses/tau2-verified-MIT.txt))</sub>

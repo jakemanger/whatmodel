@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 4.44B params · apache-2.0
 
-**score 55.0** ±0.7 · #295 of 772 · from 27 benchmark results across 3 sources
+**score 55.0** ±0.7 · #296 of 772 · from 27 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,10 +17,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #207 of 341*    2.1%      1
-coding              ▁▁▁▃▆●▇▆▅▄▂▁   #300 of 493*    4.0%      1
-chat &amp; writing      ▁▁▁▄▅▄▆●▆█▇▁   #222 of 417*    2.8%      1
+coding              ▁▁▁▃▆●█▇▅▄▂▁   #305 of 494*    4.0%      1
+chat &amp; writing      ▁▁▁▄▅▄▆●▆▇▇▁   #223 of 418*    2.8%      1
 math                ▁▂▃▆▇▄●▅▂▁▁▁   #185 of 467*     10%      2
-vision &amp; documents  ▁▁▂▂▁▂●▂▅▇█▄    #119 of 164     51%     15
+vision &amp; documents  ▁▁▂▂▂●▂▄▆█▃▁    #124 of 169     51%     15
 </pre>
 
 <details><summary>agent tasks · #207 of 341 · 2.1% of its score</summary>
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #300 of 493 · 4.0% of its score</summary>
+<details><summary>coding · #305 of 494 · 4.0% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Mistral NeMo Instruct (2407)](mistral-nemo-instruct-2407.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md) here, though they rank lower overall.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #222 of 417 · 2.8% of its score</summary>
+<details><summary>chat &amp; writing · #223 of 418 · 2.8% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
@@ -68,7 +68,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #119 of 164 · 51% of its score</summary>
+<details><summary>vision &amp; documents · #124 of 169 · 51% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md) here, though they rank higher overall. Trails [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank lower overall.
 
@@ -98,7 +98,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">GPQA (subset unspecified) (maker)</a>    64.1%  ▂····▂·▂▂●▆█ beats 7/14   hard · avg 51%      8.6%  sharp · at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Pro (maker)</a>                     73.6%  ▄·▄·▄▄▄▄●▄██ beats 6/12   medium · avg 64%    7.0%  at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Pro (maker)</a>                     73.6%  ▄·▄·▄▄▄▄●▄██ beats 6/12   medium · avg 64%    7.1%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">MMLU-Redux (maker)</a>                   86.0%  ▃··▃·▃·●▃▅▃▅ beats 5/11   easy · avg 80%      5.2%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=24">SuperGPQA (maker)</a>                    46.8%  ▄··▄·▄▄▄●▄██ beats 5/11   medium · avg 39%    4.0%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 52.0%  ▃··▃▅▃●▃▃▃·█ beats 5/11   medium · avg 44%    3.0%  at its level

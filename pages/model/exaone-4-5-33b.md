@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others            rank  counts  tests
 agent tasks         ▁▁▄█▆●▅▃▅▂▁▁     #143 of 341*     14%      1
-chat &amp; writing      ▁▁▁▄▅▄▆█●█▇▁     #159 of 417*    4.6%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█●▇▇▁     #160 of 418*    4.6%      1
 math                ▁▂▃▆▇▄●▅▂▁▁▁     #113 of 467*     21%      1
 vision &amp; documents                 not ranked yet       —      3
 </pre>
@@ -33,7 +33,7 @@ test                      result  vs the others in its run  difficulty      coun
 
 </details>
 
-<details><summary>chat &amp; writing · #159 of 417 · 4.6% of its score</summary>
+<details><summary>chat &amp; writing · #160 of 418 · 4.6% of its score</summary>
 
 Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -72,7 +72,7 @@ test                                result  vs the others in its run   difficult
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">GPQA Diamond (maker)</a>                 80.5%  █···▄▄···▄·● beats 6/6      medium · avg 53%        28%  sharp
 <a href="https://arxiv.org/html/2609.05395v1">KOPA-Bench (pass@1) (maker)</a>          25.9%  ▄·█··●··█▄·█ beats 3/8      very hard · avg 15%     13%  at its level
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">MMLU-Pro (maker)</a>                     83.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 164/203  medium · avg 64%        13%  typical
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B/blob/570aa4b15a4f45ba1133072b45f50198f6e3b4fd/README.md#evaluation-results">MMLU-Pro (maker)</a>                     83.3%  ▁▁·▁▁▁▃▂▄▅●▁ beats 166/205  medium · avg 64%        13%  typical
 <a href="https://arxiv.org/html/2609.05395v1">BFCL multi-turn (version not stat…</a>   53.0%  ▄▄···▄·▄●▄▄▄ beats 5/8      hard · avg 28%         6.4%  at its level
 </pre>
 

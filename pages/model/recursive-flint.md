@@ -27,7 +27,7 @@ math            ▁▂▃▆▇▄●▅▂▁▁▁     #142 of 467*     28%   
 <pre>
 test                        result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">SWE-bench Verified (maker)</a>   74.2%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 109/152  hard · avg 20%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Terminal-Bench 2.1 (maker)</a>   54.9%  ▁·▁·▁▁▄▃●█▇█ beats 29/85    very hard · avg 8.2%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">Terminal-Bench 2.1 (maker)</a>   54.9%  ▁·▁·▁▁▄▃●▇▆█ beats 29/87    very hard · avg 8.2%       —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -53,7 +53,7 @@ test                                result  vs the others in its run    difficul
 
 <details><summary>math · #142 of 467 · 28% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [gpt-oss-120b](gpt-oss-120b.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -67,8 +67,8 @@ test                      result  vs the others in its run    difficulty        
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         74.0%  ▁▁▁▁▂▃▅▄●▇█▃ beats 112/242  hard · avg 40%           54%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          9.0%  ●·▃██▆▄▂▁▁▁▁ beats 0/103    very hard · avg 9.3%    8.4%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                     6.9%  ●▃▂▂▆█▄▄▄·▁▁ beats 1/114    very hard · avg 6.6%    8.3%  noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                     6.9%  ●▃▂▂▆█▄▄▄·▁▁ beats 1/114    very hard · avg 6.5%    8.3%  noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>          9.0%  ●·▃██▆▄▂▁▁▁▁ beats 0/103    very hard · avg 9.3%    8.3%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/RecursiveSI/flint/blob/2a247be0c0aec895ccb0ac7ca92229ec6df37288/README.md">IFBench (aggregation unspecified)…</a>   89.2%  ▅▃▁▄▄▁▃▅█▇▁● beats 94/94    medium · avg 45%           —  not counted yet: no other model in the …
 </pre>
 

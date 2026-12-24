@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▆▆█▆▇▆▁   #424 of 488*     98%      1
+chat &amp; writing  ▁▁▁▄●▆▆█▅▆▆▁   #425 of 489*     98%      1
 </pre>
 
-<details><summary>chat &amp; writing · #424 of 488 · 98% of its score</summary>
+<details><summary>chat &amp; writing · #425 of 489 · 98% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 

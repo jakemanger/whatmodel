@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁●█▆▆▅▃▅▂▁▁   #305 of 341*    2.6%      2
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #253 of 493     18%      7
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁    #290 of 417     11%      4
+coding          ▁▁▁▃▆█●▇▅▄▂▁    #254 of 494     18%      7
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁    #291 of 418     11%      4
 math            ▁▂▃▆●▄█▅▂▁▁▁    #265 of 467     16%      5
 </pre>
 
@@ -34,13 +34,13 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #253 of 493 · 18% of its score</summary>
+<details><summary>coding · #254 of 494 · 18% of its score</summary>
 
 Beats [Qwen3.5 4B](qwen3-5-4b.md), [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://arxiv.org/html/2412.08905v1">HumanEval+ (maker)</a>                   82.8%  ▁·▁▁▂▃▄▄█●▄▃ beats 119/149  easy · avg 79%       11%  sharp · several runs
+<a href="https://arxiv.org/html/2412.08905v1">HumanEval+ (maker)</a>                   82.8%  ▁·▁▁▂▃▄▄█●▄▃ beats 120/151  easy · avg 79%       11%  sharp · several runs
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">HumanEval (maker)</a>                    82.6%  ▁▁▁▁▂▂▆▆█●▂▁ beats 188/210  easy · avg 73%      2.1%  sharp · small run
 <a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: change localisation…</a>   44.8%  █▂▁▁▂▂▂▃▅▅●▇ beats 34/47    medium · avg 35%    1.5%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2412.08905v1">HumanEval (simple-evals) (maker)</a>     82.6%  ▂●▆█▅▃··▂··▂ beats 3/19     easy · avg 77%      1.2%  typical
@@ -51,16 +51,16 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>chat &amp; writing · #290 of 417 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #291 of 418 · 11% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2 1.2B](lfm2-1-2b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2412.08905v1">Arena-Hard (version/judge unspeci…</a>   75.4%  ▃▃▂▅▃▆▅█●▅▂▃ beats 23/30   medium · avg 61%    5.8%  at its level · several runs
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1256.3  ▁▁▁▃▃▂●▇▅█▇▁ beats 94/400  avg 1267            3.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1256.4  ▁▁▁▃▃▂●▇▅█▇▁ beats 94/401  avg 1267            3.3%  blunt
 <a href="https://arxiv.org/html/2412.08905v1">IFEval (aggregation unspecified) …</a>   63.0%  ▁▂▄●▂▅▆██▅▂▁ beats 27/153  easy · avg 75%      1.3%  several runs
-<a href="https://huggingface.co/microsoft/Phi-4-reasoning/blob/1de18ec97600877ce63dbf60c73b998da99f0195/README.md">IFEval strict (prompt/instruction…</a>   62.3%  ●·········██ beats 0/2     easy · avg 69%      0.8%  at its level · small run
+<a href="https://huggingface.co/microsoft/Phi-4-reasoning/blob/1de18ec97600877ce63dbf60c73b998da99f0195/README.md">IFEval strict (prompt/instruction…</a>   62.3%  ●·········██ beats 0/2     easy · avg 68%      0.8%  at its level · small run
 </pre>
 
 </details>
@@ -84,8 +84,8 @@ test                               result  vs the others in its run   difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://arxiv.org/html/2412.08905v1">MMLU-Pro (maker)</a>                     70.4%  ▁▁·▁▁▁▃▂▄●█▁ beats 98/203   medium · avg 61%        7.4%  at its level · several runs
-<a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">CLIcK Korean (Daekeun Kim)</a>           59.2%  ▆▄●▄█▄▂·▄█·▄ beats 5/23     medium · avg 58%        6.3%  at its level
+<a href="https://arxiv.org/html/2412.08905v1">MMLU-Pro (maker)</a>                     70.4%  ▁▁·▁▁▁▃▂▄●█▁ beats 99/205   medium · avg 60%        7.4%  at its level · several runs
+<a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">CLIcK Korean (Daekeun Kim)</a>           59.2%  ▆▄●▄█▄▂·▄█·▄ beats 5/23     medium · avg 58%        6.2%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         56.1%  ▁▁▁▁▂▃▅●▄▇█▃ beats 81/242   hard · avg 40%          5.8%  sharp · at its level
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">HAE-RAE 1.0 (Daekeun Kim)</a>            59.2%  ▄▄●▂▂█▂▄▂█▂▄ beats 4/22     medium · avg 63%        5.5%  at its level
 <a href="https://arxiv.org/html/2412.08905v1">GPQA Diamond (simple-evals) (make…</a>   56.1%  ▁·····▄█●▂▃▃ beats 13/22    hard · avg 41%          3.1%  sharp · at its level
@@ -96,11 +96,11 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash)</a>      64.4%  ▁··▁▁▂▂▆▅▆●▆ beats 44/70    medium · avg 63%        2.1%  at its level
 <a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">GPQA (subset unspecified) (maker)</a>    56.1%  ▂▁▂▂▄▃▆▃●█▃▃ beats 62/108   hard · avg 45%          1.9%  sharp · at its level · small run
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/PREVIOUS_RESULTS.md">KMMLU-HARD (Daekeun Kim, zero-sho…</a>   24.2%  ●···▁▁▁▂▃·▆▂ beats 6/23     very hard · avg 29%     1.9%  sharp · too hard for it
-<a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">MMLU (maker)</a>                         84.8%  ▁▁▁▁▁▂▂▅█▇●▄ beats 191/225  easy · avg 78%          1.8%  small run
+<a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">MMLU (maker)</a>                         84.8%  ▁▁▁▁▁▂▂▅█▇●▄ beats 192/227  easy · avg 78%          1.8%  small run
 <a href="https://arxiv.org/html/2412.08905v1">MMLU (simple-evals, zero-shot CoT…</a>   84.8%  ▁···▂▁●█▂▂▃▁ beats 5/22     easy · avg 80%          1.4%  typical
-<a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">SimpleQA (maker)</a>                      3.0%  ●▃▃▅▆▆▅█▅▂▂█ beats 1/34     very hard · avg 5.1%    1.2%  too hard for it · small run
+<a href="https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/README.md">SimpleQA (maker)</a>                      3.0%  ●▃▃▅▆▆▅█▅▂▂█ beats 1/34     very hard · avg 5.0%    1.2%  too hard for it · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   76.1%  ▃▁▁▁▁▁▁▁▂█●▁ beats 230/276  medium · avg 73%        0.9%  at its level · noisy
-<a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ industrial maintenan…</a>   50.5%  ▁··▃●▁▁▅█▅▁▅ beats 3/24     medium · avg 52%        0.9%  blunt · at its level
+<a href="https://arxiv.org/html/2605.08614v1">DiagnosticIQ industrial maintenan…</a>   50.5%  ▁··▃●▁▁▅█▅▁▅ beats 3/24     medium · avg 52%        0.8%  blunt · at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   84.4%  ▃·▁▁▂▁▂▅█●▄▁ beats 82/100   medium · avg 68%        0.7%  sharp · at its level · noisy
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   89.2%  ▁▁▁▁▁▁▁▂▄█●▃ beats 114/146  easy · avg 83%          0.4%  noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 1.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 35/180   very hard · avg 5.7%    0.4%  sharp · too hard for it · noisy
@@ -125,7 +125,7 @@ source                                    results  share of the score
 <a name="report-2504.21318v1"></a><a href="https://arxiv.org/html/2504.21318v1">Microsoft (submitted / maker-reported)</a>          5   11% ▇
 <a name="card-microsoft--phi-4-reasoning"></a><a href="https://huggingface.co/microsoft/Phi-4-reasoning/blob/1de18ec97600877ce63dbf60c73b998da99f0195/README.md">microsoft/Phi-4-reasoning model card (s…</a>        5    9% ▇
 <a name="paper-2503.16167v2-codereviewqa"></a><a href="https://arxiv.org/html/2503.16167v2">CodeReviewQA: The Code Review Comprehen…</a>        4    4% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    3% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    3% ▇
 <a name="speakleash-cptub"></a><a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">SpeakLeash CPTUB</a>                                1    3% ▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        2    3% ▇
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                      1    2% ▇

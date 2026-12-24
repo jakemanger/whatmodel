@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█●▆▅▃▅▂▁▁   #217 of 341*     10%      2
-coding          ▁▁▁▃▆●▇▆▅▄▂▁   #360 of 493*     25%      2
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #263 of 417*    4.0%      1
+coding          ▁▁▁▃▆●█▇▅▄▂▁   #362 of 494*     25%      2
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁   #264 of 418*    4.0%      1
 </pre>
 
 <details><summary>agent tasks · #217 of 341 · 10% of its score</summary>
@@ -33,9 +33,9 @@ test                                result  vs the others in its run    difficul
 
 </details>
 
-<details><summary>coding · #360 of 493 · 25% of its score</summary>
+<details><summary>coding · #362 of 494 · 25% of its score</summary>
 
-Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Qwen2.5 3B Instruct](qwen2-5-3b.md) here, though they rank lower overall.
+Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #263 of 417 · 4.0% of its score</summary>
+<details><summary>chat &amp; writing · #264 of 418 · 4.0% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md) here, though they rank lower overall.
 
@@ -61,7 +61,7 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                  result  vs the others in its run   difficulty      counts  why
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GPQA Diamond (maker)</a>   40.9%  ▁▁▁▁▁●▄▆▇██▂ beats 54/374  hard · avg 48%     36%  sharp · at its level
-<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux (maker)</a>     78.1%  ▁▁▂▁●▄▄▅▆▇█▄ beats 10/71   easy · avg 79%     19%  at its level
+<a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">MMLU-Redux (maker)</a>     78.1%  ▁▁▂▁●▄▄▆▆▇█▄ beats 10/72   easy · avg 79%     19%  at its level
 <a href="https://huggingface.co/JetBrains/Mellum2-12B-A2.5B-Instruct/blob/273d9c1c6882ac8e1562e5b7e043857d35a787b6/README.md">GSM-Plus (maker)</a>       80.5%  ▁··▃▁▁·●▁▄█▁ beats 6/17    easy · avg 83%    4.0%  blunt
 </pre>
 

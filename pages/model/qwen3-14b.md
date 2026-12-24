@@ -39,7 +39,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiniMax-M2.7](minimax-m2-7.md), [M
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   66.4%  ▂▂▃▂▂▂●▅▆▃▂█ beats 94/231  very hard · avg 7.9%    9.2%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   66.4%  ▂▂▃▂▂▂●▅▆▃▂█ beats 94/231  very hard · avg 7.9%    9.3%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2604.19444v1">GSM8K</a>                      94.7%  ▃··▃··▃▃·▃·● beats 5/7     very easy · avg 93%     1.7%  sharp · maxed out · noisy
 </pre>
 
@@ -51,8 +51,8 @@ test                      result  vs the others in its run   difficulty         
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         63.8%  ▁▁▁▁▂▃▅●▄▇█▃ beats 91/242   hard · avg 40%           18%  sharp · at its level
 <a href="https://arxiv.org/html/2605.01417v1">Medmarks-V weighted mean win rate…</a>   53.7%  ▂▃▅▂▆▃█▅●▅▃▆ beats 23/34    medium · avg 42%        8.3%  blunt · at its level
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   40.2%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 77/97    hard · avg 32%          6.4%  blunt · at its level
-<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   29.7%  ▁▁·▁▂▂▄●▄▅▄▄ beats 25/66    hard · avg 31%          6.3%  at its level
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   40.2%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 77/97    hard · avg 32%          6.3%  blunt · at its level
+<a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/aragen_v3_results.json">AraGen-v3 3C3H score (Inception, …</a>   29.7%  ▁▁·▁▂▂▄●▄▅▄▄ beats 25/66    hard · avg 31%          6.2%  at its level
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   70.2%  ▁▂▂▂▃█▃●▅▄▂▃ beats 53/95    easy · avg 66%          6.0%  typical
 <a href="https://arxiv.org/html/2606.05104v2">KINA (Knowledge Index of Noah's A…</a>   26.0%  ▁▁▂▁▃●█▆▄▅▂▃ beats 11/39    very hard · avg 22%     5.6%  typical
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   57.8%  ▂▄▂▃█▄●▆▃▅▂▂ beats 47/81    medium · avg 58%        4.3%  blunt · at its level

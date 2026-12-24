@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█▆●▅▃▅▂▁▁    #158 of 341     14%      4
-coding          ▁▁▁▃▆█▇●▅▄▂▁    #153 of 493     11%      3
-chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #211 of 417*    1.6%      1
+coding          ▁▁▁▃▆██●▅▄▂▁    #154 of 494     11%      3
+chat &amp; writing  ▁▁▁▄▅▄▆●▆▇▇▁   #211 of 418*    1.5%      1
 math            ▁▂▃▆▇▄●▅▂▁▁▁    #180 of 467     20%      3
 </pre>
 
@@ -36,7 +36,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #153 of 493 · 11% of its score</summary>
+<details><summary>coding · #154 of 494 · 11% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -49,13 +49,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #211 of 417 · 1.6% of its score</summary>
+<details><summary>chat &amp; writing · #211 of 418 · 1.5% of its score</summary>
 
 Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">IFEval (aggregation unspecified) …</a>   85.8%  ▁▂▄▂▂▅▆●█▅▂▁ beats 85/153  easy · avg 81%    1.6%  typical
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">IFEval (aggregation unspecified) …</a>   85.8%  ▁▂▄▂▂▅▆●█▅▂▁ beats 85/153  easy · avg 81%    1.5%  typical
 </pre>
 
 </details>
@@ -67,8 +67,8 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiMo-V2.5 (310B-A15B)](mimo-v2
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   67.5%  ▂▂▃▂▂▂●▅▆▃▂█ beats 97/231   very hard · avg 7.9%    9.1%  sharp · at its level · noisy
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">AIME 2025 (maker)</a>          84.7%  ▁·▁▁▂▃▅▇●▆▃▂ beats 102/144  medium · avg 58%        5.6%  sharp
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">AIME 2024 (maker)</a>          91.7%  ▁▂·▂▁▂▂▄█▅●▁ beats 80/88    easy · avg 71%          5.6%  sharp
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">AIME 2025 (maker)</a>          84.7%  ▁·▁▁▂▃▅▇●▆▃▂ beats 102/144  medium · avg 57%        5.6%  sharp
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">AIME 2024 (maker)</a>          91.7%  ▁▁·▂▁▂▂▄█▅●▁ beats 81/89    easy · avg 71%          5.5%  sharp
 </pre>
 
 </details>
@@ -78,16 +78,16 @@ test                      result  vs the others in its run    difficulty        
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   71.5%  ▁▁▁▁▂▃▅▄●▇█▃ beats 108/242  hard · avg 40%           27%  sharp · at its level · several runs
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU (maker)</a>                   87.4%  ▁▁▁▁▁▂▂▅█▇▅● beats 208/225  medium · avg 72%        5.6%  typical
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">Humanity's Last Exam (maker)</a>   10.1%  ▁▁▁▄●▇▅█▆▂▂▁ beats 19/122   very hard · avg 4.2%    5.5%  typical
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU-Pro (maker)</a>               82.7%  ▁▁·▁▁▁▃▂▄▅●▁ beats 160/203  medium · avg 65%        4.5%  typical
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU (maker)</a>                   87.4%  ▁▁▁▁▁▂▂▅█▇▆● beats 210/227  medium · avg 72%        5.6%  typical
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">Humanity's Last Exam (maker)</a>   10.1%  ▁▁▁▄●▇▅█▆▂▂▁ beats 19/122   very hard · avg 4.2%    5.6%  typical
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMLU-Pro (maker)</a>               82.7%  ▁▁·▁▁▁▃▂▄▅●▁ beats 162/205  medium · avg 65%        4.5%  typical
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          13.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 66/180   very hard · avg 5.7%    3.9%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">MMMLU (maker)</a>                  78.4%  ▂▁▁▂▂▂▃▅▅●▇▂ beats 28/48    medium · avg 66%        3.8%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          13.0%  █▁▁▁●▄▃▆▂▁▁▁ beats 66/180   very hard · avg 5.7%    3.8%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SuperGPQA (maker)</a>              55.7%  ▃▁▂▂▄▅▃▆●▅█▄ beats 31/55    medium · avg 38%        3.0%  at its level
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">SimpleQA (maker)</a>                9.7%  ▃▃▃▅●▆▅█▅▂▂█ beats 10/34    very hard · avg 6.7%    2.4%  typical
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">KOR-Bench (maker)</a>              70.6%  ▄·······●··▄ beats 2/3      medium · avg 57%        2.2%  at its level
 <a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">RULER 128k (maker)</a>             94.6%  ▂·▃▄▆██·▂●·▂ beats 34/36    easy · avg 73%          1.4%  typical
-<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">BeyondAIME (maker)</a>             65.0%  ▄▂·▂▄▂▄●▆▄▂▄ beats 12/20    medium · avg 39%        0.9%  at its level · noisy
+<a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">BeyondAIME (maker)</a>             65.0%  ▄▂·▂▄▂▄●▆▄▂▄ beats 12/20    medium · avg 39%        0.9%  at its level
 </pre>
 
 </details>
@@ -99,7 +99,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="card-bytedance-seed--seed-oss-36b-instruct"></a><a href="https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct/blob/497f1dca95ebdec98e41d517b9f060ee753c902f/README.md">ByteDance-Seed/Seed-OSS-36B-Instruct mo…</a>       18   70% ▇▇▇▇▇▇▇▇
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        3   29% ▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        3   30% ▇▇▇▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 61.0
 </pre>

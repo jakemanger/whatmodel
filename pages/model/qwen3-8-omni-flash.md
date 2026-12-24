@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-09 · proprietary
 
-**score 71.6** ±1.3 · #70 of 772 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 71.6** ±1.3 · #71 of 772 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,40 +17,40 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄█▆▆▅●▅▂▁▁    #74 of 341     23%      3
-coding              ▁▁▁▃▆█▇▆▅●▂▁    #47 of 493     30%      4
-vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇●▄   #21 of 164*     20%      1
+coding              ▁▁▁▃▆██▇▅●▂▁    #47 of 494     30%      4
+vision &amp; documents  ▁▁▂▂▂▃▂▄▆●▃▁   #23 of 169*     20%      1
 </pre>
 
 <details><summary>agent tasks · #74 of 341 · 23% of its score</summary>
 
-Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
+Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Multilingual (maker)</a>       80.5%  ▁··▂▁▃▆█●▂▁▁ beats 58/70  hard · avg 30%     12%  typical
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>   63.3%  ▂·····▂·▂█▃● beats 12/12  hard · avg 23%    7.6%  at its level
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>   63.3%  ▂·····▂·▂█▃● beats 12/12  hard · avg 23%    7.7%  at its level
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">DeepSWE v1.1 (resolved) (maker)</a>      57.8%  ▄····▄··●▄·▄ beats 2/5    hard · avg 18%    2.8%  at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #47 of 493 · 30% of its score</summary>
+<details><summary>coding · #47 of 494 · 30% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Multilingual (maker)</a>       80.5%  ▁··▂▁▃▆█●▂▁▁ beats 58/70  hard · avg 30%       12%  typical
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>   63.3%  ▂·····▂·▂█▃● beats 12/12  hard · avg 23%      7.6%  at its level
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">SWE-bench Pro public set, Qwen-re…</a>   63.3%  ▂·····▂·▂█▃● beats 12/12  hard · avg 23%      7.7%  at its level
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">LiveCodeBench v6 (window unspecif…</a>   92.6%  ▃▅█▅▅▃▅···▃● beats 16/16  medium · avg 37%    7.4%  typical
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">DeepSWE v1.1 (resolved) (maker)</a>      57.8%  ▄····▄··●▄·▄ beats 2/5    hard · avg 18%      2.8%  at its level · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #21 of 164 · 20% of its score</summary>
+<details><summary>vision &amp; documents · #23 of 169 · 20% of its score</summary>
 
-Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [Kimi K3.2 Flash](kimi-k3-2-flash.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall. Trails [Muse Spark 1.2](muse-spark-1-2.md), [Claude Opus 4.6](claude-opus-4-6.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -64,7 +64,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">GPQA Diamond (maker)</a>                 91.0%  ▁▁▁▁▁▃▄▆▇█●▂ beats 317/374  hard · avg 42%           26%  sharp
-<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         36.5%  ▁▁▁▄▆▇▅█●▂▂▁ beats 96/122   very hard · avg 5.8%     16%  at its level
+<a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">Humanity's Last Exam (maker)</a>         36.5%  ▁▁▁▄▆▇▅█●▂▂▁ beats 96/122   very hard · avg 5.7%     16%  at its level
 <a href="https://qwen.ai/blog?id=qwen3.8-omni-flash">IFBench (aggregation unspecified)…</a>   81.5%  ▅▃▁▄▄▁▃▅█●▁▁ beats 92/94    medium · avg 46%        7.1%  typical
 </pre>
 

@@ -6,7 +6,7 @@
 
 Upstage · released 2025-12 · 102.6B params (12B active) · upstage-solar-license
 
-**score 58.0** ±1.0 · #250 of 772 · from 14 benchmark results across 2 sources · † no independently run results verified
+**score 58.1** ±1.0 · #250 of 772 · from 14 benchmark results across 2 sources · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█●▆▅▃▅▂▁▁    #225 of 341     19%      6
-coding       ▁▁▁▃▆●▇▆▅▄▂▁   #367 of 493*    9.4%      2
+agent tasks  ▁▁▄█●▆▅▃▅▂▁▁    #227 of 341     19%      6
+coding       ▁▁▁▃▆●█▇▅▄▂▁   #369 of 494*    9.3%      2
 math         ▁▂▃▆▇●█▅▂▁▁▁   #220 of 467*     19%      2
 </pre>
 
-<details><summary>agent tasks · #225 of 341 · 19% of its score</summary>
+<details><summary>agent tasks · #227 of 341 · 19% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2601.07022v1">τ²-bench Telecom (maker)</a>         55.6%  ▁·▄█▆●▂▃▄▂▃▁ beats 47/93  hard · avg 17%          5.1%  sharp · at its level · noisy · small run
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.4%    3.8%  sharp
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>       2.3%  ●········██▄ beats 0/5    very hard · avg 5.3%    3.8%  sharp
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   34.4%  ▄▄●·······█▄ beats 2/5    hard · avg 21%          3.5%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       15.4%  ●··········█ beats 1/5    hard · avg 17%          3.0%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>      2.4%  ▄●····▄···█▄ beats 1/5    very hard · avg 2.2%    2.9%  too hard for it
@@ -37,7 +37,7 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>coding · #367 of 493 · 9.4% of its score</summary>
+<details><summary>coding · #369 of 494 · 9.3% of its score</summary>
 
 Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ test                        result  vs the others in its run  difficulty      co
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 66.2%  ●···██·█··██ beats 0/5    hard · avg 43%           29%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro (maker)</a>                     80.4%  ▄·●▄····▄··█ beats 1/5    medium · avg 57%         10%  at its level
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.9%    6.2%  typical
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         11.5%  ●▄······▄·▄▄ beats 1/5    very hard · avg 4.8%    6.2%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   57.7%  ●···▄▄··▄··█ beats 0/5    medium · avg 45%        5.4%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               40.5%  ●··▄·▄·····█ beats 1/5    hard · avg 26%          3.9%  at its level
 </pre>
@@ -83,7 +83,7 @@ source                                    results  share of the score
 <a name="paper-2607.20062v2-solar-open-2"></a><a href="https://arxiv.org/html/2607.20062v2#S5.T3">Solar Open 2 Technical Report (submitte…</a>       13   94% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="report-2601.07022v1"></a><a href="https://arxiv.org/html/2601.07022v1">Solar Open Technical Report (submitted …</a>        1    5% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 58.0
+weighted average                                   = 58.1
 </pre>
 
 <sub>Licences: Solar Open 2 Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Solar Open Technical Report ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

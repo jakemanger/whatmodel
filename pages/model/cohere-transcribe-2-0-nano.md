@@ -6,7 +6,7 @@
 
 Cohere · released 2026-12 · 0.456B params · apache-2.0
 
-**score 63.3** ±5.9 · #19 of 174 · from 3 benchmark results across 2 sources
+**score 63.5** ±6.0 · #18 of 175 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,8 +23,8 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderb…</a>   22.3%  ▃▁▄▅█▄▁▄▁·●▃ beats 25/27  avg 38%        55%  blunt
-<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md">FLEURS Mandarin test error rate (…</a>    8.8%  ▂·▁▂▁▂●█▁▁·▃ beats 10/25  avg 12%        20%  blunt · small run
-<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md">FLEURS English test WER (maker)</a>       4.0%  ▁··▁▁▁▁▂▄█●▁ beats 59/69  avg 5.4%       11%  blunt · small run
+<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md">FLEURS Mandarin test error rate (…</a>    8.8%  ▂·▁▂▁▂●█▁▁·▂ beats 10/27  avg 12%        20%  blunt · small run
+<a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md">FLEURS English test WER (maker)</a>       4.0%  ▁··▁▁▁▁▂▄█●▂ beats 59/71  avg 5.4%       12%  blunt · small run
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ source                                    results  share of the score
 <a name="speech-stt-arabic-oual-elm-apache"></a><a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/ca9eff72ad2aaf76bc18ca57f76f838f84fa86cb/app.py">Open Universal Arabic ASR Leaderboard</a>           1   55% ▇▇▇▇▇▇▇
 <a name="first-party-cohere-scores"></a><a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/blob/d99838e261282b5198596c33d7a106ca66230ff0/README.md">Cohere vendor-reported benchmark scores…</a>        2   31% ▇▇▇▇
 prior: pull toward the middle                       14% ▇▇
-weighted average                                   = 63.3
+weighted average                                   = 63.5
 </pre>
 
 <sub>Licences: Open Universal Arabic ASR Leaderboard ([Apache-2.0](../../licenses/speech-stt-arabic-oual-elm-apache.txt))</sub>

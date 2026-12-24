@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-09 · 0.244B params · apache-2.0
 
-**score 42.7** ±3.0 · #139 of 174 · from 6 benchmark results across 5 sources
+**score 42.7** ±3.0 · #140 of 175 · from 6 benchmark results across 5 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-small.en.json">LibriSpeech test-clean WER</a>            3.1%  ▁···▁▁▂·●▄██ beats 10/56  avg 2.2%       40%  blunt · several runs
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    8.6%  ▁▁▁▃··▁▁▂●█▆ beats 25/86  avg 8.0%       29%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/whisper-small.en.json">FLEURS English test WER</a>               6.1%  ▁··▁▁▁▁▁▁●█▁ beats 16/56  avg 5.6%       15%  blunt
-<a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice STT benchmark · English…</a>    7.0%  ▄···▄···●··█ beats 2/4    avg 5.4%      8.5%  blunt
+<a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/43e7689f013694e9ba9910695643af9c579ca8d2/README.md">Picovoice STT benchmark · English…</a>    7.0%  ▄···▄···●··█ beats 2/4    avg 5.4%      8.6%  blunt
 <a href="https://arxiv.org/html/2310.00274v1">AfriSpeech-200 test (108 African …</a>   41.4%  ███····●████ beats 3/7    avg 29%       4.9%  blunt
 </pre>
 

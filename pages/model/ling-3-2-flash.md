@@ -16,6 +16,10 @@ Published measurements are available, but there is not enough shared evaluation 
 test                                result  reported by  source
 DeepSWE v1.1 (resolved)              72.1%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md">inclusionAI Ling-3.2-flash mo…</a>
 OmniDocBench 1.5 overall (higher …   92.1%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md">inclusionAI Ling-3.2-flash mo…</a>
+Terminal-Bench 4.0                   40.5%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md">inclusionAI Ling-3.2-flash mo…</a>
+CyberGym                             89.4%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md">inclusionAI Ling-3.2-flash mo…</a>
+τ³-bench Banking                     57.3%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md">inclusionAI Ling-3.2-flash mo…</a>
+MCP-Atlas (public set)               87.2%  maker        <a href="https://huggingface.co/inclusionAI/Ling-3.2-flash/blob/e3042e5f03c61d012b1574a0956bb03b16f464fc/README.md">inclusionAI Ling-3.2-flash mo…</a>
 </pre>
 
 ## How to run it

@@ -6,7 +6,7 @@
 
 Google · released 2026-06 · 11.9B params · apache-2.0
 
-**score 60.8** ±0.8 · #216 of 772 · from 30 benchmark results across 3 sources
+**score 60.8** ±0.8 · #217 of 772 · from 30 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,10 +17,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others         rank  counts  tests
 agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #194 of 341     21%      8
-coding              ▁▁▁▃▆█▇●▅▄▂▁   #158 of 493    6.8%      3
-chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁   #84 of 417*    0.9%      2
+coding              ▁▁▁▃▆██●▅▄▂▁   #159 of 494    6.8%      3
+chat &amp; writing      ▁▁▁▄▅▄▆█▆●▇▁   #85 of 418*    0.9%      2
 math                ▁▂▃▆▇▄●▅▂▁▁▁   #202 of 467     19%      4
-vision &amp; documents  ▁▁▂▂▁▂▄▂●▇█▄    #83 of 164     10%      4
+vision &amp; documents  ▁▁▂▂▂▃▂▄●█▃▁    #88 of 169     10%      4
 web search          ▅·▅▅●·▃▃▃·▅▃     #8 of 15*    1.2%      1
 </pre>
 
@@ -33,7 +33,7 @@ test                             result  vs the others in its run   difficulty  
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Terminal-Bench Hard (maker)</a>       18.0%  ██··█·█·●··█ beats 4/5     very hard · avg 5.3%    5.8%  sharp
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">τ²-bench Telecom (maker)</a>          54.4%  ▄····█··▄·●▄ beats 4/5     hard · avg 15%          4.7%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.02770v1#S2.T5">Tau2 – airline (maker)</a>            75.0%  ▃·▃··▃·····● beats 3/5     medium · avg 44%        3.3%  at its level
-<a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">τ²-bench aggregate (maker)</a>        69.0%  ▄·▄··▄····●▄ beats 4/5     medium · avg 37%        2.2%  at its level
+<a href="https://huggingface.co/google/gemma-4-31B-it/blob/842da3794eaa0b77d5f08bae87a17459d91ff475/README.md">τ²-bench aggregate (maker)</a>        69.0%  ▄·▄··▄····●▄ beats 4/5     medium · avg 37%        2.1%  at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BFCL V4 (December 2025 archive)</a>   37.4%  ▁▁▁▂▆▆●▆█▂▄▃ beats 48/114  medium · avg 36%        1.6%  at its level
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">τ³-bench</a>                          13.3%  ▃·▃·█·●··▃·▃ beats 5/7     very hard · avg 14%     1.3%  typical
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BrowseComp</a>                        10.0%  ▅···●·▃···▃▃ beats 4/7     very hard · avg 12%     1.2%  at its level · noisy
@@ -42,7 +42,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #158 of 493 · 6.8% of its score</summary>
+<details><summary>coding · #159 of 494 · 6.8% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #84 of 417 · 0.9% of its score</summary>
+<details><summary>chat &amp; writing · #85 of 418 · 0.9% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall.
 
@@ -81,9 +81,9 @@ test                 result  vs the others in its run  difficulty        counts 
 
 </details>
 
-<details><summary>vision &amp; documents · #83 of 164 · 10% of its score</summary>
+<details><summary>vision &amp; documents · #88 of 169 · 10% of its score</summary>
 
-Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall.
+Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5](gpt-5.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall.
 
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why

@@ -6,7 +6,7 @@
 
 Inworld · proprietary
 
-**score 60.9** ±6.2 · #32 of 174 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 60.8** ±6.2 · #33 of 175 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -36,7 +36,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="speech-stt-verli-mit"></a><a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verliapp/stt-benchmark · independent ST…</a>        2   85% ▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                       15% ▇▇
-weighted average                                   = 60.9
+weighted average                                   = 60.8
 </pre>
 
 <sub>Licences: verliapp/stt-benchmark · independent STT accuracy benchmark ([MIT](../../licenses/speech-stt-verli-mit.txt))</sub>

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▆▆█▆●▆▁   #123 of 488*     99%      1
+chat &amp; writing  ▁▁▁▄▆▆▆█▅●▆▁   #124 of 489*     99%      1
 </pre>
 
-<details><summary>chat &amp; writing · #123 of 488 · 99% of its score</summary>
+<details><summary>chat &amp; writing · #124 of 489 · 99% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall. Trails [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemma 4 12B](gemma-4-12b.md), [GPT-4.1](gpt-4-1.md) here, though they rank lower overall.
 

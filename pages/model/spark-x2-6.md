@@ -6,7 +6,7 @@
 
 iFLYTEK (SparkLLM) · proprietary
 
-**score 67.4** ±1.4 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 67.4** ±1.5 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,28 +16,28 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃█▆▅●▃▃▁▁▁   #120 of 419*     55%      1
-coding       ▁▁▁▃▅██▆●▃▂▁    #92 of 593*     44%      1
+agent tasks  ▁▁▃█▆▅●▃▃▁▁▁   #120 of 419*     56%      1
+coding       ▁▁▁▃▅▇█▆●▃▂▁    #94 of 594*     43%      1
 </pre>
 
-<details><summary>agent tasks · #120 of 419 · 55% of its score</summary>
+<details><summary>agent tasks · #120 of 419 · 56% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md), [Qwen3.5 27B](qwen3-5-27b.md), [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1625 IPS  ▁▁●▂▂█▂▂▂▁▁▁ beats 6/84   avg -0.532 IPS     55%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.1648 IPS  ▁▁●▃▃█▃▂▂▁▁▁ beats 6/85   avg -0.534 IPS     56%  sharp
 </pre>
 
 </details>
 
-<details><summary>coding · #92 of 593 · 44% of its score</summary>
+<details><summary>coding · #94 of 594 · 43% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall.
+Beats [GPT-5.4](gpt-5-4.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1486.9  ▁▂▃▅▅●▆█▅▃▁▁ beats 71/155  avg 1002       44%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1486.6  ▁▂▃▄▅●▆█▅▃▁▁ beats 71/156  avg 1002       43%  sharp
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
 weighted average                        = 67.4
 </pre>

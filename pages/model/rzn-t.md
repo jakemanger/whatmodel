@@ -6,7 +6,7 @@
 
 Phronetic AI · released 2025-06 · 0.6B params · apache-2.0
 
-**score 43.6** ±4.9 · #702 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 43.6** ±4.9 · #700 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

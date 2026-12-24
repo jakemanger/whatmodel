@@ -6,7 +6,7 @@
 
 ByteDance · proprietary
 
-**score 71.3** ±2.0 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
+**score 71.4** ±2.0 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,38 +16,38 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ······●·····      #1 of 1*     34%      1
-chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #63 of 489*     37%      1
-vision &amp; documents  ▁▁▂▃▂▂▅▃▆█●▄   #52 of 200*     27%      1
+agent tasks         ······●·····      #1 of 1*     35%      1
+chat &amp; writing      ▁▁▁▃▅▄▆█▆▇●▁   #62 of 490*     37%      1
+vision &amp; documents  ▁▁▂▂▂▃▃▅▇●▃▁   #57 of 205*     26%      1
 </pre>
 
-<details><summary>agent tasks · #1 of 1 · 34% of its score</summary>
+<details><summary>agent tasks · #1 of 1 · 35% of its score</summary>
 
 <pre>
 test                      result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2607.00248v1">τ²-bench Telecom (maker)</a>   94.2%  ▁·▄█▆▄▂▃●▂▃▁ beats 76/93  hard · avg 30%     34%  sharp · small run
+<a href="https://arxiv.org/pdf/2607.00248v1">τ²-bench Telecom (maker)</a>   94.2%  ▁·▄█▆▄▂▃●▂▃▁ beats 76/93  hard · avg 30%     35%  sharp · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #63 of 489 · 37% of its score</summary>
+<details><summary>chat &amp; writing · #62 of 490 · 37% of its score</summary>
 
-Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5](glm-5.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [Kimi K3.2 Flash](kimi-k3-2-flash.md), [MiniMax-M4](minimax-m4.md), [Mistral 5 Flash (Preview)](mistral-5-flash.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5](glm-5.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1456.9  ▁▁▁▃▃▂▄▇▅█●▁ beats 335/400  avg 1267       37%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1457.0  ▁▁▁▃▃▂▄▇▅█●▁ beats 337/401  avg 1267       37%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #52 of 200 · 27% of its score</summary>
+<details><summary>vision &amp; documents · #57 of 205 · 26% of its score</summary>
 
 Beats [MiniMax-M4](minimax-m4.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md), [Mistral 5 Flash (Preview)](mistral-5-flash.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md), [Gemini 3.5 Flash-Lite](gemini-3-5-flash-lite.md), [Qwen3.6 Plus](qwen3-6-plus.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1256.7  ▁▁▂▂▂▂▃▄▅▆●█ beats 118/160  avg 1070       27%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1256.7  ▁▁▂▂▁▂▄▃▅●▄▁ beats 118/167  avg 1071       26%  blunt
 </pre>
 
 </details>
@@ -58,10 +58,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   64% ▇▇▇▇▇▇▇▇
-<a name="paper-2607.00248v1-seed2-0"></a><a href="https://arxiv.org/pdf/2607.00248v1">ByteDance Seed - Seed2.0 Model Card (su…</a>        1   34% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   63% ▇▇▇▇▇▇▇▇
+<a name="paper-2607.00248v1-seed2-0"></a><a href="https://arxiv.org/pdf/2607.00248v1">ByteDance Seed - Seed2.0 Model Card (su…</a>        1   35% ▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 71.3
+weighted average                                   = 71.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ByteDance Seed - Seed2.0 Model Card ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

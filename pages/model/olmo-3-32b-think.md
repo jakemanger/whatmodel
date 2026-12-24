@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▆█●▆▅▄▂▁   #242 of 493    7.7%      3
-chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #233 of 417     12%      3
+coding          ▁▁▁▃▆█●▇▅▄▂▁   #243 of 494    7.7%      3
+chat &amp; writing  ▁▁▁▄▅▄▆●▆▇▇▁   #234 of 418     12%      3
 math            ▁▂▃▆▇▄●▅▂▁▁▁   #158 of 467     23%      4
 </pre>
 
-<details><summary>coding · #242 of 493 · 7.7% of its score</summary>
+<details><summary>coding · #243 of 494 · 7.7% of its score</summary>
 
 Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -29,18 +29,18 @@ Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B
 test                      result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13961v2">MBPP+ (maker)</a>              68.0%  ▄▄····▄·▄··● beats 4/5    medium · avg 62%    3.0%  at its level
 <a href="https://arxiv.org/html/2512.13961v2">LiveCodeBench v3 (maker)</a>   83.5%  ▃▃·····▃·▃·● beats 6/6    easy · avg 66%      2.5%  typical
-<a href="https://arxiv.org/html/2512.13961v2">HumanEval+ (maker)</a>         91.4%  ▂·······▂·▂● beats 5/6    easy · avg 80%      2.1%  sharp · noisy
+<a href="https://arxiv.org/html/2512.13961v2">HumanEval+ (maker)</a>         91.4%  ▂·······▂·▂● beats 5/6    easy · avg 80%      2.2%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #233 of 417 · 12% of its score</summary>
+<details><summary>chat &amp; writing · #234 of 418 · 12% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md), [Gemma 3n E4B](gemma-3n-e4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1305.7  ▁▁▁▃▃▂▄●▅█▇▁ beats 135/400  avg 1267            7.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1305.9  ▁▁▁▃▃▂▄●▅█▇▁ beats 135/401  avg 1267            7.2%  blunt
 <a href="https://arxiv.org/html/2512.13961v2">AlpacaEval 2 length-controlled (m…</a>   74.2%  █···█·█·█·█● beats 5/5      medium · avg 45%    4.6%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">IFEval (aggregation unspecified) …</a>   89.0%  ▄▄·····█▄●·▄ beats 5/6      easy · avg 79%      0.5%  noisy
 </pre>
@@ -85,7 +85,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="report-2512.13961v2"></a><a href="https://arxiv.org/html/2512.13961v2">Olmo 3 (submitted / maker-reported)</a>            14   73% ▇▇▇▇▇▇▇▇▇
 <a name="paper-2605.01417v1"></a><a href="https://arxiv.org/html/2605.01417v1">Medmarks: A Comprehensive Open-Source L…</a>        1   16% ▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    7% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    7% ▇
 <a name="card2-allenai-olmo-3-1-32b-think"></a><a href="https://huggingface.co/allenai/Olmo-3.1-32B-Think/blob/832c3f543499af8fe68b88359501de9cb7840544/README.md">allenai/Olmo-3.1-32B-Think model card (…</a>        2    3% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 57.0

@@ -16,19 +16,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #28 of 341*    8.7%      2
+agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #28 of 341*    8.5%      2
 math         ▁▂▃▆▇▄█▅●▁▁▁    #30 of 467     64%      3
-web search   ▁▁▂▅▃█●▃▁▁▁▁    #18 of 90*    8.7%      2
+web search   ▁▁▂▅▃█●▃▁▁▁▁    #18 of 90*    8.5%      2
 </pre>
 
-<details><summary>agent tasks · #28 of 341 · 8.7% of its score</summary>
+<details><summary>agent tasks · #28 of 341 · 8.5% of its score</summary>
 
-Beats [DeepSeek V4.1 Flash 1214](deepseek-v4-1-flash-1214.md), [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
+Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [DeepSeek V4.1 Flash 1214](deepseek-v4-1-flash-1214.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam with tools (…</a>   58.7%  ▃·▃·▅····▅·● beats 8/8    very hard · avg 12%    4.6%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-4">BrowseComp (maker)</a>                   89.3%  ▄··█▄··▄·●█▄ beats 5/8    medium · avg 41%       4.1%  typical
+<a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam with tools (…</a>   58.7%  ▃·▃·▅····▅·● beats 8/8    very hard · avg 11%    4.5%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4">BrowseComp (maker)</a>                   89.3%  ▄··█▄··▄·●█▄ beats 5/8    medium · avg 41%       4.0%  typical
 </pre>
 
 </details>
@@ -41,19 +41,19 @@ Beats [Claude Opus 5.6](claude-opus-5-6.md), [Claude Sonnet 5.6](claude-sonnet-5
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>               58.5%  ▁▂▁▂█▆●▃▂▁▁▂ beats 62/90   very hard · avg 0.1%     39%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>            82.5%  ▁··▁▁▂▄▄█●▄▃ beats 85/109  very hard · avg 1.5%     19%  sharp
-<a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   75.8%  ▁▁▁▁█▇▄▃▁▃·● beats 24/24   very hard · avg 10%     6.4%  at its level
+<a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   75.8%  ▁▁▁▁█▇▄▃▁▃·● beats 24/24   very hard · avg 10%     6.3%  at its level
 </pre>
 
 </details>
 
-<details><summary>web search · #18 of 90 · 8.7% of its score</summary>
+<details><summary>web search · #18 of 90 · 8.5% of its score</summary>
 
 Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Opus 5.5](claude-opus-5-5.md), [Claude Fable 5.1](claude-fable-5-1.md) here, though they rank higher overall. Trails [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md), [Mistral Small 3.1 24B (2503)](mistral-small-3-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam with tools (…</a>   58.7%  ▃·▃·▅····▅·● beats 8/8    very hard · avg 12%    4.6%  at its level
-<a href="https://openai.com/index/introducing-gpt-5-4">BrowseComp (maker)</a>                   89.3%  ▄··█▄··▄·●█▄ beats 5/8    medium · avg 41%       4.1%  typical
+<a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam with tools (…</a>   58.7%  ▃·▃·▅····▅·● beats 8/8    very hard · avg 11%    4.5%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4">BrowseComp (maker)</a>                   89.3%  ▄··█▄··▄·●█▄ beats 5/8    medium · avg 41%       4.0%  typical
 </pre>
 
 </details>
@@ -63,11 +63,11 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                59.0%  █▁▁▁▂▄▃▆●▁▁▁ beats 161/180  very hard · avg 5.7%     12%  sharp · at its level · noisy
-<a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam (maker)</a>         42.7%  ▃··▃·▃▃···▃● beats 6/7      very hard · avg 4.5%    8.1%  at its level
+<a href="https://openai.com/index/introducing-gpt-5-4">Humanity's Last Exam (maker)</a>         42.7%  ▃··▃·▃▃···▃● beats 6/7      very hard · avg 4.5%    8.0%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         94.6%  ▁▁▁▁▂▃▅▄▄▇█● beats 229/242  hard · avg 40%          2.8%  sharp · maxed out
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    46.3%  ▁▃▂▂▆●▄▄▄·▁▁ beats 63/114   very hard · avg 6.6%    2.3%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    46.3%  ▁▃▂▂▆●▄▄▄·▁▁ beats 63/114   very hard · avg 6.5%    2.3%  at its level · noisy
 <a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-pro-xhigh">ARC-AGI-1 public evaluation set (…</a>   98.3%  ▁·▇▃▁·█▇▁·▇● beats 27/27    very hard · avg 5.3%    1.2%  sharp · maxed out · noisy
-<a href="https://openai.com/index/introducing-gpt-5-4">FrontierScience-Research (maker)</a>     36.7%  ██······█·●█ beats 3/4      very hard · avg 9.1%    1.0%  at its level · small run
+<a href="https://openai.com/index/introducing-gpt-5-4">FrontierScience-Research (maker)</a>     36.7%  ██······█·●█ beats 3/4      very hard · avg 9.1%    0.9%  at its level · small run
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   91.7%  ▁▂▁▂▅█●▃▃▃▁▁ beats 62/100   very easy · avg 90%     0.0%  blunt
 </pre>
 
@@ -79,8 +79,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        5   74% ▇▇▇▇▇▇▇▇▇
-<a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-4">OpenAI vendor-reported benchmark scores…</a>        4   18% ▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        5   75% ▇▇▇▇▇▇▇▇▇
+<a name="first-party-openai-scores"></a><a href="https://openai.com/index/introducing-gpt-5-4">OpenAI vendor-reported benchmark scores…</a>        4   17% ▇▇
 <a name="matharena-arxiv-outputs-bysa"></a><a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath / BrokenArXiv / ArX…</a>        1    6% ▇
 <a name="arcprize-model-baseline-outputs"></a><a href="https://huggingface.co/datasets/arcprize/arc_agi_v1_public_eval/tree/3e9c9d1a8402aff82356815c106cecaea65cb7d9/gpt-5-4-pro-xhigh">ARC Prize Foundation model_baseline out…</a>        1    1% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard</a>               1    0% ▇

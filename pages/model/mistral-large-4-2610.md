@@ -36,10 +36,10 @@ test                      result  vs the others in its run    difficulty        
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     30.8%  ▂▆●█▂▆▁▃▃▁▄▂ beats 14/56    very hard · avg 0.6%     30%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              18.1%  ▃▃●▇█▆▅▂▁·▁▃ beats 11/44    very hard · avg 0.1%     20%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          29.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 108/180  very hard · avg 5.7%     17%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   20.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 37/103   very hard · avg 9.3%     16%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          29.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 108/180  very hard · avg 5.7%     16%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   90.2%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 185/242  hard · avg 40%           10%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              22.4%  ▁▃▂●▆█▄▄▄·▁▁ beats 22/114   very hard · avg 6.6%    4.2%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              22.4%  ▁▃▂●▆█▄▄▄·▁▁ beats 22/114   very hard · avg 6.5%    4.2%  at its level · noisy
 </pre>
 
 </details>

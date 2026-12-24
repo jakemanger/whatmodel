@@ -34,8 +34,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                2   88% ▇▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle            12% ▇
+<a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                2   87% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle            13% ▇▇
 weighted average                        = 52.1
 </pre>
 

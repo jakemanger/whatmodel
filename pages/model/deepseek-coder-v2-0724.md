@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▄●▆▆▅▃▅▂▁▁   #273 of 341*    2.1%      1
-coding       ▁▁▁▃▆█●▆▅▄▂▁   #215 of 493*     39%      2
+coding       ▁▁▁▃▆█●▇▅▄▂▁   #215 of 494*     39%      2
 math         ▁▂▃▆●▄█▅▂▁▁▁   #336 of 467*    7.4%      1
 </pre>
 
@@ -32,9 +32,9 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #215 of 493 · 39% of its score</summary>
+<details><summary>coding · #215 of 494 · 39% of its score</summary>
 
-Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Apriel 1.6 15B Thinker](apriel-1-6-15b-thinker.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
+Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why

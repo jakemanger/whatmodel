@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄█▆▆▅▃▅▂●▁    #9 of 341*     17%      2
-coding          ▁▁▁▃▆█▇▆▅▄●▁   #10 of 493*     10%      1
-chat &amp; writing  ▁▁▁▄▅▄▆█▆█●▁   #14 of 417*    4.3%      1
+coding          ▁▁▁▃▆██▇▅▄●▁   #11 of 494*    9.5%      1
+chat &amp; writing  ▁▁▁▄▅▄▆█▆▇●▁   #14 of 418*    4.2%      1
 math            ▁▂▃▆▇▄█▅▂●▁▁    #15 of 467     26%      3
 </pre>
 
@@ -28,30 +28,30 @@ Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1843 IPS  ▁▁▁▂▂█▂▂●▁▁▁ beats 77/84  avg -0.532 IPS           12%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-12-19-4-1-0-gemini-gemini-helium-xhigh-antigravity-cli.json">Terminal-Bench 4.1</a>                       60.6%  ▁▁▁▁·▃▁▃▄▄▆● beats 29/35  very hard · avg 1.1%    4.8%  sharp · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.1834 IPS  ▁▁▁▃▃█▃▂●▁▁▁ beats 77/85  avg -0.534 IPS           12%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-12-19-4-1-0-gemini-gemini-helium-xhigh-antigravity-cli.json">Terminal-Bench 4.1</a>                       60.6%  ▁▁▁▁·▃▁▃▄▄▆● beats 29/35  very hard · avg 1.1%    4.9%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #10 of 493 · 10% of its score</summary>
+<details><summary>coding · #11 of 494 · 9.5% of its score</summary>
 
 Beats [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Sol](gpt-6-1-sol.md) here, though they rank higher overall. Trails [Kimi K3.2 Flash](kimi-k3-2-flash.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1756.2  ▁▂▃▅▅▆▆█▅●▁▁ beats 146/155  avg 1002       10%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1755.9  ▁▂▃▄▅▆▆█▅●▁▁ beats 146/156  avg 1002      9.5%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #14 of 417 · 4.3% of its score</summary>
+<details><summary>chat &amp; writing · #14 of 418 · 4.2% of its score</summary>
 
 Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Astra](gpt-6-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md) here, though they rank higher overall. Trails [Claude Opus 4.6](claude-opus-4-6.md), [Claude Opus 4.7](claude-opus-4-7.md), [Gemini 3.8 Flash](gemini-3-8-flash.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1496.6  ▁▁▁▃▃▂▄▇▅█●▁ beats 387/400  avg 1267      4.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1496.6  ▁▁▁▃▃▂▄▇▅█●▁ beats 388/401  avg 1267      4.2%  blunt
 </pre>
 
 </details>
@@ -63,7 +63,7 @@ Beats [Claude Opus 5.6](claude-opus-5-6.md), [Claude Sonnet 5.6](claude-sonnet-5
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      87.8%  ▁▂▁▂█▆▃▃●▁▁▂ beats 75/90    very hard · avg 0.1%     17%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   88.8%  ▁··▁▁▂▄▄█▆●▃ beats 94/109   very hard · avg 1.5%    8.7%  sharp
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   88.8%  ▁··▁▁▂▄▄█▆●▃ beats 94/109   very hard · avg 1.5%    9.0%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>   100.0%  ▂▂▃▂▂▂▅▅▆▃▂● beats 205/231  very hard · avg 7.9%    0.1%  sharp · maxed out · noisy
 </pre>
 
@@ -73,10 +73,10 @@ test                       result  vs the others in its run    difficulty       
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    61.0%  ▃▃▆▇█●▅▂▁·▁▃ beats 30/44    very hard · avg 0.1%     16%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           76.7%  ▂▆▇█▂▆▁●▃▁▄▂ beats 43/56    very hard · avg 0.6%     15%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                76.0%  █▁▁▁▂▄▃▆▂●▁▁ beats 171/180  very hard · avg 5.7%    8.5%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    72.7%  ▁▃▂▂▆█▄▄●·▁▁ beats 103/114  very hard · avg 6.6%    1.8%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>                    61.0%  ▃▃▆▇█●▅▂▁·▁▃ beats 30/44    very hard · avg 0.1%     15%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           76.7%  ▂▆▇█▂▆▁●▃▁▄▂ beats 43/56    very hard · avg 0.6%     14%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                76.0%  █▁▁▁▂▄▃▆▂●▁▁ beats 171/180  very hard · avg 5.7%    8.8%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    72.7%  ▁▃▂▂▆█▄▄●·▁▁ beats 103/114  very hard · avg 6.5%    1.8%  at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         93.6%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 220/242  hard · avg 40%          1.4%  sharp · maxed out
 <a href="https://deepmind.google/models/model-cards/gemini-helium/">Terminal-Bench Science 0.1 (avera…</a>   61.0%  ██··●····█·█ beats 2/4      hard · avg 17%          0.8%  at its level · small run
 <a href="https://deepmind.google/models/model-cards/gemini-helium/">GraphWalks BFS, 256K–1M tokens (F…</a>   86.8%  █··········● beats 1/1                                 —  not counted yet: no other model in the …
@@ -92,7 +92,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   68% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   26% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   26% ▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/3bfa2d17161485ac92f5c40abc1a585e2b8460a7/leaderboard/submissions/2026-12-19-4-1-0-gemini-gemini-helium-xhigh-antigravity-cli.json">Terminal-Bench 4.0 official leaderboard…</a>        1    5% ▇
 <a name="first-party-google-scores"></a><a href="https://deepmind.google/models/model-cards/gemini-helium/">Google DeepMind Gemini model page and m…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇

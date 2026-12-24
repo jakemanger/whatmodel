@@ -60,11 +60,11 @@ test                    result  vs the others in its run  difficulty           c
 test                      result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">GPQA Diamond (maker)</a>       54.0%  ▁▁▁▁▁▃●▆▇██▂ beats 98/374  hard · avg 43%          10%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">Global PIQA (maker)</a>        46.2%  ●·····▂▂▂·▆█ beats 0/13    very hard · avg 50%    8.7%  sharp · too hard for it · small run
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMLU-Pro (maker)</a>           66.0%  ▁▁·▁▁▁▃▂●▅█▁ beats 79/203  medium · avg 57%       6.5%  at its level · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMLU-Pro (maker)</a>           66.0%  ▁▁·▁▁▁▃▂●▅█▁ beats 80/205  medium · avg 57%       6.5%  at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMMLU (maker)</a>              78.0%  ▂▁▁▂▂▂▃▅▅●▇▂ beats 27/48   medium · avg 73%       5.5%  small run
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">C-Eval (maker)</a>             75.2%  ▁···▁▁▂▁▂●█▆ beats 13/38   medium · avg 70%       5.4%  at its level · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">C-Eval (maker)</a>             75.2%  ▁···▁▁▂▁▃●█▆ beats 14/40   medium · avg 70%       5.4%  at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">SuperGPQA (maker)</a>          38.3%  ▃▁▂▂●▅▃▆▆▅█▄ beats 9/55    hard · avg 30%         5.4%  at its level · small run
-<a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMLU-Redux (maker)</a>         77.2%  ▁▁▂▁●▄▄▅▆▇█▄ beats 9/71    medium · avg 72%       5.3%  at its level · small run
+<a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMLU-Redux (maker)</a>         77.2%  ▁▁▂▁●▄▄▆▆▇█▄ beats 9/72    medium · avg 72%       5.3%  at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">MedXPertQA MM (maker)</a>      27.9%  ▂···▃·●··▆▂█ beats 4/15    very hard · avg 25%    5.0%  small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">SLAKE (maker)</a>              53.7%  ▃··●·▃···▅▅█ beats 1/9     medium · avg 47%       4.2%  at its level · small run
 <a href="https://arxiv.org/html/2611.27365v2#S4.T1">MMLongBench-Doc (maker)</a>    32.1%  ▂··●···▂·▂▆█ beats 1/11    hard · avg 27%         3.7%  at its level · small run

@@ -6,7 +6,7 @@
 
 Upstage · released 2026-08 · closed weights
 
-**score 62.4** ±1.3 · #193 of 772 · from 3 benchmark results across 1 source
+**score 62.5** ±1.3 · #191 of 772 · from 3 benchmark results across 1 source
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,40 +16,40 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▆●▅▃▅▂▁▁   #174 of 341*     46%      1
-coding          ▁▁▁▃▆█▇●▅▄▂▁   #137 of 493*     37%      1
-chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #143 of 417*     16%      1
+agent tasks     ▁▁▄█▆●▅▃▅▂▁▁   #172 of 341*     47%      1
+coding          ▁▁▁▃▆██●▅▄▂▁   #137 of 494*     36%      1
+chat &amp; writing  ▁▁▁▄▅▄▆█●▇▇▁   #143 of 418*     16%      1
 </pre>
 
-<details><summary>agent tasks · #174 of 341 · 46% of its score</summary>
+<details><summary>agent tasks · #172 of 341 · 47% of its score</summary>
 
-Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
+Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2891 IPS  ●▁▁▂▂█▂▂▂▁▁▁ beats 2/84   avg -0.532 IPS     46%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.2881 IPS  ●▁▁▃▃█▃▂▂▁▁▁ beats 2/85   avg -0.534 IPS     47%  sharp
 </pre>
 
 </details>
 
-<details><summary>coding · #137 of 493 · 37% of its score</summary>
+<details><summary>coding · #137 of 494 · 36% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md), [Muse Glimmer 30B](muse-glimmer-30b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1369.6  ▁▂▃▅●▆▆█▅▃▁▁ beats 35/155  avg 1002       37%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1369.8  ▁▂▃▄●▆▆█▅▃▁▁ beats 35/156  avg 1002       36%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #143 of 417 · 16% of its score</summary>
+<details><summary>chat &amp; writing · #143 of 418 · 16% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1387.2  ▁▁▁▃▃▂▄▇●█▇▁ beats 228/400  avg 1267       16%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1387.0  ▁▁▁▃▃▂▄▇●█▇▁ beats 228/401  avg 1267       16%  blunt
 </pre>
 
 </details>
@@ -60,9 +60,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 62.4
+weighted average                        = 62.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

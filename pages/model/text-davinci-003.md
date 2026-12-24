@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁●▄▅▄▆█▆█▆▁   #475 of 489*    0.3%      1
+chat &amp; writing  ▁▁●▃▅▄▆█▆▇▆▁   #476 of 490*    0.3%      1
 math            ▁▂▃▆●▅█▄▂▁▁▁    #312 of 567     29%      2
 </pre>
 
-<details><summary>chat &amp; writing · #475 of 489 · 0.3% of its score</summary>
+<details><summary>chat &amp; writing · #476 of 490 · 0.3% of its score</summary>
 
 Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard</a>                       50.9%  ▂▂▂▂·▅·▃▂●▃▃ beats 14/18    medium · avg 61%       4.1%  sharp · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.392.pdf">OpenBookQA</a>                           81.6%  ▅▁▁▁▃▃▆█▁●▁▁ beats 103/108  easy · avg 79%         3.6%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.findings-emnlp.508.pdf">StrategyQA</a>                           71.5%  █····▂▂▁▂▂▂● beats 23/25    medium · avg 73%       2.2%  at its level · small run · several runs
-<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">BoolQ</a>                                67.7%  ▁····▁▂█▆▅●▄ beats 89/103   medium · avg 76%       1.7%  at its level · small run · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">BoolQ</a>                                67.7%  ▁····▁▂█▆▅●▄ beats 90/104   medium · avg 76%       1.7%  at its level · small run · several runs
 <a href="https://arxiv.org/html/2210.11416v5">TyDiQA-GoldP (1-shot, EM, 8-langu…</a>   43.7%  ▂··▂·▂▄▄·●██ beats 9/18     medium · avg 62%       1.7%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.743.pdf">COPA</a>                                 93.2%  ▁·▁▁▁▅▄█▆▂●▁ beats 64/68    very easy · avg 96%    1.5%  several runs
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   43.7%  ▂··▄·▂▆●▂█·▂ beats 7/14     medium · avg 55%       1.4%  at its level

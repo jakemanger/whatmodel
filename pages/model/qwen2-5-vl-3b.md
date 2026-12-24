@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-01 · 3.75B params · qwen-research
 
-**score 44.0** ±0.9 · #522 of 772 · from 14 benchmark results across 2 sources
+**score 43.9** ±0.9 · #525 of 772 · from 14 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 math                ▁▂▃▆●▄█▅▂▁▁▁   #331 of 467*     12%      1
-vision &amp; documents  ▁▁●▂▁▂▄▂▅▇█▄    #150 of 164    100%     14
+vision &amp; documents  ▁▁●▂▂▃▂▄▆█▃▁    #155 of 169    100%     14
 </pre>
 
 <details><summary>math · #331 of 467 · 12% of its score</summary>
@@ -31,7 +31,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #150 of 164 · 100% of its score</summary>
+<details><summary>vision &amp; documents · #155 of 169 · 100% of its score</summary>
 
 Beats [LLaVA-OneVision Qwen2 72B (ov-sft)](llava-onevision-qwen2-72b-ov.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank higher overall. Trails [Qwen3-VL 2B Instruct](qwen3-vl-2b-instruct.md) here, though they rank lower overall.
 
@@ -42,7 +42,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2502.13923v1">MMMU (val) (maker)</a>                   53.1%  ▂···●▂▂▂▄▄▄█ beats 1/16   medium · avg 62%        14%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MathVista (testmini) (maker)</a>         62.3%  ▃··▃●·▃█▅▅▅█ beats 3/16   medium · avg 70%        12%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">MMStar (maker)</a>                       55.9%  ▂··●▂▂·▄█▂▄▆ beats 1/16   medium · avg 66%        10%  at its level
-<a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     31.6%  ●·█·▅▃▃▃▅▅▃█ beats 0/16   medium · avg 47%       6.8%  at its level
+<a href="https://arxiv.org/html/2502.13923v1">MMMU Pro (maker)</a>                     31.6%  ●·█·▅▃▃▃▅▅▃█ beats 0/16   medium · avg 47%       6.9%  at its level
 <a href="https://arxiv.org/html/2502.13923v1">HallusionBench (maker)</a>               46.3%  ▃·●·▅▃▅▅▃▅█▅ beats 1/16   medium · avg 55%       4.1%  blunt · at its level
 <a href="https://arxiv.org/html/2502.13923v1">ChartQA (maker)</a>                      84.0%  ▂··▂·▂●·▅▂▆█ beats 3/17   very easy · avg 85%    4.0%  blunt
 <a href="https://arxiv.org/html/2502.13923v1">DocVQA (maker)</a>                       93.9%  ▃··▅●▅▃█▃█▅▅ beats 3/17   very easy · avg 95%    3.9%  blunt · maxed out
@@ -64,7 +64,7 @@ source                                    results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/html/2502.13923v1">Qwen (submitted / maker-reported)</a>              13   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="paper-2606.01348v3-chartarena"></a><a href="https://arxiv.org/html/2606.01348v3">ChartArena: Benchmarking Chart Parsing …</a>        1    4% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 44.0
+weighted average                                   = 43.9
 </pre>
 
 <sub>Licences: ChartArena: Benchmarking Chart Parsing across Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

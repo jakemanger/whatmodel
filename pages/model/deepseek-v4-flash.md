@@ -16,25 +16,25 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-agent tasks     ▁▁▄█▆▆▅●▅▂▁▁    #78 of 341     14%      9
-coding          ▁▁▁▃▆█▇▆▅●▂▁    #58 of 493     12%      4
-chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #83 of 417*    2.7%      1
+agent tasks     ▁▁▄█▆▆▅●▅▂▁▁    #78 of 341     13%      9
+coding          ▁▁▁▃▆██▇▅●▂▁    #59 of 494     12%      4
+chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #84 of 418*    2.6%      1
 math            ▁▂▃▆▇▄█●▂▁▁▁    #68 of 467     36%      4
 web search      ●█·········█      #3 of 3*    1.2%      1
 </pre>
 
-<details><summary>agent tasks · #78 of 341 · 14% of its score</summary>
+<details><summary>agent tasks · #78 of 341 · 13% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [Muse Spark 1.1](muse-spark-1-1.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Qwen3.8 27B](qwen3-8-27b.md), [Qwen4-35B-A3B](qwen4-35b-a3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 2.1 (maker)</a>           82.7%  ▁·▁·▁▁▄▃▅█●█ beats 64/85  hard · avg 33%          3.7%  sharp · small run · several runs
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 4.0 (maker)</a>            7.0%  ▁·▁▁·●▄▆▅█▇▃ beats 5/50   very hard · avg 0.4%    2.2%  sharp · small run
-<a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   31.9%  █▄·█·●·██▄·▄ beats 5/11   very hard · avg 6.0%    2.0%  at its level
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>      54.4%  ▁···▁··▁▁●▆█ beats 7/52   hard · avg 23%          1.7%  at its level · small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 2.1 (maker)</a>           82.7%  ▁·▁·▁▁▄▃▅▇●█ beats 64/87  hard · avg 33%          3.6%  sharp · small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 4.0 (maker)</a>            7.0%  ▁·▁▁·●▃▅▅█▇▃ beats 5/51   very hard · avg 0.4%    2.2%  sharp · small run
+<a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   31.9%  █▄·█·●·██▄·▄ beats 5/11   very hard · avg 6.0%    1.9%  at its level
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>      54.4%  ▁···▁··▁▁●▆█ beats 7/52   hard · avg 22%          1.7%  at its level · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Humanity's Last Exam with tools (…</a>   51.5%  ▁·▁▂▁▂▃▃●▅▄▁ beats 40/68  hard · avg 17%          1.2%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/blob/72e1d3230f6c080a530b0a1d46f8eb4602340597/README.md">Toolathlon-Verified (maker)</a>          70.3%  ▁·▁▁▄▃··▁●█▇ beats 9/21   medium · avg 36%        1.1%  at its level · small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/blob/72e1d3230f6c080a530b0a1d46f8eb4602340597/README.md">Toolathlon-Verified (maker)</a>          70.3%  ▁·▁▁▃▂··▁●█▇ beats 9/23   medium · avg 36%        1.1%  at its level · small run · several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Agents' Last Exam (pass@1, offici…</a>   25.2%  ●··········▄ beats 0/2    very hard · avg 7.9%    0.7%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Agents' Last Exam (metric/harness…</a>   25.2%  ▃·▃●█▅▅▃█·▅▃ beats 2/16   very hard · avg 8.1%    0.6%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Terminal-Bench 3.0 (maker)</a>            7.6%  █·●··██···██ beats 1/5    very hard · avg 3.0%    0.4%  noisy · small run
@@ -42,27 +42,27 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #58 of 493 · 12% of its score</summary>
+<details><summary>coding · #59 of 494 · 12% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1582.1  ▁▂▃▅▅▆▆●▅▃▁▁ beats 99/155  avg 1002                6.1%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1582.0  ▁▂▃▄▅▆▆●▅▃▁▁ beats 99/156  avg 1002                5.9%  sharp
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Luau Leetcode fully solved (Torpe…</a>   77.9%  ▁▁▁▁·▁▂▃▅▃●▇ beats 29/49   hard · avg 18%          2.6%  sharp · at its level
-<a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   31.9%  █▄·█·●·██▄·▄ beats 5/11    very hard · avg 6.0%    2.0%  at its level
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>      54.4%  ▁···▁··▁▁●▆█ beats 7/52    hard · avg 23%          1.7%  at its level · small run · several runs
+<a href="https://arxiv.org/html/2609.21562v2">GameLogicBench solve rate (72 God…</a>   31.9%  █▄·█·●·██▄·▄ beats 5/11    very hard · avg 6.0%    1.9%  at its level
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">DeepSWE v1.1 (resolved) (maker)</a>      54.4%  ▁···▁··▁▁●▆█ beats 7/52    hard · avg 22%          1.7%  at its level · small run · several runs
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #83 of 417 · 2.7% of its score</summary>
+<details><summary>chat &amp; writing · #84 of 418 · 2.6% of its score</summary>
 
 Beats [Claude Haiku 5.5](claude-haiku-5-5.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md), [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md), [Gemma 4 31B](gemma-4-31b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1435.8  ▁▁▁▃▃▂▄▇▅●▇▁ beats 301/400  avg 1267      2.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1435.7  ▁▁▁▃▃▂▄▇▅●▇▁ beats 301/401  avg 1267      2.6%  blunt
 </pre>
 
 </details>
@@ -74,7 +74,7 @@ Beats [Grok 4.7](grok-4-7.md), [Gemini 3.5 Flash](gemini-3-5-flash.md), [GLM-5.3
 <pre>
 test                             result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>            24.4%  ▁▂▁▂●▆▃▃▂▁▁▂ beats 28/90    very hard · avg 0.1%     18%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>         57.5%  ▁··▁▁▂▄▄●▆▄▃ beats 46/109   very hard · avg 1.5%     16%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>         57.5%  ▁··▁▁▂▄▄●▆▄▃ beats 46/109   very hard · avg 1.5%     17%  sharp · at its level
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">MathArena Apex (pass@1) (maker)</a>   58.6%  ▄····▄···●█▄ beats 2/5      hard · avg 20%          1.1%  at its level · small run
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>          94.4%  ▂▂▃▂▂▂▅▅▆●▂█ beats 165/231  very hard · avg 7.9%    0.7%  sharp · maxed out · noisy
 </pre>
@@ -94,18 +94,18 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         91.0%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 196/242  hard · avg 41%          6.8%  sharp · small run · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         91.0%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 196/242  hard · avg 41%          6.7%  sharp · small run · several runs
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                32.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 110/180  very hard · avg 5.7%    4.8%  sharp · at its level · noisy
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">KMMLU-HARD (Daekeun Kim, zero-sho…</a>   74.2%  █···▁▁▁▂▃·●▂ beats 17/23    very hard · avg 29%     4.8%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         34.0%  ▆·▃█●▆▄▂▁▁▁▁ beats 62/103   very hard · avg 9.3%    4.8%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                32.0%  █▁▁▁▂▄●▆▂▁▁▁ beats 110/180  very hard · avg 5.7%    4.7%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         34.0%  ▆·▃█●▆▄▂▁▁▁▁ beats 62/103   very hard · avg 9.3%    4.7%  sharp · noisy
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">NL2Repo (maker)</a>                      54.2%  ▂▂▂·▅▃▆█▃●▆▅ beats 22/30    hard · avg 17%          2.2%  at its level · small run · several runs
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">CLIcK Korean (Daekeun Kim)</a>           90.6%  ▆▄▄▄█▄▂·●█·▄ beats 17/23    medium · avg 58%        2.1%  typical
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">Humanity's Last Exam (maker)</a>         37.8%  ▁▁▁▄▆▇▅█●▂▂▁ beats 99/122   very hard · avg 5.7%    1.8%  at its level · small run
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">HAE-RAE 1.0 (Daekeun Kim)</a>            91.9%  ▄▄▄▂▂█▂▄▂●▂▄ beats 17/22    medium · avg 63%        1.6%  typical
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">CyberGym (maker)</a>                     76.7%  ▂··▂··▂●█·▄▂ beats 5/13     medium · avg 44%        1.5%  small run · several runs
-<a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">KoBALT-700 (Daekeun Kim)</a>             73.3%  ●▄█·····▄··▄ beats 0/5      medium · avg 42%        1.5%  at its level
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">CyberGym (maker)</a>                     76.7%  ▂··▂··▂●█·▆▂ beats 5/14     medium · avg 44%        1.5%  small run · several runs
+<a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">KoBALT-700 (Daekeun Kim)</a>             73.3%  ●▄█·····▄··▄ beats 0/5      medium · avg 42%        1.4%  at its level
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">KMMLU-Pro (Daekeun Kim)</a>              79.2%  ●·▄█·····▄·▄ beats 0/5      medium · avg 48%        1.3%  typical
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    33.6%  ▁▃▂▂●█▄▄▄·▁▁ beats 37/114   very hard · avg 6.6%    1.2%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    33.6%  ▁▃▂▂●█▄▄▄·▁▁ beats 37/114   very hard · avg 6.5%    1.2%  at its level · noisy
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/blob/72e1d3230f6c080a530b0a1d46f8eb4602340597/README.md">AutomationBench (Public) (maker)</a>     25.1%  ●····▄··▄·█▄ beats 0/6      very hard · avg 7.8%    1.1%  at its level · small run · several runs
 <a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">RobloxQA v2.0 multiple choice (To…</a>   91.8%  ▁▁▃▁█●▃▃▆▂▂▂ beats 20/49    easy · avg 78%          0.9%  maxed out
 <a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">MuSR Korean (Daekeun Kim)</a>            81.2%  █·····●██·██ beats 1/5      medium · avg 47%        0.9%  typical
@@ -122,12 +122,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        7   48% ▇▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        7   49% ▇▇▇▇▇▇
 <a name="card2-deepseek-ai-deepseek-v4-1-flash"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/dba1be0a40aa45a94ad051997016db3960a90277/README.md">deepseek-ai/DeepSeek-V4.1-Flash model c…</a>       14   18% ▇▇
 <a name="korean-personal-benchmark-runs"></a><a href="https://github.com/daekeun-ml/evaluate-llm-on-korean-dataset/blob/106ed712b5b88f0e531d5fa503bfed76ac31396e/docs/RESULTS.md">Daekeun Kim Korean LLM benchmark runs</a>           6   12% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    9% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2    9% ▇
 <a name="card3-deepseek-ai-deepseek-v4-flash-vision-exp"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">deepseek-ai/DeepSeek-V4-Flash-Vision-Ex…</a>        7    6% ▇
-<a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    4% ▇
+<a name="roblox-llm-leaderboard"></a><a href="https://huggingface.co/spaces/TorpedoSoftware/Roblox-LLM-Leaderboard/blob/3fcd29933bf7276ce5470d9de8c235fe5684fc43/data/leaderboard.json">Roblox LLM Leaderboard</a>                          2    3% ▇
 <a name="paper-2609.21562v2-gamelogicbench"></a><a href="https://arxiv.org/html/2609.21562v2">GameLogicBench: Evaluating Coding Agent…</a>        1    2% ▇
 <a name="card2-deepseek-ai-deepseek-v4-pro-0813"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/blob/72e1d3230f6c080a530b0a1d46f8eb4602340597/README.md">deepseek-ai/DeepSeek-V4-Pro-0813 model …</a>        2    1% ▇
 prior: pull toward the middle                        0% ▇

@@ -6,7 +6,7 @@
 
 IBM · released 2024-12 · 1.3B params (0.4B active) · apache-2.0
 
-**score 30.8** ±1.7 · #695 of 772 · from 6 benchmark results across 1 source · † no independently run results verified
+**score 30.8** ±1.7 · #694 of 772 · from 6 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▆█▇▁   #369 of 417*    9.2%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▆▇▇▁   #370 of 418*    9.2%      1
 math            ▁▂●▆▇▄█▅▂▁▁▁   #424 of 467*     36%      1
 </pre>
 
-<details><summary>chat &amp; writing · #369 of 417 · 9.2% of its score</summary>
+<details><summary>chat &amp; writing · #370 of 418 · 9.2% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ Beats [Yi 34B Chat](yi-34b-chat.md), [Llama 3 8B Instruct](llama-3-8b.md), [Comm
 
 <pre>
 test           result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">GSM8K (maker)</a>   33.9%  ▂▂▂▁▃▄●▆▇█▇▄ beats 65/217  very easy · avg 86%     36%  sharp · at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">GSM8K (maker)</a>   33.9%  ▂▂▂▁▃▄●▆▇█▇▄ beats 65/218  very easy · avg 86%     36%  sharp · at its level
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ test                   result  vs the others in its run   difficulty        coun
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">ARC Challenge (maker)</a>   42.7%  ▄▁▂▂▄●█▅▂▃▁▁ beats 62/145  easy · avg 78%       22%  sharp
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">WinoGrande (maker)</a>      62.4%  ▁▁▁▁▂▁▁▄●█▃▁ beats 46/133  medium · avg 81%     12%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">HellaSwag (maker)</a>       66.0%  ▁▁▁▂▂▂▄●██▄▂ beats 57/137  easy · avg 87%       12%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            26.1%  ▁●▁▁▁▂▂▅█▇▅▄ beats 5/225   easy · avg 75%      8.6%  typical
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            26.1%  ▁●▁▁▁▂▂▅█▇▆▄ beats 5/227   easy · avg 75%      8.6%  typical
 </pre>
 
 </details>

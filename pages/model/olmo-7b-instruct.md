@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          █··········●       #1 of 2*     13%      1
-chat &amp; writing  ▁▁●▄▅▄▆█▆█▇▁   #406 of 417*     44%      2
+chat &amp; writing  ▁▁●▄▅▄▆█▆▇▇▁   #407 of 418*     44%      2
 math            █··········●       #1 of 2*     17%      1
 </pre>
 
@@ -30,14 +30,14 @@ test                               result  vs the others in its run  difficulty 
 
 </details>
 
-<details><summary>chat &amp; writing · #406 of 417 · 44% of its score</summary>
+<details><summary>chat &amp; writing · #407 of 418 · 44% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating rating (bias-aware re-…</a>   995.0  ▂▁▂▁●▇█▆▇▄▂▂ beats 13/95   avg 1195       23%  typical
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1073.8  ▁▁●▃▃▂▄▇▅█▇▁ beats 13/400  avg 1267       21%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1073.9  ▁▁●▃▃▂▄▇▅█▇▁ beats 13/401  avg 1267       21%  blunt
 </pre>
 
 </details>
@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test           result  vs the others in its run   difficulty      counts  why
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">GSM8K (maker)</a>   11.0%  ▂▂▂▁●▄▄▆▇█▇▄ beats 35/217  easy · avg 66%     17%  sharp · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">GSM8K (maker)</a>   11.0%  ▂▂▂▁●▄▄▆▇█▇▄ beats 35/218  easy · avg 66%     17%  sharp · small run
 </pre>
 
 </details>
@@ -56,7 +56,7 @@ test           result  vs the others in its run   difficulty      counts  why
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2402.00838v4#A5.T8">BIG-Bench Hard (maker)</a>               35.8%  ▁▁▁▁▂●▅▆█▃▃▁ beats 25/156  medium · avg 70%     14%  sharp · small run
-<a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         46.1%  ▁▁▁▁▁▂▂●█▇▅▄ beats 43/225  medium · avg 73%    7.5%  noisy · small run
+<a href="https://arxiv.org/html/2402.00838v4#A5.T8">MMLU (maker)</a>                         46.1%  ▁▁▁▁▁▂▂●█▇▆▄ beats 43/227  medium · avg 73%    7.5%  noisy · small run
 <a href="https://arxiv.org/html/2402.00838v4#A5.T8">Tulu 2: TyDiQA gold passage, 1-sh…</a>   21.7%  ●··▂▂▃▂▂█▅▁▂ beats 0/27    medium · avg 55%    2.4%  blunt · at its level · small run
 </pre>
 
@@ -70,7 +70,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2402.00838v4"></a><a href="https://arxiv.org/html/2402.00838v4#A5.T8">OLMo: Accelerating the Science of Langu…</a>        5   55% ▇▇▇▇▇▇▇
 <a name="paper-2409.00696v3-polyrating"></a><a href="https://arxiv.org/html/2409.00696v3#A6.T7">Polyrating: A Cost-Effective and Bias-A…</a>        1   23% ▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   21% ▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   21% ▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 31.6
 </pre>

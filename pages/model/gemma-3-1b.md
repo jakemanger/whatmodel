@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ●▁▄█▆▆▅▃▅▂▁▁   #341 of 341    2.3%      2
-coding          ▁▁▁●▆█▇▆▅▄▂▁   #471 of 493     10%      4
-chat &amp; writing  ▁▁▁▄▅●▆█▆█▇▁   #322 of 417    7.5%      4
+coding          ▁▁▁●▆██▇▅▄▂▁   #472 of 494     10%      4
+chat &amp; writing  ▁▁▁▄▅●▆█▆▇▇▁   #323 of 418    7.5%      4
 math            ▁▂▃●▇▄█▅▂▁▁▁   #404 of 467     34%      6
 </pre>
 
@@ -34,21 +34,21 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #471 of 493 · 10% of its score</summary>
+<details><summary>coding · #472 of 494 · 10% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    41.5%  ▁▁▁▁▂▂●▆█▅▂▁ beats 70/210  easy · avg 84%      5.8%  sharp · at its level
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         35.2%  ▁▁▁●▅█▆▆▄▁▂▁ beats 10/93   easy · avg 72%      2.5%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         35.2%  ▁▁▁●▅█▆▆▄▂▂▁ beats 10/94   easy · avg 72%      2.5%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>    1.9%  ●···▁▁▁█▇▃▄▁ beats 0/39    hard · avg 24%      0.9%  too hard for it
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>                6.4%  ●·······▂▂█▆ beats 0/11    medium · avg 44%    0.6%  typical
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #322 of 417 · 7.5% of its score</summary>
+<details><summary>chat &amp; writing · #323 of 418 · 7.5% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 

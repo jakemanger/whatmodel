@@ -26,7 +26,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [DeepSeek V3 0324](deepseek-v3-0324.md), 
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    49.9%  ▆·▂·▄▂▂▂▂█▄● beats 16/18   medium · avg 50%     18%  sharp · at its level · several runs
-<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▁▃▄▄●▇█▇▄ beats 98/217  easy · avg 69%      8.1%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2210.11399v2">GSM8K (maker)</a>   58.5%  ▂▂▂▁▃▄▄●▇█▇▄ beats 98/218  easy · avg 69%      8.1%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -44,7 +44,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2210.11399v2">WinoGrande (maker)</a>                   82.6%  ▁▁▁▁▂▁▁▄▇█▃● beats 129/133  easy · avg 85%         3.4%  at its level
 <a href="https://arxiv.org/html/2210.11399v2">TriviaQA (maker)</a>                     76.4%  ▁▁▂▂▄▄▃▆▅█●▃ beats 74/82    easy · avg 81%         3.1%  typical
 <a href="https://arxiv.org/html/2210.11399v2">OpenBookQA (maker)</a>                   53.6%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 84/108   medium · avg 56%       2.8%  at its level · small run
-<a href="https://arxiv.org/html/2210.11399v2">BoolQ (maker)</a>                        88.8%  ▁····▁▂█▆▅▆● beats 101/103  easy · avg 90%         2.5%  typical
+<a href="https://arxiv.org/html/2210.11399v2">BoolQ (maker)</a>                        88.8%  ▁····▁▂█▆▅▆● beats 102/104  easy · avg 90%         2.5%  typical
 <a href="https://arxiv.org/html/2210.11399v2">HellaSwag (maker)</a>                    84.1%  ▁▁▁▂▂▂▄▆██●▂ beats 124/137  easy · avg 87%         2.5%  typical
 <a href="https://arxiv.org/html/2210.11399v2">COPA (maker)</a>                         96.0%  ▁·▁▁▁▅▄█▆▂●▁ beats 65/68    very easy · avg 95%    1.4%  small run
 <a href="https://arxiv.org/html/2210.11399v2">LAMBADA (OpenAI version), last-wo…</a>   80.5%  ▁·····▁▁▃▃█● beats 86/86    easy · avg 85%         1.1%  blunt

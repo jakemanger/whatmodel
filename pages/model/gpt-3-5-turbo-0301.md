@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-coding          ▁▁▁▃▅●█▇▅▃▂▁   #373 of 563     33%      5
-chat &amp; writing  ▁▁▁▄●▄▆█▆█▆▁   #406 of 489     14%      3
+coding          ▁▁▁▃▅●█▆▅▃▂▁   #374 of 564     33%      5
+chat &amp; writing  ▁▁▁▃●▄▆█▆▇▆▁   #407 of 490     14%      3
 math            ▁▂▃▆█●█▄▂▁▁▁   #264 of 567    7.9%      3
 </pre>
 
-<details><summary>coding · #373 of 563 · 33% of its score</summary>
+<details><summary>coding · #374 of 564 · 33% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -31,12 +31,12 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/evalplus/evalplus.github.io/blob/87418456d3a8c2bc6265f24ff91d2dd0e7993f4b/results.json">HumanEval+</a>                           66.5%  ▁·▁▁▁▃▄▄▄●▃▁ beats 63/99  easy · avg 72%       13%  sharp · at its level
 <a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/edit_leaderboard.yml">Aider code editing (133 Exercism …</a>   57.9%  ▁·▁▂▄▁▆●█▆▂▂ beats 27/62  medium · avg 53%    4.4%  sharp · at its level
 <a href="https://arxiv.org/html/2311.10702v2">Tulu 2: CodexEval pass@10</a>            88.4%  ▃▃▃·▆▃▃█▃▂▂● beats 25/25  easy · avg 84%      1.0%  sharp
-<a href="https://aclanthology.org/2023.emnlp-industry.73.pdf">MBPP</a>                                 59.7%  ▁▁▁▃▅█▆▆●▁▂▁ beats 82/93  easy · avg 69%         —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.emnlp-industry.73.pdf">MBPP</a>                                 59.7%  ▁▁▁▃▅█▆▆●▂▂▁ beats 82/94  easy · avg 69%         —  not counted yet: no other model in the …
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #406 of 489 · 14% of its score</summary>
+<details><summary>chat &amp; writing · #407 of 490 · 14% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -78,7 +78,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2311.10702v2">MMLU</a>                                 67.9%  ▁▁▃▃▄█▄▁●··▁ beats 24/25    easy · avg 74%         1.4%  at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.743.pdf">COPA</a>                                 96.3%  ▁·▁▁▁▅▄█▆▂▁● beats 66/68    very easy · avg 96%    1.1%  several runs
 <a href="https://arxiv.org/html/2312.06281v2">EQ-Bench v1 (60 questions, paper …</a>   47.6%  ▂··▄·▂▆▄●█·▂ beats 9/14     medium · avg 55%       1.0%  at its level
-<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">BoolQ</a>                                67.7%  ▁····▁▂█▆▅▆● beats 103/103  medium · avg 76%       1.0%  at its level · small run · several runs
+<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">BoolQ</a>                                67.7%  ▁····▁▂█▆▅▆● beats 104/104  medium · avg 76%       1.0%  at its level · small run · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.689.pdf">clembench v1.0 clemscore (self-pl…</a>   37.0%  ▄······▄·●·▄ beats 2/4      medium · avg 40%       1.0%  at its level
 <a href="https://aclanthology.org/2023.blackboxnlp-1.7.pdf">Integer-sequence completion, unam…</a>   77.6%  ▄········▄·● beats 2/3      easy · avg 74%         0.9%  at its level
 <a href="https://aclanthology.org/2023.blackboxnlp-1.7.pdf">Integer-sequence explanation as P…</a>   50.2%  █······█··●█ beats 2/3      medium · avg 48%       0.9%  at its level
@@ -105,7 +105,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.emnlp-main.81.pdf">SciQ</a>                                 60.7%  ●·▁▂▂▃▆▃▇▆█▂ beats 1/51     very easy · avg 97%    0.0%  blunt · maxed out · noisy · small run
 <a href="https://aclanthology.org/2023.findings-acl.29.pdf">TriviaQA</a>                             85.9%  ▁▁▂▂▄▄▃▆▅█▅● beats 79/82    easy · avg 74%            —  not counted yet: no other model in the …
 <a href="https://aclanthology.org/2023.findings-acl.29.pdf">Natural Questions (closed book)</a>      48.1%  ▂▁▁▁▂▄▄▃▅█▅● beats 68/68    medium · avg 50%          —  not counted yet: no other model in the …
-<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">DROP</a>                                 57.6%  ▃▅█▅·▃·●▄▂▁▃ beats 28/44    medium · avg 59%          —  not counted yet: no other model in the …
+<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">DROP</a>                                 57.6%  ▃▅█▅·▃·●▄▂▁▃ beats 28/45    medium · avg 59%          —  not counted yet: no other model in the …
 </pre>
 
 </details>

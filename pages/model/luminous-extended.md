@@ -24,7 +24,7 @@ Score within the [ARC Challenge](https://whatmodel.sh/?set=arc-challenge%40first
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">COPA (maker)</a>                         84.0%  ▁·▁▁▁▅▄●▆▂▁▁ beats 40/68   easy · avg 86%          17%  sharp · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">OpenBookQA (maker)</a>                   29.4%  ▅▁▁●▃▃▆█▁▃▁▁ beats 25/108  very hard · avg 29%     11%  sharp · small run
-<a href="https://aleph-alpha.com/luminous-performance-benchmarks/">BoolQ (maker)</a>                        69.1%  ▁····▁▂█●▅▆▄ beats 49/103  medium · avg 70%        10%  at its level · small run
+<a href="https://aleph-alpha.com/luminous-performance-benchmarks/">BoolQ (maker)</a>                        69.1%  ▁····▁▂█●▅▆▄ beats 49/104  medium · avg 70%        10%  at its level · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">TriviaQA (maker)</a>                     28.7%  ▁▁▂▂▄▄●▆▅█▅▃ beats 28/82   hard · avg 28%          10%  at its level · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">WinoGrande (maker)</a>                   67.3%  ▁▁▁▁▂▁▁▄●█▃▁ beats 74/133  hard · avg 67%         7.2%  at its level · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">ARC Challenge (maker)</a>                40.7%  ▄▁▂▂▄●█▅▂▃▁▁ beats 53/145  hard · avg 40%         7.1%  small run

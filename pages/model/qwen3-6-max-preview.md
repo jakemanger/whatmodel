@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄█▆▆●▃▅▂▁▁   #92 of 341*     21%      1
-coding          ▁▁▁▃▆█▇▆●▄▂▁   #84 of 493*     43%      2
-chat &amp; writing  ▁▁▁▄▅▄▆█▆█●▁   #54 of 417*    9.4%      1
+coding          ▁▁▁▃▆██▇●▄▂▁   #85 of 494*     42%      2
+chat &amp; writing  ▁▁▁▄▅▄▆█▆▇●▁   #54 of 418*    9.3%      1
 math            ▁▂▃▆▇▄█●▂▁▁▁   #94 of 467*    3.4%      1
 </pre>
 
@@ -33,25 +33,25 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 </details>
 
-<details><summary>coding · #84 of 493 · 43% of its score</summary>
+<details><summary>coding · #85 of 494 · 42% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty      counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">SWE-bench Verified</a>          76.7%  ▁··▁·▁▂▁▄●▄▁ beats 20/29   hard · avg 20%     21%  sharp · at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1481.7  ▁▂▃▅▅●▆█▅▃▁▁ beats 69/155  avg 1002           21%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1481.5  ▁▂▃▄▅●▆█▅▃▁▁ beats 69/156  avg 1002           21%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #54 of 417 · 9.4% of its score</summary>
+<details><summary>chat &amp; writing · #54 of 418 · 9.3% of its score</summary>
 
-Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [MiniMax-M4](minimax-m4.md), [Mistral 5 Flash (Preview)](mistral-5-flash.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [Kimi K3.2 Flash](kimi-k3-2-flash.md), [MiniMax-M4](minimax-m4.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1459.9  ▁▁▁▃▃▂▄▇▅█●▁ beats 340/400  avg 1267      9.4%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1459.6  ▁▁▁▃▃▂▄▇▅█●▁ beats 341/401  avg 1267      9.3%  blunt
 </pre>
 
 </details>
@@ -74,7 +74,7 @@ test                          result  vs the others in its run    difficulty    
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          20.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 84/180   very hard · avg 5.7%     15%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   19.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 35/103   very hard · avg 9.3%     13%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   87.4%  ▁▁▁▁▂▃▅▄▄●█▃ beats 159/242  hard · avg 40%           12%  sharp
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              52.0%  ▁▃▂▂▆█●▄▄·▁▁ beats 76/114   very hard · avg 6.6%    4.1%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              52.0%  ▁▃▂▂▆█●▄▄·▁▁ beats 76/114   very hard · avg 6.5%    4.2%  at its level · noisy
 </pre>
 
 </details>
@@ -86,7 +86,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                         results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#swe_bench_verified.csv">Epoch AI</a>                             6   69% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   31% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   30% ▇▇▇▇
 prior: pull toward the middle             0% ▇
 weighted average                        = 69.3
 </pre>

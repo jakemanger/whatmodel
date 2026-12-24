@@ -6,7 +6,7 @@
 
 Anthropic · released 2026-12 · proprietary
 
-**score 82.8** ±0.9 · #7 of 772 · from 12 benchmark results across 4 sources
+**score 82.6** ±0.8 · #6 of 772 · from 12 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,26 +16,26 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▆▅▃▅▂●▁     #4 of 341     29%      3
+agent tasks  ▁▁▄█▆▆▅▃▅▂●▁     #5 of 341     29%      3
 math         ▁▂▃▆▇▄█▅●▁▁▁   #44 of 467*    0.1%      1
 </pre>
 
-<details><summary>agent tasks · #4 of 341 · 29% of its score</summary>
+<details><summary>agent tasks · #5 of 341 · 29% of its score</summary>
 
-Beats [Claude Opus 5.6](claude-opus-5-6.md), [Gemini 4 Neon](gemini-4-neon.md), [GPT-6.2 Astra](gpt-6-2-astra.md) here, though they rank higher overall. Trails [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank lower overall.
+Beats [Gemini 4 Neon](gemini-4-neon.md) here, though they rank higher overall. Trails [Claude Opus 5.5](claude-opus-5-5.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.2480 IPS  ▁▁▁▂▂█▂▂▂▁●▁ beats 81/84  avg -0.532 IPS           19%  sharp
-<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=224">Terminal-Bench 4.1 (maker)</a>               67.9%  ▁▁▁▁▁▁▂▃▃▆█● beats 40/42  very hard · avg 1.1%    5.8%  sharp · at its level · small run
-<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=237">Chartography with tools (maker)</a>          89.4%  ▂·······▂▂▅● beats 7/10   very hard · avg 6.6%    4.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.2412 IPS  ▁▁▁▃▃█▃▂▂▁●▁ beats 81/85  avg -0.534 IPS           19%  sharp
+<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=224">Terminal-Bench 4.1 (maker)</a>               67.9%  ▁▁▁▁▁▁▂▃▃▆█● beats 40/42  very hard · avg 1.1%    6.2%  sharp · at its level · small run
+<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=237">Chartography with tools (maker)</a>          89.4%  ▂·······▂▂▅● beats 7/10   very hard · avg 6.3%    4.3%  sharp
 </pre>
 
 </details>
 
 <details><summary>math · #44 of 467 · 0.1% of its score</summary>
 
-Trails [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank lower overall.
+Trails [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 
 <pre>
 test                      result  vs the others in its run    difficulty            counts  why
@@ -52,9 +52,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>           87.5%  ▂▆▇█▂▆▁▃▃●▄▂ beats 49/56    very hard · avg 0.6%     17%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         86.0%  ▆·▃██▆▄●▁▁▁▁ beats 97/103   very hard · avg 9.3%     14%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                57.0%  █▁▁▁▂▄▃▆●▁▁▁ beats 157/180  very hard · avg 5.7%     11%  sharp · noisy
-<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=258">Global-MMLU (maker)</a>                  93.6%  ▃▃··▃▃·●▃▃·▃ beats 4/9      medium · avg 67%        3.3%  maxed out
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/1280075624872c5241c613b0c9ef641c8dde7bb1/leaderboard.json">Icelandic LLM Leaderboard average…</a>   74.5%  ▂▂▄▂▃▃▂█▇██● beats 49/51    very hard · avg 15%     2.9%  at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    72.4%  ▁▃▂▂▆█▄▄●·▁▁ beats 102/114  very hard · avg 6.6%    2.5%  at its level · noisy
+<a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=258">Global-MMLU (maker)</a>                  93.6%  ▃▃··▃▃·●▃▃·▃ beats 4/9      medium · avg 66%        3.4%  maxed out
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/1280075624872c5241c613b0c9ef641c8dde7bb1/leaderboard.json">Icelandic LLM Leaderboard average…</a>   74.5%  ▂▂▄▂▃▃▂█▇██● beats 49/51    very hard · avg 14%     2.9%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    72.4%  ▁▃▂▂▆█▄▄●·▁▁ beats 102/114  very hard · avg 6.5%    2.5%  at its level · noisy
 <a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=226">Terminal-Bench Science 0.1 (avera…</a>   74.9%  ██··█····●·█ beats 3/4      hard · avg 22%          1.4%  at its level · small run
 </pre>
 
@@ -67,11 +67,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">Epoch AI</a>                                        6   63% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
-<a name="first-party-anthropic-scores"></a><a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=224">Anthropic system cards and model announ…</a>        4   14% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
+<a name="first-party-anthropic-scores"></a><a href="https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=224">Anthropic system cards and model announ…</a>        4   15% ▇▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/1280075624872c5241c613b0c9ef641c8dde7bb1/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    3% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 82.8
+weighted average                                   = 82.6
 </pre>
 
 <sub>Licences: Epoch AI ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>

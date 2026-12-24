@@ -6,7 +6,7 @@
 
 Alibaba · released 2024-09 · 1.54B params · apache-2.0
 
-**score 46.4** ±1.8 · #472 of 772 · from 3 benchmark results across 1 source · † no independently run results verified
+**score 46.5** ±1.8 · #469 of 772 · from 3 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -40,7 +40,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                             results  share of the score
 <a name="first-party-qwen-scores"></a><a href="https://arxiv.org/html/2409.12122v1">Qwen (submitted / maker-reported)</a>        3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                 1% ▇
-weighted average                            = 46.4
+weighted average                            = 46.5
 </pre>
 
 ## How to run it

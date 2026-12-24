@@ -6,7 +6,7 @@
 
 Sber · released 2026-07 · 0.6B params · mit
 
-**score 45.1** ±7.0 · #128 of 174 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 45.1** ±7.0 · #129 of 175 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">Common Voice English WER (version…</a>   21.5%  █···●·█····█ beats 1/3    avg 18%        62%  typical
-<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">FLEURS English test WER (maker)</a>       9.4%  ▁··▁▁▁●▂▄█▂▁ beats 8/69   avg 6.3%       19%  blunt
+<a href="https://huggingface.co/ai-sage/GigaAM-Multilingual/blob/2f8a57144e6ec3adfd32fe0484d9ea9913305bc8/README.md">FLEURS English test WER (maker)</a>       9.4%  ▁··▁▁▁●▂▄█▂▂ beats 8/71   avg 6.2%       19%  blunt
 </pre>
 
 </details>

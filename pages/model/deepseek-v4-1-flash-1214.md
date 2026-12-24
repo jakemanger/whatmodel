@@ -6,7 +6,7 @@
 
 DeepSeek · released 2026-12 · 552B params (16B active) · mit
 
-**score 77.3** ±1.2 · #24 of 772 · from 5 benchmark results across 4 sources
+**score 76.9** ±1.1 · #25 of 772 · from 6 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -15,30 +15,42 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <sub>● marks DeepSeek V4.1 Flash 1214 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▆▅▃●▂▁▁    #29 of 341     63%      2
-coding       ▁▁▁▃▆█▇▆▅▄●▁   #17 of 493*     30%      1
+task                vs the others         rank  counts  tests
+agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #29 of 341     58%      2
+coding              ▁▁▁▃▆██▇▅▄●▁   #18 of 494*     27%      1
+vision &amp; documents  ▁▁▂▂▂▃▂▄▆●▃▁   #31 of 169*    8.3%      1
 </pre>
 
-<details><summary>agent tasks · #29 of 341 · 63% of its score</summary>
+<details><summary>agent tasks · #29 of 341 · 58% of its score</summary>
 
-Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank lower overall.
+Beats [GPT-5.6 Sol](gpt-5-6-sol.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [Kimi K3.1 Pro](kimi-k3-1-pro.md), [GPT-5.4 Pro](gpt-5-4-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0556 IPS  ▁▁▁▂▂█●▂▂▁▁▁ beats 59/84  avg -0.532 IPS           37%  sharp
-<a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.1</a>                       57.0%  ▁▁▁▁·▃▁▃▄▄▆● beats 27/35  very hard · avg 1.1%     26%  sharp · at its level · several runs
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0541 IPS  ▁▁▁▃▃█●▂▂▁▁▁ beats 59/85  avg -0.534 IPS           34%  sharp
+<a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.1</a>                       57.0%  ▁▁▁▁·▃▁▃▄▄▆● beats 27/35  very hard · avg 1.1%     24%  sharp · at its level · several runs
 </pre>
 
 </details>
 
-<details><summary>coding · #17 of 493 · 30% of its score</summary>
+<details><summary>coding · #18 of 494 · 27% of its score</summary>
 
-Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [MiniMax-M4](minimax-m4.md) here, though they rank lower overall.
+Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Gemini 4 Hydrogen](gemini-4-hydrogen.md), [Gemini 4 Argon](gemini-4-argon.md) here, though they rank higher overall. Trails [Qwen4-Max](qwen4-max.md), [MiniMax-M4](minimax-m4.md), [Kimi K3.2 Flash](kimi-k3-2-flash.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1705.3  ▁▂▃▅▅▆▆█●▃▁▁ beats 139/155  avg 1002       30%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1700.8  ▁▂▃▄▅▆▆█●▃▁▁ beats 139/156  avg 1002       27%  sharp
+</pre>
+
+</details>
+
+<details><summary>vision &amp; documents · #31 of 169 · 8.3% of its score</summary>
+
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank lower overall.
+
+<pre>
+test                             result  vs the others in its run    difficulty  counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1279.1  ▁▁▂▂▁▂▄▃▅●▄▁ beats 138/167  avg 1071      8.3%  blunt
 </pre>
 
 </details>
@@ -47,7 +59,7 @@ test                       result  vs the others in its run    difficulty  count
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json">Icelandic LLM Leaderboard average…</a>   51.0%  ▂▂▄▂▃▃▂●▇██▃ beats 25/51  very hard · avg 15%    6.5%  at its level
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json">Icelandic LLM Leaderboard average…</a>   51.0%  ▂▂▄▂▃▃▂●▇██▃ beats 25/51  very hard · avg 14%    6.1%  at its level
 </pre>
 
 </details>
@@ -58,12 +70,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   67% ▇▇▇▇▇▇▇▇
-<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1   15% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   69% ▇▇▇▇▇▇▇▇
+<a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/0257a887b46975cebd7bdd607c45436c430d6472/leaderboard/submissions/2026-12-16-4-1-0-openrouter-deepseek-deepseek-v4-1-flash-1214-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1   14% ▇▇
 <a name="deepseek-1214-card"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md">DeepSeek V4.1 Flash 1214 model card (su…</a>        1   11% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/002f21ef8a80ca9d15f6ae0a3e761d09b94847b1/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    6% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 77.3
+weighted average                                   = 76.9
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Terminal-Bench 4.0 official leaderboard submissions ([Apache-2.0](../../licenses/terminal-bench-leaderboard-submissions-Apache-2.0.txt)) · Miðeind Icelandic LLM Leaderboard ([CC BY 4.0](../../licenses/mideind-icelandic-llm-leaderboard-CC-BY-4.0.txt))</sub>

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others            rank  counts  tests
 agent tasks                 not ranked yet       —      4
-coding       ▁▁▁▃▆█▇●▅▄▂▁     #187 of 493*    9.0%      4
+coding       ▁▁▁▃▆██●▅▄▂▁     #187 of 494*    9.0%      4
 math         ▁▂▃▆▇▄█●▂▁▁▁      #81 of 467*     16%      1
 </pre>
 
@@ -33,7 +33,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #187 of 493 · 9.0% of its score</summary>
+<details><summary>coding · #187 of 494 · 9.0% of its score</summary>
 
 Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Tencent · 220B params (12B active) · tencent-hy-license
 
-**score 71.3** ±1.3 · #76 of 772 · from 3 benchmark results across 2 sources
+**score 71.3** ±1.4 · #77 of 772 · from 3 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▆▅●▅▂▁▁   #69 of 341*     61%      2
-coding       ▁▁▁▃▆█▇▆▅●▂▁   #59 of 493*     38%      1
+agent tasks  ▁▁▄█▆▆▅●▅▂▁▁   #70 of 341*     62%      2
+coding       ▁▁▁▃▆██▇▅●▂▁   #60 of 494*     37%      1
 </pre>
 
-<details><summary>agent tasks · #69 of 341 · 61% of its score</summary>
+<details><summary>agent tasks · #70 of 341 · 62% of its score</summary>
 
-Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), [Qwen3.8-Flash-Next](qwen3-8-flash-next.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
+Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0406 IPS  ▁▁▁▂●█▂▂▂▁▁▁ beats 25/84  avg -0.532 IPS           48%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  -0.0425 IPS  ▁▁▁▃●█▃▂▂▁▁▁ beats 25/85  avg -0.534 IPS           48%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.1</a>                        11.8%  ▁▁▁▁·▃●▃▄▄▆█ beats 7/35   very hard · avg 1.1%     14%  sharp
 </pre>
 
 </details>
 
-<details><summary>coding · #59 of 493 · 38% of its score</summary>
+<details><summary>coding · #60 of 494 · 37% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [DeepSeek V4 Flash (0731)](deepseek-v4-flash.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1576.2  ▁▂▃▅▅▆●█▅▃▁▁ beats 94/155  avg 1002       38%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1577.8  ▁▂▃▄▅▆●█▅▃▁▁ beats 94/156  avg 1002       37%  sharp
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   86% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   85% ▇▇▇▇▇▇▇▇▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/4ff9a5c80f44ad79ec2cf772df7fbe803478a988/leaderboard/submissions/2026-11-19-4-1-0-openrouter-tencent-hy4-flash-none-mini-swe-agent.json">Terminal-Bench 4.0 official leaderboard…</a>        1   14% ▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 71.3

@@ -6,7 +6,7 @@
 
 Cohere · released 2026-03 · 2.07B params · apache-2.0
 
-**score 60.4** ±1.8 · #36 of 174 · from 10 benchmark results across 6 sources
+**score 60.4** ±1.8 · #37 of 175 · from 10 benchmark results across 6 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 task                    vs the others       rank  counts  tests
 long-form transcripti…  ▁▁▄▁·▁▂█▄●▁▁   #3 of 27*     11%      1
-multilingual transcri…  ▂··▅▂▆█▆●▂▂▁   #6 of 38*     37%      1
+multilingual transcri…  ▂··▅▂▆█▆●▂▂▁   #6 of 38*     38%      1
 </pre>
 
 <details><summary>long-form transcription · #3 of 27 · 11% of its score</summary>
@@ -31,13 +31,13 @@ test                            result  vs the others in its run  difficulty  co
 
 </details>
 
-<details><summary>multilingual transcription · #6 of 38 · 37% of its score</summary>
+<details><summary>multilingual transcription · #6 of 38 · 38% of its score</summary>
 
 Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Jais-ASR](jais-asr.md), [Cohere Transcribe Arabic (07-2026)](cohere-transcribe-arabic-07-2026.md) here, though they rank higher overall. Trails [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Voxtral Small 24B (2507)](voxtral-small-24b.md), [Chirp 3](google-chirp-3.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    3.8%  ▂··▂▃▂█▃█●▁▁ beats 26/29  avg 8.2%       37%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>    3.8%  ▂··▂▃▂█▃█●▁▁ beats 26/29  avg 8.2%       38%  typical
 </pre>
 
 </details>
@@ -49,8 +49,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">LibriSpeech test-clean WER</a>            1.3%  ▁···▁▁▂·▄▄█● beats 56/56  avg 2.2%       13%  blunt
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    5.4%  ▁▁▁▃··▁▁▂██● beats 86/86  avg 8.0%       10%  blunt
 <a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/CohereLabs__cohere-transcribe-03-2026.json">Dutch ASR Leaderboard · average W…</a>    8.1%  ▃·▃·▅··●···▅ beats 4/8    avg 14%       8.4%  typical
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">FLEURS English test WER</a>               5.1%  ▁··▁▁▁▁▁▁●█▁ beats 24/56  avg 5.6%      5.3%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">FLEURS Mandarin test error rate</a>      11.2%  ▂▂··▂▄▂▂·●██ beats 7/17   avg 11%       5.1%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">FLEURS English test WER</a>               5.1%  ▁··▁▁▁▁▁▁●█▁ beats 24/56  avg 5.6%      5.2%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/cohere-transcribe-03-2026.json">FLEURS Mandarin test error rate</a>      11.2%  ▂▂··▂▄▂▂·●██ beats 7/17   avg 11%       5.0%  blunt
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   30.7%  ▃▁▄▅█▄●▄▁·▃▃ beats 19/27  avg 38%       4.8%  blunt
 <a href="https://huggingface.co/spaces/Quran-Lab/quranic-asr-leaderboard/blob/47d9dd9840ed6897c2c305e4319d16f13360dea0/results.json">Quranic ASR Leaderboard · held-ou…</a>   15.2%  ▃·▅·▅▃▃·●▃▃█ beats 7/12   avg 23%       2.2%  blunt
 <a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   14.5%  ▂·▂··▂····▆● beats 6/9    avg 18%       1.2%  blunt

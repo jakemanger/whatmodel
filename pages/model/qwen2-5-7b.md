@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #268 of 341    4.7%      3
-coding          ▁▁▁▃▆●▇▆▅▄▂▁   #294 of 493     15%      6
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #282 of 417    4.4%      3
+coding          ▁▁▁▃▆●█▇▅▄▂▁   #294 of 494     15%      6
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁   #283 of 418    4.4%      3
 math            ▁▂▃▆●▄█▅▂▁▁▁   #311 of 467     17%      7
 </pre>
 
@@ -35,7 +35,7 @@ test                       result  vs the others in its run   difficulty        
 
 </details>
 
-<details><summary>coding · #294 of 493 · 15% of its score</summary>
+<details><summary>coding · #294 of 494 · 15% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #282 of 417 · 4.4% of its score</summary>
+<details><summary>chat &amp; writing · #283 of 418 · 4.4% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 

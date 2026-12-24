@@ -6,7 +6,7 @@
 
 Useful Sensors (Moonshine AI) · released 2024-10 · 0.062B params · mit
 
-**score 36.5** ±3.2 · #153 of 174 · from 3 benchmark results across 2 sources
+**score 36.5** ±3.2 · #154 of 175 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/moonshine-base.json">LibriSpeech test-clean WER</a>            3.3%  ▁···▁▁▂·●▄██ beats 8/56   avg 2.2%       45%  blunt
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>   10.0%  ▁▁▁▃··▁▁●██▆ beats 21/86  avg 8.0%       34%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/moonshine-base.json">FLEURS English test WER</a>              12.3%  ▁··▁▁●▁▁▁▃█▁ beats 4/56   avg 5.6%       18%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/moonshine-base.json">FLEURS English test WER</a>              12.3%  ▁··▁▁●▁▁▁▃█▁ beats 4/56   avg 5.6%       17%  blunt
 </pre>
 
 </details>

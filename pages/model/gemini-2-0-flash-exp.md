@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▅█●▇▅▃▂▁   #261 of 563     69%      3
+coding  ▁▁▁▃▅▇●▆▅▃▂▁   #262 of 564     69%      3
 </pre>
 
-<details><summary>coding · #261 of 563 · 69% of its score</summary>
+<details><summary>coding · #262 of 564 · 69% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [s1.1 32B](s1-1-32b.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md) here, though they rank lower overall.
 
@@ -37,9 +37,9 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2508.21376v2#A8.T19">AHELM Speech Robust Bench (LibriS…</a>   17.1%  ▂·█··▆●·▂▂·▄ beats 9/13   avg 31%                 12%  typical
-<a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   75.4%  ▂·▄··▂▂·▄▂●▄ beats 9/13   medium · avg 54%       6.2%  at its level
+<a href="https://arxiv.org/html/2508.21376v2#A8.T10">AHELM CoRe-Bench conversational a…</a>   75.4%  ▂·▄··▂▂·▄▂●▄ beats 9/13   medium · avg 54%       6.1%  at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM LibriSpeech transcription b…</a>    4.4%  ▃···▃·█▃▅▃▅● beats 11/13  avg 10%                3.2%  typical
-<a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   53.0%  ▂·▂·▂●▂▄▄··▄ beats 6/13   very hard · avg 54%    3.1%  sharp · noisy
+<a href="https://arxiv.org/html/2508.21376v2#A8.T8">AHELM VoxCeleb2 same-speaker dete…</a>   53.0%  ▂·▂·▂●▂▄▄··▄ beats 6/13   very hard · avg 54%    3.2%  sharp · noisy
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MUStARD audio sarcasm detec…</a>   60.4%  ▂·······▆█●▆ beats 10/13  very hard · avg 57%    2.6%  blunt
 <a href="https://arxiv.org/html/2508.21376v2#A8.T9">AHELM AIR-Bench Foundation music …</a>   69.8%  ▃█▃▅▃·▃·▃●▃▃ beats 11/13  medium · avg 57%       1.2%  blunt · at its level
 <a href="https://arxiv.org/html/2508.21376v2#A8.T11">AHELM MELD audio emotion classifi…</a>   44.3%  ▃··▃▃▃·▃●▅█▅ beats 6/13   medium · avg 40%       1.0%  blunt · at its level

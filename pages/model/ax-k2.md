@@ -15,19 +15,19 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <sub>● marks A.X K2 (688B-A33B) among every model on that task or test, worst to best.</sub>
 
 <pre>
-task    vs the others         rank  counts  tests
-coding  ▁▁▁▃▆█▇▆●▄▂▁   #99 of 493*     17%      2
-math    ▁▂▃▆▇▄█●▂▁▁▁   #65 of 467*    7.8%      1
+task    vs the others          rank  counts  tests
+coding  ▁▁▁▃▆██▇●▄▂▁   #100 of 494*     17%      2
+math    ▁▂▃▆▇▄█●▂▁▁▁    #65 of 467*    7.8%      1
 </pre>
 
-<details><summary>coding · #99 of 493 · 17% of its score</summary>
+<details><summary>coding · #100 of 494 · 17% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2608.30181v1">SciCode (level unspecified) (make…</a>   41.0%  ▄·····▄●▄▄·▄ beats 2/6    hard · avg 17%      8.7%  at its level
-<a href="https://arxiv.org/html/2608.30181v1">LiveCodeBench v6 (Feb–May 2025) (…</a>   84.0%  ▄··█····▄●·█ beats 4/6    medium · avg 50%    8.2%  typical
+<a href="https://arxiv.org/html/2608.30181v1">LiveCodeBench v6 (Feb–May 2025) (…</a>   84.0%  ▄··█····▄●·█ beats 4/6    medium · avg 50%    8.3%  typical
 </pre>
 
 </details>
@@ -48,9 +48,9 @@ test               result  vs the others in its run  difficulty        counts  w
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond (maker)</a>                 85.6%  ▄·····●█▄▄·▄ beats 1/6    hard · avg 46%           35%  sharp
-<a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>         27.8%  ▂········●·▂ beats 3/6    very hard · avg 5.7%     16%  at its level
+<a href="https://arxiv.org/html/2608.30181v1">Humanity's Last Exam (maker)</a>         27.8%  ▂········●·▂ beats 3/6    very hard · avg 5.7%     17%  at its level
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite (maker)</a>             87.6%  ▃······●··█▃ beats 2/6    medium · avg 64%         14%  typical
-<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   75.9%  ▃······●▃▃·▃ beats 2/6    medium · avg 47%        8.9%  typical
+<a href="https://arxiv.org/html/2608.30181v1">IFBench (aggregation unspecified)…</a>   75.9%  ▃······●▃▃·▃ beats 2/6    medium · avg 47%        8.8%  typical
 </pre>
 
 </details>

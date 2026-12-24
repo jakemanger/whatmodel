@@ -6,7 +6,7 @@
 
 xAI · released 2026-04 · proprietary
 
-**score 58.9** ±5.4 · comparison only: no current run option verified · from 3 benchmark results across 1 source
+**score 58.9** ±5.3 · comparison only: no current run option verified · from 3 benchmark results across 1 source
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -23,7 +23,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_librispeech.json">verli STT benchmark · LibriSpeech…</a>    1.8%  ▃·····▃▅█●▅▅ beats 7/11   avg 3.0%       42%  typical
-<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_spgispeech.json">verli STT benchmark · SPGISpeech …</a>    3.8%  ▂·····▄●█▂▂▄ beats 3/11   avg 4.4%       27%  blunt
+<a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_spgispeech.json">verli STT benchmark · SPGISpeech …</a>    3.8%  ▂·····▄●█▂▂▄ beats 3/11   avg 4.4%       26%  blunt
 <a href="https://github.com/verliapp/stt-benchmark/blob/bfb51427ba12380ff1e3620a8333c10f18fa4280/results/results_earnings22.json">verli STT benchmark · Earnings-22…</a>    9.5%  ▃·▃▅··▃▃▅▅█● beats 13/13  avg 15%        21%  blunt
 <a href="https://github.com/PhilflowIO/raven.eval/blob/f9f621e23b0e83e29aa18e8ffcd4656805c68145/BENCHMARKS.md">raven.eval · German read/parliame…</a>    8.4%  ●··········█ beats 0/1                     —  not counted yet: no other model in the …
 </pre>

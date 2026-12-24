@@ -6,7 +6,7 @@
 
 Anthropic · released 2023-03 · proprietary
 
-**score 49.0** ±3.0 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 49.1** ±3.0 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ Beats [Command A (03-2025)](command-a.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-
 
 <pre>
 test   result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>   70.8%  ▂▂▂▁▃▄▄▆●█▇▄ beats 120/217  easy · avg 71%     39%  sharp · at its level · noisy
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>   70.8%  ▂▂▂▁▃▄▄▆●█▇▄ beats 120/218  easy · avg 71%     39%  sharp · at its level · noisy
 </pre>
 
 </details>
@@ -47,7 +47,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2305.17306v1"></a><a href="https://arxiv.org/html/2305.17306v1">Chain-of-Thought Hub: A Continuous Effo…</a>        2   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 49.0
+weighted average                                   = 49.1
 </pre>
 
 <sub>Licences: Chain-of-Thought Hub: A Continuous Effort to Measure Large Language Models' Reasoning Performance ([CC BY 4.0](../../licenses/paper-2305.17306v1-CC-BY-4-0.txt))</sub>

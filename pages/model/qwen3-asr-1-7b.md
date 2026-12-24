@@ -6,7 +6,7 @@
 
 Alibaba (Qwen) · released 2026-01 · 2.35B params · apache-2.0
 
-**score 58.8** ±1.2 · #45 of 174 · from 33 benchmark results across 16 sources
+**score 58.8** ±1.2 · #46 of 175 · from 33 benchmark results across 16 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -36,22 +36,22 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-1.7b.json">LibriSpeech test-clean WER</a>            1.6%  ▁···▁▁▂·▄▄█● beats 43/56  avg 2.2%      7.3%  blunt · several runs
-<a href="https://arxiv.org/html/2605.19833v1">Mega-ASR adverse-condition suite …</a>    7.9%  ▄····█▄▄···● beats 5/5    avg 18%       5.6%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-1.7b.json">LibriSpeech test-clean WER</a>            1.6%  ▁···▁▁▂·▄▄█● beats 43/56  avg 2.2%      7.2%  blunt · several runs
+<a href="https://arxiv.org/html/2605.19833v1">Mega-ASR adverse-condition suite …</a>    7.9%  ▄····█▄▄···● beats 5/5    avg 18%       5.7%  typical
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    5.8%  ▁▁▁▃··▁▁▂██● beats 81/86  avg 8.0%      4.9%  blunt
-<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/Qwen__Qwen3-ASR-1.7B.json">Dutch ASR Leaderboard · average W…</a>   10.5%  ▃·●·▅··█···▅ beats 1/8    avg 14%       4.1%  typical
+<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/Qwen__Qwen3-ASR-1.7B.json">Dutch ASR Leaderboard · average W…</a>   10.5%  ▃·●·▅··█···▅ beats 1/8    avg 14%       4.0%  typical
 <a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    7.4%  █▃▃▅▃···●··▃ beats 8/9    avg 14%       3.9%  typical
-<a href="https://arxiv.org/html/2609.11786v1">AfriCodeSwitch English-Yoruba cod…</a>   67.6%  █··█·█···●·█ beats 3/4    avg 121%      3.7%  typical
+<a href="https://arxiv.org/html/2609.11786v1">AfriCodeSwitch English-Yoruba cod…</a>   67.6%  █··█·█···●·█ beats 3/4    avg 121%      3.8%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-1.7b.json">FLEURS Mandarin test error rate</a>       7.1%  ▂▂··▂▄▂▂·▆█● beats 17/17  avg 11%       3.6%  blunt · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">Multilingual LibriSpeech English …</a>    4.6%  █······█·█·● beats 3/3    avg 7.2%      3.3%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-1.7b.json">FLEURS English test WER</a>               3.2%  ▁··▁▁▁▁▁▁▃█● beats 56/56  avg 5.6%      3.1%  blunt · several runs
-<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">AISHELL-2 test error rate (maker)</a>     2.7%  █··█·····█·● beats 3/3    avg 5.3%      3.0%  typical
-<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">WenetSpeech test_net error rate (…</a>    5.0%  █···█·····█● beats 3/3    avg 12%       3.0%  typical
+<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">AISHELL-2 test error rate (maker)</a>     2.7%  █··█·····█·● beats 3/3    avg 5.3%      3.1%  typical
 <a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 7 Arabic dialec…</a>   48.3%  █··█·●█··█·█ beats 2/5    avg 74%       3.0%  typical
-<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   29.5%  ▁▁···▂▁●█▂▃▂ beats 7/21   avg 31%       2.9%  blunt
+<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">WenetSpeech test_net error rate (…</a>    5.0%  █···█·····█● beats 3/3    avg 12%       3.0%  typical
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   29.5%  ▁▁···▂▁●█▂▃▂ beats 7/21   avg 31%       2.8%  blunt
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">LibriSpeech test-other WER (maker)</a>    3.4%  ▁···▁▁▁▆▆█●▂ beats 52/59  avg 5.1%      2.7%  typical
 <a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 12 English doma…</a>   13.8%  ▄·······▄·█● beats 4/4    avg 26%       2.5%  typical
-<a href="https://github.com/ArmanJR/PESTE-Benchmark/blob/4ca05cd34f90342d76d12d9e8074e7a26de97e96/generated/leaderboard.csv">PESTE · Persian FLEURS (fa_ir) co…</a>    8.9%  ▄··▄·▄▄▄··●█ beats 5/8    avg 12%       2.5%  typical
+<a href="https://github.com/ArmanJR/PESTE-Benchmark/blob/4ca05cd34f90342d76d12d9e8074e7a26de97e96/generated/leaderboard.csv">PESTE · Persian FLEURS (fa_ir) co…</a>    8.9%  ▄··▄·▄▄▄··●█ beats 5/8    avg 12%       2.4%  typical
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   33.4%  ▃▁▄▅█●▁▄▁·▃▃ beats 17/27  avg 38%       2.3%  blunt
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">Common Voice English WER (version…</a>    7.4%  █··▄·······● beats 3/3    avg 12%       2.1%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">Common Voice Mandarin error rate …</a>    5.3%  █·······██·● beats 3/3    avg 10%       2.1%  typical

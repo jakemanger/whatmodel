@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃█▆●▅▃▄▂▁▁   #177 of 382*    3.4%      1
-coding       ▁▁▁▃▅██●▅▃▂▁   #155 of 563*     95%      2
+agent tasks  ▁▁▃█▆●▅▃▄▁▁▁   #176 of 382*    3.4%      1
+coding       ▁▁▁▃▅▇█●▅▃▂▁   #156 of 564*     95%      2
 </pre>
 
-<details><summary>agent tasks · #177 of 382 · 3.4% of its score</summary>
+<details><summary>agent tasks · #176 of 382 · 3.4% of its score</summary>
 
 Beats [o3](o3.md), [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -31,7 +31,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #155 of 563 · 95% of its score</summary>
+<details><summary>coding · #156 of 564 · 95% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Muse Glimmer 30B](muse-glimmer-30b.md), [DeepSeek V3.2](deepseek-v3-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md), [Laguna XS 2.1 (33B-A3B)](laguna-xs-2-1.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Mistral · released 2024-05 · 7.25B params · apache-2.0
 
-**score 40.4** ±1.0 · #590 of 772 · from 15 benchmark results across 10 sources
+**score 40.4** ±1.0 · #589 of 772 · from 15 benchmark results across 10 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ●··········█       #2 of 2*    7.7%      2
-chat &amp; writing  ▁▁▁▄●▄▆█▆█▇▁   #333 of 417*     28%      2
+chat &amp; writing  ▁▁▁▄●▄▆█▆▇▇▁   #334 of 418*     28%      2
 math            ▁●▃▆▇▄█▅▂▁▁▁    #444 of 467    7.8%      3
 </pre>
 
@@ -26,12 +26,12 @@ math            ▁●▃▆▇▄█▅▂▁▁▁    #444 of 467    7.8%     
 <pre>
 test               result  vs the others in its run   difficulty      counts  why
 <a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">HumanEval (maker)</a>   38.4%  ▁▁▁▁▂▂●▆█▅▂▁ beats 63/210  easy · avg 81%    4.1%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        50.2%  ▁▁▁▃▅●▆▆▄▁▂▁ beats 37/93   easy · avg 75%    3.6%  at its level · small run
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        50.2%  ▁▁▁▃▅●▆▆▄▂▂▁ beats 37/94   easy · avg 75%    3.6%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #333 of 417 · 28% of its score</summary>
+<details><summary>chat &amp; writing · #334 of 418 · 28% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 

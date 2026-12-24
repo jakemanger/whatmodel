@@ -6,7 +6,7 @@
 
 Google · released 2025-03 · proprietary
 
-**score 59.8** ±1.7 · #39 of 174 · from 15 benchmark results across 10 sources
+**score 59.8** ±1.7 · #40 of 175 · from 15 benchmark results across 10 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,17 +16,17 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-long-form transcripti…  ▁▁▄▁·▁▂●▄▁▁▁   #14 of 27*     11%      1
+long-form transcripti…  ▁▁▄▁·▁▂●▄▁▁▁   #14 of 27*     10%      1
 multilingual transcri…  ▂··▅▂▆█▆▄●▂▁    #5 of 38*    4.4%      1
 </pre>
 
-<details><summary>long-form transcription · #14 of 27 · 11% of its score</summary>
+<details><summary>long-form transcription · #14 of 27 · 10% of its score</summary>
 
 Trails [Whisper large (v1)](whisper-large.md), [Whisper large-v2](whisper-large-v2.md), [Rev AI Machine (Reverb ASR)](revai-machine.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>    9.6%  ▁▁▅▁·▃▅●▆▁▂▂ beats 14/30  avg 11%        11%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>    9.6%  ▁▁▅▁·▃▅●▆▁▂▂ beats 14/30  avg 11%        10%  typical
 </pre>
 
 </details>
@@ -54,7 +54,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    5.8%  ▄·▄·▄·▄●···▄ beats 5/6    avg 12%           5.6%  typical
 <a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 12 English doma…</a>   14.7%  ▄·······▄·●▄ beats 2/4    avg 26%           5.1%  typical
 <a href="https://arxiv.org/pdf/2605.19069v3">Perle code-switching benchmark · …</a>   39.4%  ●··········▄ beats 0/2    avg 51%           4.9%  small run
-<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    4.2%  ▃····▃···●▃█ beats 2/7    avg 7.4%          4.7%  typical
+<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    4.2%  ▃····▃···●▃█ beats 2/7    avg 7.4%          4.8%  typical
 <a href="https://arxiv.org/html/2608.24916v1">BOTNOI report · FLEURS Thai CER</a>      10.3%  ●··█·······█ beats 0/2    avg 16%           4.7%  small run
 <a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 6 English accen…</a>   17.2%  ▄······▄··●█ beats 2/4    avg 33%           4.2%  typical
 <a href="https://arxiv.org/html/2608.24916v1">BOTNOI Thai telephony · CER</a>          13.4%  █·······█··● beats 2/2    avg 48%           4.0%  small run
@@ -69,7 +69,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   21% ▇▇
+<a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   20% ▇▇
 <a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                           1   16% ▇▇
 <a name="speech-gigaspeechbench-report"></a><a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench: A Real-World Multiling…</a>        3   15% ▇▇
 <a name="speech-stt-voicecodebench-report"></a><a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench</a>                                  2   14% ▇▇

@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▆●▅▃▅▂▁▁   #172 of 341*    3.0%      1
+agent tasks     ▁▁▄█▆●▅▃▅▂▁▁   #173 of 341*    3.0%      1
 coding          ●··········█       #2 of 2*     10%      1
-chat &amp; writing  ▁▁▁▄▅●▆█▆█▇▁    #304 of 417     22%      3
+chat &amp; writing  ▁▁▁▄▅●▆█▆▇▇▁    #304 of 418     21%      3
 math            ▁▂▃●▇▄█▅▂▁▁▁   #364 of 467*     16%      1
 </pre>
 
-<details><summary>agent tasks · #172 of 341 · 3.0% of its score</summary>
+<details><summary>agent tasks · #173 of 341 · 3.0% of its score</summary>
 
 Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -42,14 +42,14 @@ test               result  vs the others in its run    difficulty      counts  w
 
 </details>
 
-<details><summary>chat &amp; writing · #304 of 417 · 22% of its score</summary>
+<details><summary>chat &amp; writing · #304 of 418 · 21% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 8B](ministral-3-8b.md), [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1239.8  ▁▁▁▃▃●▄▇▅█▇▁ beats 89/400  avg 1267             13%  blunt
-<a href="https://arxiv.org/html/2408.12570v1#S6.T3">Arena-Hard (version/judge unspeci…</a>   46.1%  ▃▃▂●▃▆▅█▅▅▂▃ beats 7/30    medium · avg 57%    5.0%  at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1239.9  ▁▁▁▃▃●▄▇▅█▇▁ beats 89/401  avg 1267             13%  blunt
+<a href="https://arxiv.org/html/2408.12570v1#S6.T3">Arena-Hard (version/judge unspeci…</a>   46.1%  ▃▃▂●▃▆▅█▅▅▂▃ beats 7/30    medium · avg 56%    5.0%  at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">IFEval (aggregation unspecified) …</a>   75.8%  ▁▂▄▂▂●▆██▅▂▁ beats 50/153  easy · avg 80%      3.7%  small run
 </pre>
 
@@ -61,7 +61,7 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B I
 
 <pre>
 test           result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K (maker)</a>   75.8%  ▂▂▂▁▃▄▄▆●█▇▄ beats 131/217  easy · avg 84%     16%  sharp · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K (maker)</a>   75.8%  ▂▂▂▁▃▄▄▆●█▇▄ beats 131/218  easy · avg 84%     16%  sharp · small run
 </pre>
 
 </details>
@@ -72,8 +72,8 @@ test           result  vs the others in its run    difficulty      counts  why
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard (maker)</a>               53.4%  ▁▁▁▁▂▄▅●█▃▃▁ beats 74/156   medium · avg 63%        12%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">GPQA (subset unspecified) (maker)</a>    32.3%  ▂▁▂▂▄●▆▃▅█▃▃ beats 28/108   very hard · avg 36%     11%  sharp · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                         69.7%  ▁▁▁▁▁▂▂▅█●▅▄ beats 138/225  easy · avg 76%          11%  at its level · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro (maker)</a>                     39.8%  ▁▁·▁▁▁●▂▄▅█▁ beats 26/203   medium · avg 48%       7.5%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                         69.7%  ▁▁▁▁▁▂▂▅█●▆▄ beats 138/227  easy · avg 76%          11%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU-Pro (maker)</a>                     39.8%  ▁▁·▁▁▁●▂▄▅█▁ beats 26/205   medium · avg 48%       7.5%  at its level · small run
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 64k</a>                            92.8%  ▁▁·▁·▂▃▄█▂·● beats 22/22    easy · avg 82%         3.3%  typical
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge (maker)</a>                85.7%  ▄▁▂▂▄▇█▅▂●▁▁ beats 135/145  easy · avg 78%         2.5%  sharp · at its level · noisy · small run
 <a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">RULER 128k</a>                           90.0%  ▄··▂▄▂▆██▄▄● beats 21/21    easy · avg 68%         1.2%  at its level · noisy
@@ -89,7 +89,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="paper-2408.12570v1-jamba15"></a><a href="https://arxiv.org/html/2408.12570v1#S6.T2">Jamba-1.5: Hybrid Transformer-Mamba Mod…</a>       10   81% ▇▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   13% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   13% ▇▇
 <a name="nvidia-ruler-readme-results"></a><a href="https://github.com/NVIDIA/RULER/blob/c3f5e3b4f87f97e048793bb510a3a6b19a46bf3a/README.md">NVIDIA RULER repository README results …</a>        2    4% ▇
 <a name="vectara-hallucination-leaderboard-apache"></a><a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard</a>               1    1% ▇
 prior: pull toward the middle                        1% ▇

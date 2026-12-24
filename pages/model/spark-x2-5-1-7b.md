@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁    #262 of 341     33%     10
-coding          ▁▁▁▃▆●▇▆▅▄▂▁    #355 of 493     20%      4
-chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #155 of 417*    2.1%      1
+coding          ▁▁▁▃▆●█▇▅▄▂▁    #356 of 494     20%      4
+chat &amp; writing  ▁▁▁▄▅▄▆█●▇▇▁   #155 of 418*    2.1%      1
 math            ▁▂▃▆▇●█▅▂▁▁▁    #242 of 467     32%      3
 web search      ▅·▅▅█·▃▃●·▅▃       #4 of 15    4.0%      2
 </pre>
@@ -35,15 +35,15 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">τ²-bench aggregate (maker)</a>           65.3%  ▁▁▁·▁▁▃●▃▅█▁ beats 12/40   medium · avg 56%        4.1%  at its level · several runs
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BFCL V4 (December 2025 archive) (…</a>   46.9%  ▁▁▁▂▆▆▅●█▂▄▃ beats 65/114  medium · avg 42%        3.0%  at its level · several runs
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BrowseComp (maker)</a>                   29.7%  ▅···█·▃···●▃ beats 6/7     hard · avg 23%          2.7%  at its level · several runs
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">MCP-Atlas (public set) (maker)</a>       23.4%  ▁·●▂▁·▂▁█▄▅▃ beats 2/44    hard · avg 23%          2.1%  at its level
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">Humanity's Last Exam with tools (…</a>    6.9%  ●·▁▂▁▂▃▃█▅▄▁ beats 0/68    very hard · avg 11%     1.3%  typical
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">MCP-Atlas (public set) (maker)</a>       23.4%  ▁·●▂·▁▂█▆▄▃▁ beats 2/47    hard · avg 23%          2.1%  at its level
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">Humanity's Last Exam with tools (…</a>    6.9%  ●·▁▂▁▂▃▃█▅▄▁ beats 0/68    very hard · avg 11%     1.4%  typical
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">MCPMark (maker)</a>                       2.3%  ●·····█··▃█▃ beats 0/8     very hard · avg 6.1%    1.2%  too hard for it
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">τ³-bench (maker)</a>                     20.1%  ▃·▃·█·▃··●·▃ beats 6/7     very hard · avg 14%     0.8%  typical
 </pre>
 
 </details>
 
-<details><summary>coding · #355 of 493 · 20% of its score</summary>
+<details><summary>coding · #356 of 494 · 20% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Llama 3.2 11B Vision Instruct](llama-3-2-11b-vision.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #155 of 417 · 2.1% of its score</summary>
+<details><summary>chat &amp; writing · #155 of 418 · 2.1% of its score</summary>
 
 Beats [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md), [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -75,7 +75,7 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen
 <pre>
 test                        result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">HMMT February 2026 (maker)</a>   48.4%  █·▄··●··▄█·▄ beats 3/7    medium · avg 35%     13%  sharp · at its level · several runs
-<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">AIME 2026 (maker)</a>            69.4%  ▁▁▁▁●▁▆██▂·▁ beats 9/65   medium · avg 56%     11%  sharp · at its level · several runs
+<a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">AIME 2026 (maker)</a>            69.4%  ▁▁▁▁●▁▆██▂·▁ beats 9/66   medium · avg 56%     11%  sharp · at its level · several runs
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">IMO-AnswerBench (maker)</a>      45.4%  ▄▄···●·▄··█▄ beats 2/6    hard · avg 35%      8.1%  at its level · several runs
 </pre>
 
@@ -88,7 +88,7 @@ Beats [MiniCPM5 2B](minicpm5-2b.md), [Gemma 4 12B](gemma-4-12b.md), [Qwen3.5 9B]
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/XHToken/Spark-X2.5-4B/blob/0bcb35678590218655dff3765b9e61c83b35e9c4/README.md">BrowseComp (maker)</a>                   29.7%  ▅···█·▃···●▃ beats 6/7    hard · avg 23%         2.7%  at its level · several runs
-<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">Humanity's Last Exam with tools (…</a>    6.9%  ●·▁▂▁▂▃▃█▅▄▁ beats 0/68   very hard · avg 11%    1.3%  typical
+<a href="https://huggingface.co/XHToken/Spark-X2.6-1.7B/blob/f18c032c7675f807c0fdffe281dbe124edba2605/images/all_benchmark.svg">Humanity's Last Exam with tools (…</a>    6.9%  ●·▁▂▁▂▃▃█▅▄▁ beats 0/68   very hard · avg 11%    1.4%  typical
 </pre>
 
 </details>

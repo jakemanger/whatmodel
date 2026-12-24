@@ -23,7 +23,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2304.01373v2">ARC Easy (maker)</a>                     60.6%  ▃·▅▃▃▅·█●▃██ beats 11/19   easy · avg 88%          16%  blunt · at its level · several runs
-<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge (maker)</a>                26.0%  █··●·▁▁·▁▂▁▂ beats 10/19   easy · avg 76%          16%  sharp · too hard for it · small run · s…
+<a href="https://arxiv.org/html/2304.01373v2">ARC Challenge (maker)</a>                26.0%  █··●·▁▁·▁▂▁▂ beats 10/19   easy · avg 75%          16%  sharp · too hard for it · small run · s…
 <a href="https://aclanthology.org/2023.findings-emnlp.133.pdf">ImageNetVC visual commonsense, te…</a>   42.2%  ▂·▄·▂●▄▄█▄▂▆ beats 7/21    easy · avg 75%          11%  blunt · at its level
 <a href="https://arxiv.org/html/2304.01373v2">WinoGrande (maker)</a>                   57.3%  ▄····▄▆▂●▆▆█ beats 9/19    easy · avg 88%         9.5%  typical
 <a href="https://arxiv.org/html/2304.01373v2">SciQ (maker)</a>                         86.5%  ▂··▂▃▂▂▆●▃█▂ beats 11/19   very easy · avg 98%    9.4%  blunt

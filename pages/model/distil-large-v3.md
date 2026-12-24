@@ -6,7 +6,7 @@
 
 Hugging Face (Distil-Whisper) · released 2024-03 · 0.76B params · mit
 
-**score 54.3** ±1.7 · #81 of 174 · from 15 benchmark results across 3 sources
+**score 54.3** ±1.7 · #82 of 175 · from 15 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -34,8 +34,8 @@ test                            result  vs the others in its run  difficulty  co
 
 <pre>
 test                                result  vs the others in its run   difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.5%  ▁▁▁▃··▁▁▂█●▆ beats 46/86   avg 8.0%       10%  blunt
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">SPGISpeech test WER (maker)</a>           3.3%  ▃···▃▃·●█·██ beats 3/13    avg 4.8%       10%  sharp
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.5%  ▁▁▁▃··▁▁▂█●▆ beats 46/86   avg 8.0%       10%  blunt
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">Meanwhile long-form WER (maker)</a>       7.0%  █·······●█·█ beats 1/3     avg 10%       8.8%  sharp
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">TED-LIUM long-form WER (maker)</a>        3.9%  █·█··█·●████ beats 3/7     avg 6.2%      8.2%  sharp
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">AMI WER (Open ASR / ESB test spli…</a>   15.2%  ▂···█●··▄▂·▂ beats 5/10    avg 22%       7.7%  typical

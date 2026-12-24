@@ -16,22 +16,22 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄█▆▆●▃▅▂▁▁      #99 of 341*     24%      6
+agent tasks     ▁▁▄█▆▆●▃▅▂▁▁     #100 of 341*     24%      6
 coding                         not ranked yet       —      2
-chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁     #150 of 417*    5.2%      1
+chat &amp; writing  ▁▁▁▄▅▄▆█●▇▇▁     #151 of 418*    5.2%      1
 math            ▁▂▃▆▇▄█●▂▁▁▁      #76 of 467*     15%      1
 web search      ▁▁▂▅▃●▄▃▁▁▁▁       #47 of 90*     12%      2
 </pre>
 
-<details><summary>agent tasks · #99 of 341 · 24% of its score</summary>
+<details><summary>agent tasks · #100 of 341 · 24% of its score</summary>
 
-Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [GLM-5.1](glm-5-1.md), [Qwen3.5 397B-A17B](qwen3-5-397b-a17b.md) here, though they rank lower overall.
+Beats [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">RWSearch (maker)</a>                     78.8%  ██●█··█····█ beats 2/5    medium · avg 48%         12%  typical
 <a href="https://arxiv.org/html/2609.31632v1">EEGAgentBench overall (tool-based…</a>   44.5%  ▂·▁▁··●▇█▂·▁ beats 9/25   hard · avg 29%           11%  blunt · at its level
-<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">Terminal-Bench 2.1 (maker)</a>           70.8%  ▁·▁·▁▁▄▃▅●▇█ beats 49/85  very hard · avg 8.2%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">Terminal-Bench 2.1 (maker)</a>           70.8%  ▁·▁·▁▁▄▃▅●▆█ beats 49/87  very hard · avg 8.2%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Multilingual (maker)</a>       77.3%  ▁··▂▁▃▆●▃▂▁▁ beats 54/70  hard · avg 18%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">BrowseComp (maker)</a>                   79.9%  ▁·▃▁▂▄██▄●▄▄ beats 48/59  very hard · avg 12%        —  not counted yet: no other model in the …
 <a href="https://huggingface.co/meituan-longcat/LongCat-2.0/blob/834bf5ffe3047aa9f6cc7a64a9bc068b146b8274/README.md">SWE-bench Pro (maker)</a>                59.5%  ▄▂▂▂▆▂▆●·▂·▂ beats 15/17                             —  not counted yet: no other model in the …
@@ -49,7 +49,7 @@ test                            result  vs the others in its run  difficulty    
 
 </details>
 
-<details><summary>chat &amp; writing · #150 of 417 · 5.2% of its score</summary>
+<details><summary>chat &amp; writing · #151 of 418 · 5.2% of its score</summary>
 
 Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 
 <details><summary>math · #76 of 467 · 15% of its score</summary>
 
-Beats [GLM-5.3-Flash](glm-5-3-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [GPT-5](gpt-5.md) here, though they rank lower overall.
+Beats [GLM-5.3-Flash](glm-5-3-flash.md), [GPT-5 Pro](gpt-5-pro.md) here, though they rank higher overall. Trails [A.X K2 (688B-A33B)](ax-k2.md), [Doubao Seed 2.1 Turbo (260628)](doubao-seed-2-1-turbo-260628.md), [Kimi K2.6](kimi-k2-6.md) here, though they rank lower overall.
 
 <pre>
 test                     result  vs the others in its run  difficulty      counts  why

@@ -6,7 +6,7 @@
 
 IBM · released 2026-03 · 2.31B params · apache-2.0
 
-**score 61.3** ±3.2 · #27 of 174 · from 3 benchmark results across 2 sources
+**score 61.3** ±3.2 · #28 of 175 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -24,7 +24,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/granite-4.0-1b-speech.json">LibriSpeech test-clean WER</a>            1.4%  ▁···▁▁▂·▄▄█● beats 49/56  avg 2.2%       45%  blunt
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    5.5%  ▁▁▁▃··▁▁▂██● beats 84/86  avg 8.0%       34%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/granite-4.0-1b-speech.json">FLEURS English test WER</a>               4.7%  ▁··▁▁▁▁▁▁▃●▁ beats 32/56  avg 5.6%       18%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/granite-4.0-1b-speech.json">FLEURS English test WER</a>               4.7%  ▁··▁▁▁▁▁▁▃●▁ beats 32/56  avg 5.6%       17%  blunt
 </pre>
 
 </details>

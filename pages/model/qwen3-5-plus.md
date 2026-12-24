@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-02 · proprietary
 
-**score 65.4** ±1.5 · #147 of 772 · from 7 benchmark results across 3 sources
+**score 65.4** ±1.5 · #148 of 772 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,29 +16,29 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▆●▅▃▅▂▁▁   #139 of 341*    7.9%      1
-coding       ▁▁▁▃▆█▇●▅▄▂▁   #173 of 493*    7.9%      1
+agent tasks  ▁▁▄█▆●▅▃▅▂▁▁   #139 of 341*    7.8%      1
+coding       ▁▁▁▃▆██●▅▄▂▁   #174 of 494*    7.8%      1
 math         ▁▂▃▆▇▄●▅▂▁▁▁   #119 of 467*     15%      1
 </pre>
 
-<details><summary>agent tasks · #139 of 341 · 7.9% of its score</summary>
+<details><summary>agent tasks · #139 of 341 · 7.8% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3](grok-4-3.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [Devstral 2 (2512)](devstral-2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   15.7%  ▃··▃·▃●█▃▃▃█ beats 5/14   very hard · avg 3.4%    7.9%  sharp · noisy
+<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   15.7%  ▃··▃·▃●█▃▃▃█ beats 5/14   very hard · avg 3.4%    7.8%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>coding · #173 of 493 · 7.9% of its score</summary>
+<details><summary>coding · #174 of 494 · 7.8% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   15.7%  ▃··▃·▃●█▃▃▃█ beats 5/14   very hard · avg 3.4%    7.9%  sharp · noisy
+<a href="https://arxiv.org/abs/2603.04601v3">Vibe Code Bench (test split, 50 w…</a>   15.7%  ▃··▃·▃●█▃▃▃█ beats 5/14   very hard · avg 3.4%    7.8%  sharp · noisy
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         84.8%  ▁▁▁▁▂▃▅▄▄●█▃ beats 146/242  hard · avg 40%           36%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                 9.0%  █▁▁●▂▄▃▆▂▁▁▁ beats 53/180   very hard · avg 5.7%     20%  sharp · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         16.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 24/103   very hard · avg 9.3%     13%  sharp · too hard for it · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    25.4%  ▁▃▂●▆█▄▄▄·▁▁ beats 24/114   very hard · avg 6.6%    7.6%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>                    25.4%  ▁▃▂●▆█▄▄▄·▁▁ beats 24/114   very hard · avg 6.5%    7.6%  at its level · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   89.3%  ▁▂▁▂▅●▂▃▃▃▁▁ beats 37/100   very easy · avg 90%     0.0%  blunt
 </pre>
 

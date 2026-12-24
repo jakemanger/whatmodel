@@ -6,7 +6,7 @@
 
 Mistral · released 2025-07 · 4.68B params · apache-2.0
 
-**score 57.1** ±1.3 · #54 of 174 · from 24 benchmark results across 11 sources
+**score 57.1** ±1.3 · #55 of 175 · from 24 benchmark results across 11 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2507.13264v1">CHiME-4 WER (maker)</a>                  10.6%  █··█·●·····█ beats 2/3    avg 17%       3.9%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-21 10-minute long-form W…</a>    9.6%  █···█·····●█ beats 2/3    avg 15%       3.6%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-22 10-minute long-form W…</a>   11.8%  █····█·█···● beats 3/3    avg 19%       3.5%  typical
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-3b-2507.json">FLEURS English test WER</a>               3.9%  ▁··▁▁▁▁▁▁▃█● beats 53/56  avg 5.6%      3.5%  blunt · several runs
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-3b-2507.json">FLEURS English test WER</a>               3.9%  ▁··▁▁▁▁▁▁▃█● beats 53/56  avg 5.6%      3.4%  blunt · several runs
 <a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER (maker)</a>          10.7%  ▁····▁·▁●▅▂▁ beats 4/18   avg 17%       3.3%  typical
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   25.5%  ▁▁···▂▁▃●▂▃▂ beats 12/21  avg 31%       3.0%  blunt
 <a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER (maker)</a>    4.0%  ▁···▁▁▁▆▆●▆▂ beats 38/59  avg 5.6%      3.0%  typical
@@ -67,8 +67,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="report-2507.13264v1"></a><a href="https://arxiv.org/html/2507.13264v1">Mistral AI (submitted / maker-reported)</a>        10   29% ▇▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR Leaderboard</a>                            2   24% ▇▇▇
-<a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                           2   18% ▇▇
-<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-3b-2507.json">transcribe.cpp model catalog · LibriSpe…</a>        2   10% ▇
+<a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                           2   19% ▇▇
+<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-mini-3b-2507.json">transcribe.cpp model catalog · LibriSpe…</a>        2    9% ▇
 <a name="speech-stt-megaasr-report"></a><a href="https://arxiv.org/html/2605.19833v1">Mega-ASR</a>                                        1    6% ▇
 <a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1    3% ▇
 <a name="speech-stt-cl-spanish-asr-apache"></a><a href="https://huggingface.co/spaces/idsudd/open_asr_leaderboard_cl/blob/7dfb852bee82c9b602548abb33213449c360e31b/results.csv">Open ASR Leaderboard – Chilean Spanish</a>          1    3% ▇

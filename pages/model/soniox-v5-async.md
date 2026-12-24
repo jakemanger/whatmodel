@@ -6,7 +6,7 @@
 
 Soniox · released 2026-06 · proprietary
 
-**score 67.5** ±3.9 · #6 of 174 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 67.5** ±3.9 · #6 of 175 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -22,7 +22,7 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/riverbornai/bangla-speech-to-text-benchmark/blob/cc73eb073b065bc4c7301672a2013c70d446450c/results/leaderboard.csv">Bangla STT benchmark · BanSpeech …</a>    8.1%  █·▄··▄··▄·●▄ beats 5/6    avg 34%        65%  sharp
+<a href="https://github.com/riverbornai/bangla-speech-to-text-benchmark/blob/cc73eb073b065bc4c7301672a2013c70d446450c/results/leaderboard.csv">Bangla STT benchmark · BanSpeech …</a>    8.1%  █·▄··▄··▄·●▄ beats 5/6    avg 33%        65%  sharp
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   16.2%  ▁▁···▂▁▃█▂●▂ beats 19/21  avg 31%        29%  blunt
 </pre>
 

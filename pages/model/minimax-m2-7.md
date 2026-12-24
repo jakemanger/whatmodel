@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-agent tasks     ▁▁▄█▆▆●▃▅▂▁▁    #113 of 341     22%      7
-coding          ▁▁▁▃▆█▇▆●▄▂▁    #124 of 493     30%      7
-chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #111 of 417*    3.9%      1
+agent tasks     ▁▁▄█▆▆●▃▅▂▁▁    #114 of 341     22%      7
+coding          ▁▁▁▃▆██▇●▄▂▁    #124 of 494     30%      7
+chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #112 of 418*    3.8%      1
 math            ▁▂▃▆▇●█▅▂▁▁▁   #209 of 467*    4.6%      2
 web search      ▁▁▂●▃█▄▃▁▁▁▁     #77 of 90*    2.0%      1
 </pre>
 
-<details><summary>agent tasks · #113 of 341 · 22% of its score</summary>
+<details><summary>agent tasks · #114 of 341 · 22% of its score</summary>
 
-Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall.
+Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [GPT-5.1](gpt-5-1.md), [o3-pro](o3-pro.md) here, though they rank higher overall. Trails [Nova 2 Pro (Preview)](nova-2-pro.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -40,13 +40,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #124 of 493 · 30% of its score</summary>
+<details><summary>coding · #124 of 494 · 30% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [o3](o3.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o1 (2024-12-17)](o1-2024-12-17.md), [o4-mini](o4-mini.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1398.4  ▁▂▃▅●▆▆█▅▃▁▁ beats 44/155  avg 1002            8.7%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1398.3  ▁▂▃▄●▆▆█▅▃▁▁ beats 44/156  avg 1002            8.6%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Verified</a>                   75.3%  █····██·█●██ beats 4/6     hard · avg 24%      6.7%  sharp · at its level
 <a href="https://arxiv.org/html/2606.15007v1">SWE-bench Multilingual</a>               71.8%  ▄··▄●···▄▄·█ beats 2/6     hard · avg 31%      5.1%  at its level
 <a href="https://arxiv.org/html/2606.15007v1">LiveCodeBench v6 (window unspecif…</a>   77.2%  ●█···█··████ beats 0/6     medium · avg 49%    2.9%  typical
@@ -57,13 +57,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #111 of 417 · 3.9% of its score</summary>
+<details><summary>chat &amp; writing · #112 of 418 · 3.8% of its score</summary>
 
 Beats [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md) here, though they rank higher overall. Trails [Gemma 4 12B](gemma-4-12b.md), [Kimi K2 Instruct (0905)](kimi-k2-0905.md), [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1414.8  ▁▁▁▃▃▂▄▇▅●▇▁ beats 267/400  avg 1267      3.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1414.7  ▁▁▁▃▃▂▄▇▅●▇▁ beats 267/401  avg 1267      3.8%  blunt
 </pre>
 
 </details>
@@ -75,7 +75,7 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overal
 <pre>
 test             result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2606.15007v1">IMO-AnswerBench</a>   68.3%  ●····▄·▄▄·█▄ beats 0/6    medium · avg 45%    2.3%  typical
-<a href="https://arxiv.org/html/2608.30181v1">AIME 2026</a>         88.8%  ▄·●·▄▄··█··▄ beats 1/6    medium · avg 61%    2.2%  sharp · noisy
+<a href="https://arxiv.org/html/2608.30181v1">AIME 2026</a>         88.8%  ▄·●·▄▄··█··▄ beats 1/6    medium · avg 61%    2.3%  sharp · noisy
 </pre>
 
 </details>
@@ -96,7 +96,7 @@ test        result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
 <a href="https://arxiv.org/html/2608.30181v1">GPQA Diamond</a>                         87.4%  ▄·····▄█●▄·▄ beats 4/6     hard · avg 46%           10%  sharp
-<a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam</a>                 23.1%  ●··█▄··▄·▄·▄ beats 0/6     very hard · avg 5.9%    8.4%  several runs
+<a href="https://arxiv.org/html/2606.15007v1">Humanity's Last Exam</a>                 23.1%  ●··█▄··▄·▄·▄ beats 0/6     very hard · avg 5.9%    8.5%  several runs
 <a href="https://arxiv.org/html/2606.15007v1">GPQA (subset unspecified)</a>            86.6%  ▄●▄▄·▄·····▄ beats 1/6     hard · avg 50%          8.4%  sharp
 <a href="https://arxiv.org/html/2606.15007v1">MMLU-Pro</a>                             81.9%  ●·····▄▄▄·▄█ beats 0/6     medium · avg 55%        4.8%  typical
 <a href="https://arxiv.org/html/2608.30181v1">Global-MMLU-Lite</a>                     87.3%  ▃······●··█▃ beats 1/6     medium · avg 64%        3.9%  typical
@@ -108,7 +108,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2606.15007v1">MultiChallenge</a>                       42.5%  ●··········█ beats 0/6     hard · avg 29%          1.8%  at its level
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset</a>         75.2%  ▃······▃▃▃●▃ beats 6/7     hard · avg 25%          1.2%  at its level · noisy
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset</a>           28.4%  ▄··▄▄●···█·█ beats 3/7     very hard · avg 11%     1.2%  at its level
-<a href="https://arxiv.org/html/2606.15007v1">CritPt</a>                                0.6%  ●····▄█···█▄ beats 0/6     very hard · avg 1.4%    0.7%  too hard for it · noisy
+<a href="https://arxiv.org/html/2606.15007v1">CritPt</a>                                0.6%  ●····▄█···█▄ beats 0/6     very hard · avg 1.3%    0.7%  too hard for it · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   87.1%  ▁▂▁▂●█▂▃▃▃▁▁ beats 18/100  very easy · avg 90%     0.0%  blunt
 </pre>
 
@@ -122,7 +122,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="report-2606.15007v1"></a><a href="https://arxiv.org/html/2606.15007v1">NVIDIA</a>                                         16   53% ▇▇▇▇▇▇
 <a name="paper-2608.30181v1-ax-k2"></a><a href="https://arxiv.org/html/2608.30181v1">A.X K2 Technical Report</a>                         7   27% ▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   13% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   12% ▇
 <a name="card3-qwen-qwen-agentworld-35b-a3b"></a><a href="https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B/blob/60d2b0434a53d2e62a7c00a489586815d94ebffb/README.md">Qwen/Qwen-AgentWorld-35B-A3B model card</a>         1    2% ▇
 <a name="card-final-ling-3-0-flash"></a><a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">inclusionAI/Ling-3.0-flash model card</a>           2    2% ▇
 <a name="paper-2605.10912v1-wildclawbench"></a><a href="https://arxiv.org/html/2605.10912v1">WildClawBench: A Benchmark for Real-Wor…</a>        1    2% ▇

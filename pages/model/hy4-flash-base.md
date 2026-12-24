@@ -24,7 +24,7 @@ vision &amp; documents  ●··········█    #2 of 2     21%      5
 
 <pre>
 test           result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MBPP+ (maker)</a>   73.7%  ▁··▁▁▂▄█▆●▁▁ beats 100/128  easy · avg 74%    8.0%  sharp · at its level · small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MBPP+ (maker)</a>   73.7%  ▁··▁▁▂▄█▆●▁▁ beats 102/130  easy · avg 74%    8.0%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -48,13 +48,13 @@ test                 result  vs the others in its run  difficulty           coun
 test                          result  vs the others in its run    difficulty           counts  why
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">PIQA (maker)</a>                   84.4%  ▁▁▂▂▄▆█▄●▁·▁ beats 120/127  easy · avg 85%         6.7%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">OCWCourses (Minerva) (maker)</a>   64.0%  ▄··█▄▄▄····● beats 6/7      easy · avg 66%         6.2%  at its level · small run
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMLU-Pro (maker)</a>               71.1%  ▁▁·▁▁▁▃▂▄●█▁ beats 97/203   easy · avg 73%         5.7%  at its level · small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMLU-Pro (maker)</a>               71.1%  ▁▁·▁▁▁▃▂▄●█▁ beats 98/205   easy · avg 73%         5.7%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">Social IQA (maker)</a>             80.1%  ▁·▁██▄▅▁▂▃▇● beats 59/61    easy · avg 82%         4.9%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">SuperGPQA (maker)</a>              57.8%  ▃▁▂▂▄▅▃▆●▅█▄ beats 35/55    medium · avg 60%       4.8%  at its level · small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">CMMLU (maker)</a>                  91.6%  ▄·▄···█·▆▆▆● beats 17/18    very easy · avg 92%    4.3%  small run
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMLU-Redux (maker)</a>             87.6%  ▁▁▂▁▂▄▄●▆▇█▄ beats 30/71    very easy · avg 89%    3.0%  small run
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMLU (maker)</a>                   88.7%  ▁▁▁▁▁▂▂▅█▇▅● beats 212/225  very easy · avg 90%    2.8%  small run
-<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">C-Eval (maker)</a>                 92.0%  ▁···▁▁▂▁▂▂█● beats 33/38    very easy · avg 93%    1.4%  blunt · small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMLU-Redux (maker)</a>             87.6%  ▁▁▂▁▂▄▄●▆▇█▄ beats 31/72    very easy · avg 89%    3.0%  small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">MMLU (maker)</a>                   88.7%  ▁▁▁▁▁▂▂▅█▇▆● beats 214/227  very easy · avg 90%    2.8%  small run
+<a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">C-Eval (maker)</a>                 92.0%  ▁···▁▁▂▁▃▂█● beats 35/40    very easy · avg 93%    1.4%  blunt · small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">ChineseSimpleQA (maker)</a>        74.6%  ▃··▃▃▃·●▃··█ beats 4/8      easy · avg 79%         1.0%  blunt · small run
 <a href="https://huggingface.co/tencent/Hy4/blob/d5189e504c89ca3bcf58a2d1b58e5a9f2ecdbe3d/README.md">SimpleQA (maker)</a>               37.5%  ▃▃▃▅▆▆▅█▅●▂█ beats 28/34    medium · avg 48%       0.1%  blunt · at its level · small run
 </pre>

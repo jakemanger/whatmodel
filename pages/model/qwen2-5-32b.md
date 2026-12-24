@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #233 of 341*    0.8%      1
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #217 of 493     19%      6
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁    #248 of 417    5.7%      3
+coding          ▁▁▁▃▆█●▇▅▄▂▁    #218 of 494     19%      6
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁    #249 of 418    5.7%      3
 math            ▁▂▃▆●▄█▅▂▁▁▁    #278 of 467     19%      6
 </pre>
 
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #217 of 493 · 19% of its score</summary>
+<details><summary>coding · #218 of 494 · 19% of its score</summary>
 
 Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md), [Apriel 1.6 15B Thinker](apriel-1-6-15b-thinker.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #248 of 417 · 5.7% of its score</summary>
+<details><summary>chat &amp; writing · #249 of 418 · 5.7% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
@@ -57,7 +57,7 @@ Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](o
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://huggingface.co/spaces/inception42/Leaderboards/blob/bef41ddf1f6c39bb3a20ad13e518e28e4f2654fc/assets/results/ifeval_results.jsonl">Arabic IFEval prompt-level (Incep…</a>   60.4%  ▁·▁▁▂▁▄▄▆▄█● beats 34/38  medium · avg 48%    2.7%  sharp · at its level
 <a href="https://arxiv.org/html/2501.00656v3">AlpacaEval 2 length-controlled</a>       39.1%  ▃▃·▁▁█●▅·▁·▁ beats 14/22  medium · avg 42%    2.4%  sharp · at its level
-<a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>            82.4%  ▁▃▁▃▁▄▁▁●▃▃▁ beats 12/22  easy · avg 79%      0.6%  typical
+<a href="https://arxiv.org/html/2501.00656v3">IFEval prompt-level loose</a>            82.4%  ▁▃▁▃▁▄▁▁●▃▃▁ beats 12/22  easy · avg 79%      0.5%  typical
 </pre>
 
 </details>

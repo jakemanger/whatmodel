@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▄▂▁   #459 of 493*     11%      1
+coding  ▁▁▁●▆██▇▅▄▂▁   #460 of 494*     11%      1
 math    ▁▂▃▆●▄█▅▂▁▁▁    #274 of 467     57%      3
 </pre>
 
-<details><summary>coding · #459 of 493 · 11% of its score</summary>
+<details><summary>coding · #460 of 494 · 11% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md), [Mistral 7B Instruct v0.1](mistral-7b-instruct-v0-1.md) here, though they rank lower overall.
 
@@ -38,8 +38,8 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.m
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-7B/blob/57922a00cca8bae9776277bc51c3aceedacc643c/README.md">AIME 2025 (maker)</a>   23.3%  ▁·▁▁▂●▅▇█▆▃▂ beats 15/144  medium · avg 40%        22%  sharp · small run
-<a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">MATH-500 (maker)</a>    83.0%  ▁▃▂▃▆●▅▇█▄▂▁ beats 30/91   very easy · avg 90%     18%  small run · several runs
-<a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">AIME 2024 (maker)</a>   31.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 19/88   medium · avg 55%        17%  sharp · at its level · small run · seve…
+<a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">MATH-500 (maker)</a>    83.0%  ▁▃▂▃▆●▄▆█▄▁▁ beats 31/93   very easy · avg 90%     18%  small run · several runs
+<a href="https://huggingface.co/open-thoughts/OpenThinker-7B/blob/4ba9dee9b7e6e4796c6bccf6e15c2f5b60843e1e/README.md">AIME 2024 (maker)</a>   31.3%  ▁▁·▂▁●▂▄█▅▅▁ beats 19/89   medium · avg 55%        17%  sharp · at its level · small run · seve…
 </pre>
 
 </details>

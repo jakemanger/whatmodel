@@ -6,7 +6,7 @@
 
 NVIDIA · released 2021-09 · 0.014B params · ngc-terms-of-use
 
-**score 41.5** ±3.2 · #144 of 174 · from 4 benchmark results across 2 sources
+**score 41.5** ±3.2 · #144 of 175 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 Microsoft · released 2025-02 · 5.57B params · mit
 
-**score 56.8** ±1.8 · #59 of 174 · from 7 benchmark results across 5 sources
+**score 56.8** ±1.8 · #60 of 175 · from 7 benchmark results across 5 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

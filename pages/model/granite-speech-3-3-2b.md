@@ -6,7 +6,7 @@
 
 IBM · released 2025-06 · 3.01B params · apache-2.0
 
-**score 58.8** ±2.6 · #47 of 174 · from 3 benchmark results across 2 sources
+**score 58.7** ±2.6 · #48 of 175 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -37,8 +37,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                         results  share of the score
 <a name="speech-stt-afrispeech-multibench-report"></a><a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench</a>                2   76% ▇▇▇▇▇▇▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                 1   21% ▇▇▇
-prior: pull toward the middle             2% ▇
-weighted average                        = 58.8
+prior: pull toward the middle             3% ▇
+weighted average                        = 58.7
 </pre>
 
 <sub>Licences: AfriSpeech-MultiBench ([CC BY 4.0](../../licenses/speech-stt-afrispeech-multibench-report.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt))</sub>

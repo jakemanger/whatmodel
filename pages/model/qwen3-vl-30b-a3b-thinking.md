@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #214 of 341*     10%      2
-coding              ▁▁▁▃▆█●▆▅▄▂▁   #221 of 493*    3.8%      1
-chat &amp; writing      ▁▁▁▄▅▄▆●▆█▇▁   #231 of 417*    2.5%      1
+agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #213 of 341*     10%      2
+coding              ▁▁▁▃▆█●▇▅▄▂▁   #223 of 494*    3.8%      1
+chat &amp; writing      ▁▁▁▄▅▄▆●▆▇▇▁   #232 of 418*    2.5%      1
 math                ▁▂▃▆▇▄●▅▂▁▁▁   #149 of 467*    8.8%      2
-vision &amp; documents  ▁▁▂▂▁▂▄●▅▇█▄    #109 of 164     43%     13
+vision &amp; documents  ▁▁▂▂▂▃●▄▆█▃▁    #114 of 169     43%     13
 </pre>
 
-<details><summary>agent tasks · #214 of 341 · 10% of its score</summary>
+<details><summary>agent tasks · #213 of 341 · 10% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                      result  vs the others in its run  difficulty          
 
 </details>
 
-<details><summary>coding · #221 of 493 · 3.8% of its score</summary>
+<details><summary>coding · #223 of 494 · 3.8% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Thinking 2507](qwen3-30b-a3b-thinking-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -46,7 +46,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #231 of 417 · 2.5% of its score</summary>
+<details><summary>chat &amp; writing · #232 of 418 · 2.5% of its score</summary>
 
 Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md), [Gemma 3n E4B](gemma-3n-e4b.md) here, though they rank lower overall.
 
@@ -69,7 +69,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #109 of 164 · 43% of its score</summary>
+<details><summary>vision &amp; documents · #114 of 169 · 43% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-5 nano](gpt-5-nano.md) here, though they rank higher overall. Trails [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md) here, though they rank lower overall.
 

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ●▁▁▃▆█▇▆▅▄▂▁   #492 of 493     18%      2
+coding  ●▁▁▃▆██▇▅▄▂▁   #493 of 494     18%      2
 </pre>
 
-<details><summary>coding · #492 of 493 · 18% of its score</summary>
+<details><summary>coding · #493 of 494 · 18% of its score</summary>
 
 Beats [Zyte-1B](zyte-1b.md) here, though they rank higher overall.
 

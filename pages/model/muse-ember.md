@@ -6,7 +6,7 @@
 
 Meta · released 2026-11 · proprietary
 
-**score 73.2** ±0.6 · #50 of 772 · from 14 benchmark results across 4 sources
+**score 73.2** ±0.6 · #51 of 772 · from 14 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,68 +16,68 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others         rank  counts  tests
-agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #49 of 341     12%      3
-coding              ▁▁▁▃▆█▇▆▅●▂▁   #57 of 493*    6.6%      1
-chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁   #34 of 417*    2.9%      1
-math                ▁▂▃▆▇▄█▅●▁▁▁    #46 of 467     40%      3
-vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇●▄   #30 of 164*    2.1%      1
+agent tasks         ▁▁▄█▆▆▅▃●▂▁▁    #48 of 341     12%      3
+coding              ▁▁▁▃▆██▇▅●▂▁   #57 of 494*    6.4%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█▆▇●▁   #33 of 418*    2.9%      1
+math                ▁▂▃▆▇▄█▅●▁▁▁    #46 of 467     41%      3
+vision &amp; documents  ▁▁▂▂▂▃▂▄▆●▃▁   #30 of 169*    2.0%      1
 </pre>
 
-<details><summary>agent tasks · #49 of 341 · 12% of its score</summary>
+<details><summary>agent tasks · #48 of 341 · 12% of its score</summary>
 
-Beats [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank lower overall.
+Beats [GPT-5.5](gpt-5-5.md), [Muse Ember 1.1](muse-ember-1-1.md), [GPT-5.6 Terra](gpt-5-6-terra.md) here, though they rank higher overall. Trails [Grok 4.5](grok-4-5.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md), [GLM-5.3](glm-5-3.md) here, though they rank lower overall.
 
 <pre>
 test                                    result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0037 IPS  ▁▁▁▂▂●▂▂▂▁▁▁ beats 43/84  avg -0.532 IPS          8.3%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">Arena Agent (October 2026 aggrega…</a>  0.0030 IPS  ▁▁▁▃▃●▃▂▂▁▁▁ beats 45/85  avg -0.534 IPS          8.2%  sharp
 <a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-meta-muse-ember-1-0-xhigh-muse-code.json">Terminal-Bench 4.1</a>                       30.6%  ▁▁▁▁·▃▁▃●▄▆█ beats 14/35  very hard · avg 1.1%    2.7%  sharp · at its level
 <a href="https://research.meta.ai/blog/muse-ember-1-1">OSWorld 2.1 (partial score) (make…</a>       69.5%  ●·██·█··████ beats 0/7    hard · avg 33%          1.1%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #57 of 493 · 6.6% of its score</summary>
+<details><summary>coding · #57 of 494 · 6.4% of its score</summary>
 
 Beats [GPT-5.5](gpt-5-5.md), [GPT-5.6 Terra](gpt-5-6-terra.md), [Claude Opus 4.8](claude-opus-4-8.md) here, though they rank higher overall. Trails [Qwen3.8 27B](qwen3-8-27b.md), [GLM-5.2](glm-5-2.md), [GLM-5.3-Flash](glm-5-3-flash.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1582.6  ▁▂▃▅▅▆▆●▅▃▁▁ beats 100/155  avg 1002      6.6%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1584.0  ▁▂▃▄▅▆▆●▅▃▁▁ beats 100/156  avg 1002      6.4%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #34 of 417 · 2.9% of its score</summary>
+<details><summary>chat &amp; writing · #33 of 418 · 2.9% of its score</summary>
 
-Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank lower overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6.1 Terra](gpt-6-1-terra.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1475.8  ▁▁▁▃▃▂▄▇▅█●▁ beats 366/400  avg 1267      2.9%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1477.2  ▁▁▁▃▃▂▄▇▅█●▁ beats 367/401  avg 1267      2.9%  blunt
 </pre>
 
 </details>
 
-<details><summary>math · #46 of 467 · 40% of its score</summary>
+<details><summary>math · #46 of 467 · 41% of its score</summary>
 
-Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) here, though they rank higher overall. Trails [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank lower overall.
+Beats [DeepSeek V4.1 Flash](deepseek-v4-1-flash.md) here, though they rank higher overall. Trails [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>      43.9%  ▁▂▁▂█●▃▃▂▁▁▂ beats 48/90    very hard · avg 0.1%     25%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   72.6%  ▁··▁▁▂▄▄█●▄▃ beats 69/109   very hard · avg 1.5%     15%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   72.6%  ▁··▁▁▂▄▄█●▄▃ beats 69/109   very hard · avg 1.5%     16%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    98.9%  ▂▂▃▂▂▂▅▅▆▃▂● beats 190/231  very hard · avg 7.9%    0.4%  sharp · maxed out · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #30 of 164 · 2.1% of its score</summary>
+<details><summary>vision &amp; documents · #30 of 169 · 2.0% of its score</summary>
 
-Beats [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank lower overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.1 Terra](gpt-6-1-terra.md), [Claude Sonnet 5.5](claude-sonnet-5-5.md) here, though they rank higher overall. Trails [Gemini 3.6 Flash](gemini-3-6-flash.md), [Muse Spark 1.2](muse-spark-1-2.md), [Gemini 3.5 Flash](gemini-3-5-flash.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1277.7  ▁▁▂▂▂▂▃▄▅▆█● beats 135/160  avg 1070      2.1%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1279.2  ▁▁▂▂▁▂▄▃▅●▄▁ beats 140/167  avg 1071      2.0%  blunt
 </pre>
 
 </details>
@@ -87,9 +87,9 @@ test                             result  vs the others in its run    difficulty 
 <pre>
 test                          result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>     48.3%  ▂▆▇█●▆▁▃▃▁▄▂ beats 31/56    very hard · avg 0.6%     11%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              17.1%  ▃▃●▇█▆▅▂▁·▁▃ beats 10/44    very hard · avg 0.1%    9.5%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#ebr_bench.csv">EBR-bench (Epoch)</a>              17.1%  ▃▃●▇█▆▅▂▁·▁▃ beats 10/44    very hard · avg 0.1%    9.2%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>   28.0%  ▆·▃█●▆▄▂▁▁▁▁ beats 52/103   very hard · avg 9.3%    7.5%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          43.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 134/180  very hard · avg 5.7%    6.1%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          43.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 134/180  very hard · avg 5.7%    6.3%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>             40.0%  ▁▁▃▃●▇▃·▁▁▁▁ beats 15/49    very hard · avg 2.4%    1.4%  sharp · at its level · noisy
 </pre>
 
@@ -101,8 +101,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   76% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   20% ▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   77% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/agent/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     4   19% ▇▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/e49d6d19222b8e7bc2b1da99bf92fe73ab520789/leaderboard/submissions/2026-11-10-meta-muse-ember-1-0-xhigh-muse-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    3% ▇
 <a name="first-party-meta-scores"></a><a href="https://research.meta.ai/blog/muse-ember-1-1">Meta vendor-reported benchmark scores f…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇

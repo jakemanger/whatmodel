@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆●▆█▆▇▆▁   #356 of 488*     76%      1
+chat &amp; writing  ▁▁▁▄▆●▆█▅▆▆▁   #357 of 489*     76%      1
 </pre>
 
-<details><summary>chat &amp; writing · #356 of 488 · 76% of its score</summary>
+<details><summary>chat &amp; writing · #357 of 489 · 76% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [EXAONE 3.5 2.4B Instruct](exaone-3-5-2-4b.md), [LFM2 700M](lfm2-700m.md), [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                            result  vs the others in its run   difficulty   
 
 <pre>
 test                                          result  vs the others in its run  difficulty           counts  why
-<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  31.5594 WB-Score  ▁·▁▁·▃█●▇▆▅▆ beats 19/52  avg 44.341 WB-Score     23%  sharp
+<a href="https://github.com/allenai/WildBench/blob/d6b8dcaf377d173d031980f97c16e1a82618c03d/leaderboard/data_dir/all_stat_wildbench.-1.json">WildBench v2 WB-Score (task macro)</a>  31.5594 WB-Score  ▁·▁▁·▃█●▇▆▅▆ beats 19/52  avg 44.336 WB-Score     23%  sharp
 </pre>
 
 </details>

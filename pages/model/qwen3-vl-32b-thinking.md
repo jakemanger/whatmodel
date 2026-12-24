@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-10 · 33.4B params · apache-2.0
 
-**score 60.5** ±0.7 · #222 of 772 · from 35 benchmark results across 3 sources
+**score 60.5** ±0.7 · #223 of 772 · from 35 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,10 +17,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▆▅▃▅▂▁▁    #189 of 341     21%      5
-coding              ▁▁▁▃▆█●▆▅▄▂▁   #214 of 493*    3.4%      1
-chat &amp; writing      ▁▁▁▄▅▄▆█●█▇▁   #173 of 417*    2.1%      1
+coding              ▁▁▁▃▆█●▇▅▄▂▁   #216 of 494*    3.4%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█●▇▇▁   #174 of 418*    2.1%      1
 math                ▁▂▃▆▇▄●▅▂▁▁▁    #127 of 467    9.0%      4
-vision &amp; documents  ▁▁▂▂▁▂▄▂●▇█▄     #99 of 164     38%     13
+vision &amp; documents  ▁▁▂▂▂▃▂●▆█▃▁    #104 of 169     38%     13
 </pre>
 
 <details><summary>agent tasks · #189 of 341 · 21% of its score</summary>
@@ -32,15 +32,15 @@ test                      result  vs the others in its run  difficulty          
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">τ²-bench Telecom (maker)</a>   46.9%  ▃·█········● beats 6/6    very hard · avg 11%      11%  sharp · at its level · several runs
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">Terminal-Bench Hard</a>         6.9%  ▂▅▆▂●▆▂▂█▅▅▂ beats 9/27   very hard · avg 2.4%    3.5%  sharp · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Retail</a>            57.0%  ▁····▂▁●▆█▃▁ beats 8/48   medium · avg 39%        2.4%  at its level
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline</a>           54.4%  ▁▁▁▁▃▂●█▄▂▁▁ beats 16/47  hard · avg 30%          2.0%  at its level
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">τ²-bench Airline</a>           54.4%  ▁▁▁▁▃▂●█▄▂▁▁ beats 16/47  hard · avg 30%          1.9%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">BFCL v3 (maker)</a>            71.7%  █▄··▄█·█▄█▄● beats 12/13  medium · avg 60%        1.8%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #214 of 493 · 3.4% of its score</summary>
+<details><summary>coding · #216 of 494 · 3.4% of its score</summary>
 
-Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [DeepSeek-V2.5](deepseek-v2-5.md) here, though they rank lower overall.
+Beats [Qwen3.5 9B](qwen3-5-9b.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
@@ -49,7 +49,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #173 of 417 · 2.1% of its score</summary>
+<details><summary>chat &amp; writing · #174 of 418 · 2.1% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -74,7 +74,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #99 of 164 · 38% of its score</summary>
+<details><summary>vision &amp; documents · #104 of 169 · 38% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5 mini](gpt-5-mini.md) here, though they rank higher overall. Trails [GPT-4.1 mini](gpt-4-1-mini.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md) here, though they rank lower overall.
 
@@ -110,7 +110,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">Video-MME (without subtitles) (ma…</a>   77.3%  ▃··█··▅█▃▃●▃ beats 12/13    medium · avg 67%    2.3%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=16">MVBench (maker)</a>                      73.2%  ▂▂▂·▂█··▆●·▂ beats 11/13    medium · avg 67%    1.0%  blunt · at its level
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">HellaSwag</a>                            62.1%  ▁▁▁▂▂▂▄●██▄▂ beats 44/137   medium · avg 64%    0.9%  at its level · small run
-<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 71.5%  ▁▁▁▁▁▂▂▅█●▅▄ beats 150/225  medium · avg 70%    0.9%  noisy · small run
+<a href="https://arxiv.org/html/2601.03286v1#S5.T5">MMLU</a>                                 71.5%  ▁▁▁▁▁▂▂▅█●▆▄ beats 151/227  medium · avg 70%    0.9%  noisy · small run
 <a href="https://arxiv.org/html/2601.03286v1#S5.T5">PIQA</a>                                 88.0%  ▁▁▂▂▄▆█▄▂●·▁ beats 125/127  easy · avg 84%      0.2%  blunt · small run
 </pre>
 

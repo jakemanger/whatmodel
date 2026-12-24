@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▅██●▅▃▂▁   #200 of 563*     63%      1
-chat &amp; writing      ▁▁▁▄▅▄▆█▆●▆▁    #80 of 489*     21%      1
-vision &amp; documents  ▁▁▂▃▂▂▅▃▆●█▄    #74 of 200*     15%      1
+coding              ▁▁▁▃▅▇█●▅▃▂▁   #201 of 564*     63%      1
+chat &amp; writing      ▁▁▁▃▅▄▆█▆●▆▁    #82 of 490*     21%      1
+vision &amp; documents  ▁▁▂▂▂▃▃▅●█▃▁    #80 of 205*     15%      1
 </pre>
 
-<details><summary>coding · #200 of 563 · 63% of its score</summary>
+<details><summary>coding · #201 of 564 · 63% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -32,24 +32,24 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #80 of 489 · 21% of its score</summary>
+<details><summary>chat &amp; writing · #82 of 490 · 21% of its score</summary>
 
-Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall. Trails [Nemotron Cascade 2 30B-A3B](nemotron-cascade-2-30b-a3b.md) here, though they rank lower overall.
+Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1442.6  ▁▁▁▃▃▂▄▇▅●▇▁ beats 312/400  avg 1267       21%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1442.4  ▁▁▁▃▃▂▄▇▅●▇▁ beats 313/401  avg 1267       21%  blunt
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #74 of 200 · 15% of its score</summary>
+<details><summary>vision &amp; documents · #80 of 205 · 15% of its score</summary>
 
-Beats [GPT-6 Luna](gpt-6-luna.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
+Beats [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md), [Mistral 5 Nano (Preview)](mistral-5-nano.md), [Inkling 2 Small (594B-A17B)](inkling-2-small.md) here, though they rank higher overall. Trails [Gemma 4 26B-A4B](gemma-4-26b-a4b.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1238.1  ▁▁▂▂▂▂▃▄▅▆●█ beats 99/160  avg 1070       15%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>  1238.1  ▁▁▂▂▁▂▄▃●█▄▁ beats 99/167  avg 1071       15%  blunt
 </pre>
 
 </details>
@@ -61,7 +61,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                         results  share of the score
 <a name="aider-polyglot-runs"></a><a href="https://github.com/Aider-AI/aider/blob/5dc9490bb35f9729ef2c95d00a19ccd30c26339c/aider/website/_data/polyglot_leaderboard.yml">Aider polyglot benchmark runs</a>        1   63% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   36% ▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          2   36% ▇▇▇▇
 prior: pull toward the middle             1% ▇
 weighted average                        = 63.3
 </pre>

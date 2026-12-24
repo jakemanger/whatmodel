@@ -16,30 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others         rank  counts  tests
-agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #63 of 341*    6.6%      2
-coding       ▁▁▁▃▆█▇▆▅▄●▁   #26 of 493*    9.0%      1
+agent tasks  ▁▁▄█▆▆▅▃●▂▁▁   #63 of 341*    6.4%      2
+coding       ▁▁▁▃▆██▇▅▄●▁   #27 of 494*    8.7%      1
 math         ▁▂▃▆▇▄█●▂▁▁▁    #52 of 467     55%      3
 </pre>
 
-<details><summary>agent tasks · #63 of 341 · 6.6% of its score</summary>
+<details><summary>agent tasks · #63 of 341 · 6.4% of its score</summary>
 
 Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), [DeepSeek V4 Pro (0813)](deepseek-v4-pro.md) here, though they rank higher overall. Trails [Qwen4-35B-A3B](qwen4-35b-a3b.md), [Grok 4.5](grok-4-5.md), [Grok 4.7](grok-4-7.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-10-06-qwen-qwen3-8-max-0902-max-claude-code.json">Terminal-Bench 4.0</a>                   27.0%  ▁··▁·▁▄█●▇██ beats 15/33  very hard · avg 0.6%    4.7%  sharp
-<a href="https://arxiv.org/html/2610.04432v2">Video2World V2WScore (coding agen…</a>   26.6%  ●··▄█·▄····▄ beats 1/6    very hard · avg 8.2%    1.9%  at its level
+<a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-10-06-qwen-qwen3-8-max-0902-max-claude-code.json">Terminal-Bench 4.0</a>                   27.0%  ▁··▁·▁▄█●▇██ beats 15/33  very hard · avg 0.6%    4.6%  sharp
+<a href="https://arxiv.org/html/2610.04432v2">Video2World V2WScore (coding agen…</a>   26.6%  ●··▄█·▄····▄ beats 1/6    very hard · avg 8.2%    1.8%  at its level
 </pre>
 
 </details>
 
-<details><summary>coding · #26 of 493 · 9.0% of its score</summary>
+<details><summary>coding · #27 of 494 · 8.7% of its score</summary>
 
 Beats [GPT-5.6 Sol](gpt-5-6-sol.md), [Claude Mythos Preview (limited preview)](claude-mythos-preview.md), [Claude Fable 5](claude-fable-5.md) here, though they rank higher overall.
 
 <pre>
 test                       result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1667.8  ▁▂▃▅▅▆▆█●▃▁▁ beats 129/155  avg 1002      9.0%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1667.3  ▁▂▃▄▅▆▆█●▃▁▁ beats 129/156  avg 1002      8.7%  sharp
 </pre>
 
 </details>
@@ -62,10 +62,10 @@ test                       result  vs the others in its run    difficulty       
 <pre>
 test                        result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#furniture_assembly.csv">Furniture Assembly (Epoch)</a>   20.0%  ●▆▇█▂▆▁▃▃▁▄▂ beats 2/56     very hard · avg 0.6%     14%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>        37.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 121/180  very hard · avg 5.7%    7.8%  sharp · at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>        37.0%  █▁▁▁▂▄▃●▂▁▁▁ beats 121/180  very hard · avg 5.7%    8.0%  sharp · at its level · noisy
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                 92.3%  ▁▁▁▁▂▃▅▄▄▇●▃ beats 205/242  hard · avg 40%          3.7%  sharp
 <a href="https://epoch.ai/data/benchmark_data.zip#mirrorcode.csv">MirrorCode (Epoch)</a>           47.8%  ▁▁▃▃●▇▃·▁▁▁▁ beats 25/49    very hard · avg 2.4%    1.8%  sharp · at its level · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>            47.3%  ▁▃▂▂▆●▄▄▄·▁▁ beats 67/114   very hard · avg 6.6%    1.8%  at its level · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>            47.3%  ▁▃▂▂▆●▄▄▄·▁▁ beats 67/114   very hard · avg 6.5%    1.8%  at its level · noisy
 </pre>
 
 </details>
@@ -76,8 +76,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   84% ▇▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    9% ▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">Epoch AI</a>                                        8   85% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    9% ▇
 <a name="terminal-bench-leaderboard-submissions"></a><a href="https://github.com/harbor-framework/terminal-bench/blob/8d0eb80ae63971cdcc89b37a672a3bfe2a6184a1/leaderboard/submissions/2026-10-06-qwen-qwen3-8-max-0902-max-claude-code.json">Terminal-Bench 4.0 official leaderboard…</a>        1    5% ▇
 <a name="paper-2610.04432v2-video2world"></a><a href="https://arxiv.org/html/2610.04432v2">Video2World: Benchmarking Coding Agents…</a>        1    2% ▇
 prior: pull toward the middle                        0% ▇

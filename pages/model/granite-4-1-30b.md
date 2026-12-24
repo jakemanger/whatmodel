@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█●▆▅▃▅▂▁▁   #185 of 341*    1.5%      1
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #244 of 493     29%      7
-chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #171 of 417*    2.4%      1
+coding          ▁▁▁▃▆█●▇▅▄▂▁    #245 of 494     29%      7
+chat &amp; writing  ▁▁▁▄▅▄▆█●▇▇▁   #172 of 418*    2.4%      1
 math            ▄··········●        #2 of 3     23%      5
 </pre>
 
@@ -33,24 +33,24 @@ test             result  vs the others in its run    difficulty        counts  w
 
 </details>
 
-<details><summary>coding · #244 of 493 · 29% of its score</summary>
+<details><summary>coding · #245 of 494 · 29% of its score</summary>
 
 Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md), [Falcon-H1R 7B](falcon-h1r-7b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">HumanEval (maker)</a>      88.4%  ▁▁▁▁▂▂▆▆█▅●▁ beats 204/210  easy · avg 79%      7.6%  sharp · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">HumanEval+ (maker)</a>     85.4%  ▁·▁▁▂▃▄▄█▅●▃ beats 123/149  easy · avg 75%      6.9%  sharp · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MBPP (maker)</a>           85.5%  ▁▁▁▃▅█▆▆▄▁●▁ beats 90/93    easy · avg 76%      3.4%  small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">HumanEval+ (maker)</a>     85.4%  ▁·▁▁▂▃▄▄█▅●▃ beats 124/151  easy · avg 75%      6.9%  sharp · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MBPP (maker)</a>           85.5%  ▁▁▁▃▅█▆▆▄▂●▁ beats 91/94    easy · avg 76%      3.4%  small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">BigCodeBench (maker)</a>   38.8%  ▅····▃·█▃▅●▃ beats 9/12     hard · avg 31%      3.4%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MultiPL-E (maker)</a>      62.3%  ▃··▄·▅▅●▄█▃▄ beats 14/31    medium · avg 55%    3.3%  at its level · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MBPP+ (maker)</a>          73.5%  ▁··▁▁▂▄█▆●▁▁ beats 99/128   easy · avg 66%      2.8%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MBPP+ (maker)</a>          73.5%  ▁··▁▁▂▄█▆●▁▁ beats 101/130  easy · avg 66%      2.8%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">CRUXEval-O (maker)</a>     55.8%  ▂▂█▇▄▂●·▁·▁▁ beats 47/52    medium · avg 47%    1.9%  blunt · at its level · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #171 of 417 · 2.4% of its score</summary>
+<details><summary>chat &amp; writing · #172 of 418 · 2.4% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md), [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
@@ -67,7 +67,7 @@ Trails [Granite 4.1 8B](granite-4-1-8b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">GSM8K (maker)</a>                        94.2%  ▂▂▂▁▃▄▄▆▇█▇● beats 202/217  very easy · avg 87%    8.5%  sharp · maxed out · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">GSM8K (maker)</a>                        94.2%  ▂▂▂▁▃▄▄▆▇█▇● beats 203/218  very easy · avg 87%    8.5%  sharp · maxed out · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">Minerva MATH (maker)</a>                 81.3%  ▁·▃▁▁▂▁█▄▁▄● beats 28/28    easy · avg 68%         5.3%  small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">DeepMind Mathematics (maker)</a>         81.9%  ▅····▅·█▃▃·● beats 10/10    easy · avg 67%         4.6%  small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">GSM-Symbolic (maker)</a>                 75.7%  ▃▃····▃·●▅█▃ beats 4/10     easy · avg 77%         2.5%  small run
@@ -82,9 +82,9 @@ test                                result  vs the others in its run    difficul
 test                               result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">GPQA (subset unspecified) (maker)</a>   45.8%  ▂▁▂▂▄▃▆●▅█▃▃ beats 51/108   very hard · avg 36%      10%  sharp · at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">BIG-Bench Hard (maker)</a>              83.7%  ▁▁▁▁▂▄▅▆█▃●▁ beats 142/156  medium · avg 73%        7.8%  sharp · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MMLU (maker)</a>                        80.2%  ▁▁▁▁▁▂▂▅█▇●▄ beats 173/225  medium · avg 69%        6.7%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MMLU (maker)</a>                        80.2%  ▁▁▁▁▁▂▂▅█▇●▄ beats 174/227  medium · avg 69%        6.7%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">SimpleQA (maker)</a>                     6.8%  ▃▃▃●▆▆▅█▅▂▂█ beats 8/34     very hard · avg 4.5%    5.6%  too hard for it · small run
-<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MMLU-Pro (maker)</a>                    64.1%  ▁▁·▁▁▁▃▂●▅█▁ beats 74/203   medium · avg 51%        5.4%  at its level · small run
+<a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MMLU-Pro (maker)</a>                    64.1%  ▁▁·▁▁▁▃▂●▅█▁ beats 75/205   medium · avg 51%        5.4%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">INCLUDE (maker)</a>                     67.3%  ▂····▂▂▅●▄█▄ beats 17/37    medium · avg 55%        4.5%  at its level · small run
 <a href="https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md#evaluation-results">MMMLU (maker)</a>                       73.7%  ▂▁▁▂▂▂▃▅●█▇▂ beats 23/48    medium · avg 61%        4.1%  at its level · small run
 </pre>

@@ -6,7 +6,7 @@
 
 Xiaomi · released 2025-12 · 309.8B params (15B active) · mit
 
-**score 63.5** ±1.2 · #178 of 772 · from 12 benchmark results across 3 sources
+**score 63.5** ±1.2 · #179 of 772 · from 12 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,10 +17,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█▆●▅▃▅▂▁▁   #135 of 341*     16%      2
-coding          ▁▁▁▃▆█▇●▅▄▂▁   #175 of 493*     35%      2
-chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #145 of 417*     13%      1
+coding          ▁▁▁▃▆██●▅▄▂▁   #176 of 494*     35%      2
+chat &amp; writing  ▁▁▁▄▅▄▆█●▇▇▁   #145 of 418*     13%      1
 math            ▁▂▃▆▇▄●▅▂▁▁▁    #152 of 467     20%      4
-web search      █●···█····██       #4 of 5*    8.4%      1
+web search      █●···█····██       #4 of 5*    8.5%      1
 </pre>
 
 <details><summary>agent tasks · #135 of 341 · 16% of its score</summary>
@@ -29,31 +29,31 @@ Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [o3-pro](o3-pro.md), [Grok 4.3
 
 <pre>
 test                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">BrowseComp-ZH</a>        51.2%  ▃▁▁▁▁▁▁▄●▄█▁ beats 14/25  hard · avg 23%      8.4%  at its level
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">BrowseComp-ZH</a>        51.2%  ▃▁▁▁▁▁▁▄●▄█▁ beats 14/25  hard · avg 23%      8.5%  at its level
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">τ²-bench aggregate</a>   84.1%  ▄······●█·▄▄ beats 1/5    medium · avg 54%    7.6%  typical
 </pre>
 
 </details>
 
-<details><summary>coding · #175 of 493 · 35% of its score</summary>
+<details><summary>coding · #176 of 494 · 35% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1291.4  ▁▂▃●▅▆▆█▅▃▁▁ beats 19/155  avg 1002             29%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>           1291.3  ▁▂▃●▅▆▆█▅▃▁▁ beats 19/156  avg 1002             28%  sharp
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">LiveCodeBench v6 (window unspecif…</a>   81.6%  ▂▂▄▃▆▇▆▇●█▅▅ beats 53/78   medium · avg 51%    6.7%  small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #145 of 417 · 13% of its score</summary>
+<details><summary>chat &amp; writing · #145 of 418 · 13% of its score</summary>
 
-Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md) here, though they rank lower overall.
+Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall. Trails [LFM2.5 2.6B](lfm2-5-2-6b.md), [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [DeepSeek V3 0324](deepseek-v3-0324.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1386.3  ▁▁▁▃▃▂▄▇●█▇▁ beats 227/400  avg 1267       13%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1386.2  ▁▁▁▃▃▂▄▇●█▇▁ beats 227/401  avg 1267       13%  blunt
 </pre>
 
 </details>
@@ -65,18 +65,18 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 <pre>
 test                result  vs the others in its run    difficulty        counts  why
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">AIME 2025</a>            95.1%  ▁·▁▁▂▃▅▇█▆●▂ beats 135/144  easy · avg 71%       11%  sharp · maxed out · small run
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">IMO-AnswerBench</a>      80.9%  ▁▁·▁▁▁▃▅●▄▃▃ beats 26/47    medium · avg 39%    5.1%  at its level · small run
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">HMMT November 2025</a>   91.0%  ▁▁····▁▅▃●▇▁ beats 16/23    easy · avg 69%      2.2%  noisy
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">IMO-AnswerBench</a>      80.9%  ▁▁·▁▁▁▃▅●▄▃▃ beats 26/47    medium · avg 39%    5.2%  at its level · small run
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">HMMT November 2025</a>   91.0%  ▁▁····▁▅▃●▇▁ beats 16/23    easy · avg 69%      2.3%  noisy
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">HMMT February 2025</a>   95.4%  ▁▁▁▂▁▅▅▂█●▁▃ beats 28/32    medium · avg 64%    1.7%  noisy · small run
 </pre>
 
 </details>
 
-<details><summary>web search · #4 of 5 · 8.4% of its score</summary>
+<details><summary>web search · #4 of 5 · 8.5% of its score</summary>
 
 <pre>
 test           result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">BrowseComp-ZH</a>   51.2%  ▃▁▁▁▁▁▁▄●▄█▁ beats 14/25  hard · avg 23%    8.4%  at its level
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">BrowseComp-ZH</a>   51.2%  ▃▁▁▁▁▁▁▄●▄█▁ beats 14/25  hard · avg 23%    8.5%  at its level
 </pre>
 
 </details>
@@ -86,7 +86,7 @@ test           result  vs the others in its run  difficulty      counts  why
 <pre>
 test                   result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2605.10912v1">WildClawBench</a>           30.8%  ▃·▅●█·▅█▅▃▃▃ beats 3/17   very hard · avg 13%    6.8%  at its level
-<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">ResearchRubrics</a>         54.3%  ●██··██·█··█ beats 0/6    hard · avg 35%         5.8%  at its level
+<a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">ResearchRubrics</a>         54.3%  ●██··██·█··█ beats 0/6    hard · avg 35%         5.9%  at its level
 <a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">GAIA (no-file subset)</a>   78.2%  ▃▃····█●···▃ beats 5/6    medium · avg 51%       2.9%  at its level
 </pre>
 
@@ -99,7 +99,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="card2-stepfun-ai-step-3-5-flash"></a><a href="https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md">stepfun-ai/Step-3.5-Flash model card</a>            9   51% ▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   41% ▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   41% ▇▇▇▇▇
 <a name="paper-2605.10912v1-wildclawbench"></a><a href="https://arxiv.org/html/2605.10912v1">WildClawBench: A Benchmark for Real-Wor…</a>        1    7% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 63.5

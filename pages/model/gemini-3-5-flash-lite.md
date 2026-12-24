@@ -16,30 +16,30 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-coding              ▁▁▁▃▆█▇▆●▄▂▁   #103 of 493*     12%      1
-chat &amp; writing      ▁▁▁▄▅▄▆█▆█●▁    #61 of 417*    5.5%      1
+coding              ▁▁▁▃▆██▇●▄▂▁   #104 of 494*     12%      1
+chat &amp; writing      ▁▁▁▄▅▄▆█▆▇●▁    #61 of 418*    5.4%      1
 math                ▁▂▃▆▇▄●▅▂▁▁▁    #193 of 467     47%      3
-vision &amp; documents  ▁▁▂▂▁▂▄▂▅▇●▄    #45 of 164*     13%      2
+vision &amp; documents  ▁▁▂▂▂▃▂▄▆●▃▁    #49 of 169*     13%      2
 </pre>
 
-<details><summary>coding · #103 of 493 · 12% of its score</summary>
+<details><summary>coding · #104 of 494 · 12% of its score</summary>
 
 Beats [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run   difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1435.3  ▁▂▃▅▅●▆█▅▃▁▁ beats 55/155  avg 1002       12%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">Arena WebDev (Code Arena)</a>  1435.3  ▁▂▃▄▅●▆█▅▃▁▁ beats 55/156  avg 1002       12%  sharp
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #61 of 417 · 5.5% of its score</summary>
+<details><summary>chat &amp; writing · #61 of 418 · 5.4% of its score</summary>
 
-Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [MiMo-V2.6-Flash (309B-A15B)](mimo-v2-6-flash.md) here, though they rank higher overall.
+Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-5.6 Luna](gpt-5-6-luna.md) here, though they rank higher overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1455.3  ▁▁▁▃▃▂▄▇▅█●▁ beats 331/400  avg 1267      5.5%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1455.3  ▁▁▁▃▃▂▄▇▅█●▁ beats 331/401  avg 1267      5.4%  blunt
 </pre>
 
 </details>
@@ -50,21 +50,21 @@ Beats [MiMo-V2.5 (310B-A15B)](mimo-v2-5.md) here, though they rank higher overal
 
 <pre>
 test                       result  vs the others in its run    difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   26.0%  ▁··▁▁▂●▄█▆▄▃ beats 17/109   very hard · avg 1.5%     30%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">FrontierMath tiers 1–3 v2</a>   26.0%  ▁··▁▁▂●▄█▆▄▃ beats 17/109   very hard · avg 1.5%     31%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tier_4_v2.csv">FrontierMath tier 4 v2</a>       0.0%  ●▂▁▂█▆▃▃▂▁▁▂ beats 2/90     very hard · avg 0.1%     13%  sharp · too hard for it
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    71.1%  ▂▂▃▂▂▂▅●▆▃▂█ beats 104/231  very hard · avg 7.9%    3.9%  sharp · noisy
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #45 of 164 · 13% of its score</summary>
+<details><summary>vision &amp; documents · #49 of 169 · 13% of its score</summary>
 
 Beats [GPT-6 Sol](gpt-6-sol.md), [MiniMax-M4](minimax-m4.md), [MiMo-V2.6-Pro](mimo-v2-6-pro.md) here, though they rank higher overall. Trails [Qwen3.6 Flash](qwen3-6-flash.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/#evaluation">CharXiv (reasoning questions) (ma…</a>   74.5%  ▃·▃·▃▃●·▃▃█▅ beats 4/11     medium · avg 40%     10%  at its level
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1266.7  ▁▁▂▂▂▂▃▄▅▆●█ beats 127/160  avg 1070            4.0%  blunt
+<a href="https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/#evaluation">CharXiv (reasoning questions) (ma…</a>   74.5%  ▃·▃·▃▃●·▃▃█▅ beats 4/11     medium · avg 40%    9.4%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>     1266.7  ▁▁▂▂▁▂▄▃▅●▄▁ beats 127/167  avg 1071            3.8%  blunt
 </pre>
 
 </details>
@@ -74,9 +74,9 @@ test                                result  vs the others in its run    difficul
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         83.3%  ▁▁▁▁▂▃▅▄▄●█▃ beats 140/242  hard · avg 40%          9.4%  sharp · at its level
-<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                16.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 71/180   very hard · avg 5.7%    5.7%  sharp · noisy
-<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         19.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 36/103   very hard · avg 9.3%    3.9%  sharp · too hard for it · noisy
-<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   49.6%  ▂▂▄▂▃▃▂●▇██▃ beats 22/51    very hard · avg 15%     2.7%  at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                16.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 71/180   very hard · avg 5.7%    5.8%  sharp · noisy
+<a href="https://epoch.ai/data/benchmark_data.zip#mystery_game_puzzles.csv">Mystery Game Puzzles (Epoch)</a>         19.0%  ▆·▃●█▆▄▂▁▁▁▁ beats 36/103   very hard · avg 9.3%    3.8%  sharp · too hard for it · noisy
+<a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Icelandic LLM Leaderboard average…</a>   49.6%  ▂▂▄▂▃▃▂●▇██▃ beats 22/51    very hard · avg 14%     2.7%  at its level
 </pre>
 
 </details>
@@ -88,8 +88,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#frontiermath_tiers_1_3_v2.csv">Epoch AI</a>                                        6   66% ▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   22% ▇▇▇
-<a name="first-party-google-scores"></a><a href="https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/#evaluation">Google DeepMind Gemini model page and m…</a>        1   10% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/webdev/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   21% ▇▇▇
+<a name="first-party-google-scores"></a><a href="https://deepmind.google/models/model-cards/gemini-3-5-flash-lite/#evaluation">Google DeepMind Gemini model page and m…</a>        1    9% ▇
 <a name="mideind-icelandic-llm-leaderboard"></a><a href="https://huggingface.co/spaces/mideind/icelandic-llm-leaderboard/blob/f8e42e15da1b985242bbb29eff139ec62405b53b/leaderboard.json">Miðeind Icelandic LLM Leaderboard</a>               1    3% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 65.8

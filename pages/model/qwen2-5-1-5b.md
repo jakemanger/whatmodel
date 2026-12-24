@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁●█▆▆▅▃▅▂▁▁   #304 of 341*    1.8%      1
-coding          ▁▁▁▃●█▇▆▅▄▂▁    #388 of 493    9.1%      5
-chat &amp; writing  ▁▁▁●▅▄▆█▆█▇▁    #398 of 417    6.5%      3
+coding          ▁▁▁▃●██▇▅▄▂▁    #389 of 494    9.1%      5
+chat &amp; writing  ▁▁▁●▅▄▆█▆▇▇▁    #399 of 418    6.5%      3
 math            ▁▂▃●▇▄█▅▂▁▁▁    #400 of 467     23%      2
 </pre>
 
@@ -33,7 +33,7 @@ test     result  vs the others in its run   difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #388 of 493 · 9.1% of its score</summary>
+<details><summary>coding · #389 of 494 · 9.1% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall.
 
@@ -48,7 +48,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #398 of 417 · 6.5% of its score</summary>
+<details><summary>chat &amp; writing · #399 of 418 · 6.5% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

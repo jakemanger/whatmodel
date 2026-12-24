@@ -6,7 +6,7 @@
 
 Alpha Cephei (Vosk) · released 2021-10 · apache-2.0
 
-**score 41.0** ±6.3 · #145 of 174 · from 3 benchmark results across 2 sources
+**score 41.0** ±6.3 · #146 of 175 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

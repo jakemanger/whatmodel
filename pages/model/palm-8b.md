@@ -46,7 +46,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding (m…</a>   55.1%  █·····●·▁·▄▁ beats 6/12    medium · avg 82%        2.2%  sharp
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     39.5%  ▁▁▂▂▄▄▃●▅█▅▃ beats 36/82   easy · avg 81%          2.1%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    68.7%  ▁▁▁▂▂▂▄▆●█▄▂ beats 65/137  easy · avg 89%          1.5%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        68.3%  ▁····▁▂█●▅▆▄ beats 48/103  easy · avg 89%          1.5%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        68.3%  ▁····▁▂█●▅▆▄ beats 48/104  easy · avg 89%          1.5%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">MultiRC (SuperGLUE, prompted, F1a…</a>   47.5%  ▃·●██···▅··▃ beats 1/10    very easy · avg 86%     1.3%  at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">COPA (maker)</a>                         86.0%  ▁·▁▁▁▅▄█●▂▁▁ beats 50/68   very easy · avg 96%     1.3%  at its level · small run
 <a href="https://arxiv.org/html/2210.11416v5">BIG-Bench Hard (maker)</a>               30.8%  ▂●▂▂·▅·▃▂█▃▃ beats 1/18    medium · avg 61%        1.1%  sharp · too hard for it
@@ -73,7 +73,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2212.13138v1">PubMedQA (few-shot prompted) (mak…</a>   34.0%  ●·······▄▄▄█ beats 0/5     medium · avg 76%        0.5%  noisy
 <a href="https://arxiv.org/html/2206.14858v2">OCWCourses (Minerva) (maker)</a>          1.5%  ●·····▄█··▄▄ beats 0/5     hard · avg 16%          0.5%  too hard for it
 <a href="https://arxiv.org/html/2204.02311v5">RACE-middle (maker)</a>                  57.9%  ▄▄····▄●·███ beats 4/10    easy · avg 75%          0.4%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2204.02311v5">DROP (maker)</a>                         45.1%  ▃▅█▅·●·▆▄▂▁▃ beats 26/44   medium · avg 62%        0.4%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">DROP (maker)</a>                         45.1%  ▃▅█▅·●·▇▄▂▁▃ beats 26/45   medium · avg 62%        0.4%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">QuAC (prompted, F1) (maker)</a>          33.1%  ▅··▃▃●··▃▅·▃ beats 4/10    medium · avg 54%        0.4%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">WiC (prompted) (maker)</a>               47.0%  ●·▂▁······▁▁ beats 6/13    hard · avg 61%          0.3%  sharp · too hard for it · noisy · small…
 <a href="https://arxiv.org/html/2204.02311v5">RACE-high (maker)</a>                    42.3%  ▂▄·▂▂▂▂▂▆●▂█ beats 11/17   medium · avg 53%        0.3%  blunt · small run

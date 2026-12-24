@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #288 of 417*    5.8%      1
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁   #289 of 418*    5.8%      1
 math            ▁▂▃▆●▄█▅▂▁▁▁   #332 of 467*     38%      2
 </pre>
 
-<details><summary>chat &amp; writing · #288 of 417 · 5.8% of its score</summary>
+<details><summary>chat &amp; writing · #289 of 418 · 5.8% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Phi-4 14B](phi-4.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md) here, though they rank lower overall.
 

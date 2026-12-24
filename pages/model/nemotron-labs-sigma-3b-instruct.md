@@ -25,7 +25,7 @@ math    ▁▂▃●▇▄█▅▂▁▁▁   #387 of 467     48%      4
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2610.02665v2#S7.T4">HumanEval (maker)</a>   77.0%  ▁▁▁▁▂▂▆▆█●▂▁ beats 171/210  very easy · avg 86%     15%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2610.02665v2#S7.T4">MBPP (maker)</a>        75.0%  ▁▁▁▃▅█▆▆●▁▂▁ beats 84/93    easy · avg 80%         6.6%  at its level · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T4">MBPP (maker)</a>        75.0%  ▁▁▁▃▅█▆▆●▂▂▁ beats 84/94    easy · avg 80%         6.6%  at its level · small run
 </pre>
 
 </details>
@@ -36,9 +36,9 @@ Beats [Athene-70B](athene-70b.md), [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md)
 
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2610.02665v2#S7.T4">GSM8K (maker)</a>       89.6%  ▂▂▂▁▃▄▄▆▇█●▄ beats 185/217  very easy · avg 95%     19%  sharp · small run
-<a href="https://arxiv.org/html/2610.02665v2#S7.T4">AIME 2024 (maker)</a>   13.7%  ▁▂·▂●▂▂▄█▅▆▁ beats 11/88    medium · avg 36%        11%  sharp · small run
-<a href="https://arxiv.org/html/2610.02665v2#S7.T4">MATH-500 (maker)</a>    73.1%  ▁▃▂▃●▇▅▇█▄▂▁ beats 17/91    very easy · avg 88%    9.2%  typical
+<a href="https://arxiv.org/html/2610.02665v2#S7.T4">GSM8K (maker)</a>       89.6%  ▂▂▂▁▃▄▄▆▇█●▄ beats 186/218  very easy · avg 95%     19%  sharp · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T4">AIME 2024 (maker)</a>   13.7%  ▁▁·▂●▂▂▄█▅▅▁ beats 11/89    medium · avg 36%        11%  sharp · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T4">MATH-500 (maker)</a>    73.1%  ▁▃▂▃●▆▄▆█▄▁▁ beats 18/93    very easy · avg 88%    9.2%  typical
 <a href="https://arxiv.org/html/2610.02665v2#S7.T4">AIME 2025 (maker)</a>   11.3%  ●▄·····▄▄··█ beats 0/5      medium · avg 49%       8.7%  sharp · at its level · noisy
 </pre>
 
@@ -49,7 +49,7 @@ test               result  vs the others in its run    difficulty           coun
 <pre>
 test                               result  vs the others in its run    difficulty      counts  why
 <a href="https://arxiv.org/html/2610.02665v2#S7.T4">GPQA (subset unspecified) (maker)</a>   36.0%  ●·▄··▄·▄···█ beats 0/5      hard · avg 50%     20%  sharp
-<a href="https://arxiv.org/html/2610.02665v2#S7.T4">MMLU (maker)</a>                        70.6%  ▁▁▁▁▁▂▂▅█●▅▄ beats 143/225  easy · avg 81%    9.4%  at its level · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T4">MMLU (maker)</a>                        70.6%  ▁▁▁▁▁▂▂▅█●▆▄ beats 143/227  easy · avg 81%    9.4%  at its level · small run
 </pre>
 
 </details>

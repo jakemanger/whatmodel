@@ -6,7 +6,7 @@
 
 Microsoft · released 2026-03 · 8.33B params · mit
 
-**score 50.9** ±3.2 · #100 of 174 · from 6 benchmark results across 2 sources
+**score 50.9** ±3.2 · #101 of 175 · from 6 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,9 +25,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.8%  ▁▁▁▃··▁▁▂●█▆ beats 43/86  avg 8.0%       34%  blunt
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-other WER (maker)</a>    5.8%  ██●·····██·█ beats 2/5    avg 5.4%       27%  typical
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">VoxPopuli English test WER (maker)</a>    4.9%  ▄··▄··▄···█● beats 5/5    avg 7.1%       13%  typical
-<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-clean WER (maker)</a>    2.2%  █·█·●·█···██ beats 2/5    avg 2.2%      7.8%  blunt
-<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS Mandarin test error rate (…</a>    7.9%  ▂·▁▂▁▂▅●▁▁·▃ beats 15/25  avg 7.4%      7.5%  blunt
-<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS English test WER (maker)</a>       4.7%  ▄·····▄▄●··█ beats 3/5    avg 5.3%      7.0%  blunt
+<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-clean WER (maker)</a>    2.2%  █·█·●·█···██ beats 2/5    avg 2.2%      7.7%  blunt
+<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS Mandarin test error rate (…</a>    7.9%  ▂·▁▂▁▂▄●▁▁·▂ beats 15/27  avg 7.5%      7.3%  blunt
+<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS English test WER (maker)</a>       4.7%  ▄·····▄▄●··█ beats 3/5    avg 5.2%      6.9%  blunt
 </pre>
 
 </details>

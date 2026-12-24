@@ -6,7 +6,7 @@
 
 MBZUAI IFM · released 2026-10 · 5.72B params · apache-2.0
 
-**score 64.8** ±4.6 · #16 of 174 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 64.8** ±4.6 · #16 of 175 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

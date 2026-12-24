@@ -6,7 +6,7 @@
 
 Jan (Menlo Research) · released 2025-08 · 4.02B params · apache-2.0
 
-**score 51.4** ±5.8 · #460 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 51.4** ±5.9 · #460 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

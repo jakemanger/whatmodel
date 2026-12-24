@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #260 of 341    4.3%      3
-coding          ▁▁▁▃▆█▇●▅▄▂▁   #160 of 493     26%     10
-chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #132 of 417     11%      6
+coding          ▁▁▁▃▆██●▅▄▂▁   #161 of 494     26%     10
+chat &amp; writing  ▁▁▁▄▅▄▆█●▇▇▁   #133 of 418     11%      6
 math            ▁▂▃▆▇▄●▅▂▁▁▁   #183 of 467     16%      7
 </pre>
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #160 of 493 · 26% of its score</summary>
+<details><summary>coding · #161 of 494 · 26% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemma 4 12B](gemma-4-12b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank lower overall.
 
@@ -55,7 +55,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #132 of 417 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #133 of 418 · 11% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [Step 3.5 Flash (196B-A11B)](step-3-5-flash.md) here, though they rank higher overall. Trails [Nemotron-Cascade-8B](nemotron-cascade-8b.md), [Mistral Large 3 (675B-A41B)](mistral-large-3.md), [Gemini 2.5 Flash](gemini-2-5-flash.md) here, though they rank lower overall.
 
@@ -63,7 +63,7 @@ Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](
 test                                result  vs the others in its run    difficulty           counts  why
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 hard prompts (sty…</a>   58.0%  ▂·▃▅▅·▃█●▂▂▂ beats 16/22    very hard · avg 14%    3.2%  sharp · at its level
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">Arena-Hard (v0.1, GPT-4-1106 judg…</a>   92.3%  ▂▁▁▅█▅▃▃▃▅▃● beats 62/62    medium · avg 55%       2.8%  sharp · small run
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1398.0  ▁▁▁▃▃▂▄▇●█▇▁ beats 244/400  avg 1267               2.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1398.1  ▁▁▁▃▃▂▄▇●█▇▁ beats 244/401  avg 1267               2.3%  blunt
 <a href="https://huggingface.co/spaces/opencompass/CompassAcademic-Leaderboard-Full-Version/blob/73af091f28193d1e3e232851b940cadbb856556e/data/hf-academic-predictions.json">IFEval prompt-level strict</a>           83.4%  ▄▄··▄·●··█·▄ beats 3/6      easy · avg 74%         1.4%  several runs
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">AlpacaEval 2 length-controlled (m…</a>   87.6%  ▁▁▃▄▆██▆▃▃▁● beats 155/155  medium · avg 51%       1.1%  sharp · small run
 <a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard v2.0 creative writing …</a>   77.0%  ▆▂▂▆▂▂▃█▂●·▂ beats 21/22    hard · avg 21%         0.7%  sharp · at its level · noisy
@@ -95,22 +95,22 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         71.7%  ▁▁▁▁▂▃▅▄●▇█▃ beats 109/242  hard · avg 40%           16%  sharp · at its level · several runs
 <a href="https://github.com/WildEval/ZeroEval/blob/8c1485edf12c6efb5f69135a562927c5ad484059/result_dirs/zebra-grid.summary.json">ZebraLogic (ZeroEval, 1,000 puzzl…</a>   78.7%  ▁▁▃▆██▁▁·●▁▁ beats 55/57    hard · avg 17%          6.2%  sharp · at its level
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">GPQA Diamond (Vector Institute, I…</a>   70.5%  ▃··▃▃▃▃·▃·●█ beats 6/9      hard · avg 41%          3.4%  sharp · at its level
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU-Pro (maker)</a>                     84.0%  ▁▁·▁▁▁▃▂▄▅●▁ beats 173/203  medium · avg 61%        2.0%  small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU-Pro (maker)</a>                     84.0%  ▁▁·▁▁▁▃▂▄▅●▁ beats 175/205  medium · avg 61%        2.0%  small run · several runs
 <a href="https://huggingface.co/spaces/vector-institute/eval-leaderboard/blob/f348507a79f56dae8624b525574cb326359a20c8/data/results.json">MMLU-Pro (Vector Institute, Inspe…</a>   83.8%  ▃····▃▅·▃▅·● beats 8/9      medium · avg 60%        1.8%  typical
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">SimpleQA (maker)</a>                     30.1%  ▃▃▃▅▆▆▅█●▂▂█ beats 27/34    very hard · avg 12%     1.8%  at its level · small run · several runs
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   44.3%  ▁▁▁▁▁▂▂▃▄▆█● beats 92/97    hard · avg 32%          1.8%  blunt · at its level
 <a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 (emotional intelligenc…</a>  1224.7  ▁·▂▁▄▅▅●█▄▁▁ beats 35/62    avg 1045                1.7%  typical
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">MMLU-Redux (maker)</a>                   92.9%  ▁▁▂▁▂▄▄▅▆▇●▄ beats 59/71    easy · avg 82%          1.7%  small run · several runs
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">MMLU-Redux (maker)</a>                   92.9%  ▁▁▂▁▂▄▄▆▆▇●▄ beats 60/72    easy · avg 82%          1.7%  small run · several runs
 <a href="https://huggingface.co/spaces/speakleash/cptu_bench/blob/7f981eb09374a686f238138b61e8ba8744251991/data.json">CPTUB average (SpeakLeash, 0-5 ju…</a>   82.8%  ▁▂▂▂▃█▃▆▅▄●▃ beats 86/95    easy · avg 66%          1.3%  typical
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU (maker)</a>                         90.8%  ▁▁▁▁▁▂▂▅█▇▅● beats 221/225  easy · avg 75%          1.2%  small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">Humanity's Last Exam (maker)</a>          8.5%  ▁▁▁●▆▇▅█▆▂▂▁ beats 14/122   very hard · avg 4.1%    1.0%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">MMLU (maker)</a>                         90.8%  ▁▁▁▁▁▂▂▅█▇▆● beats 223/227  easy · avg 75%          1.2%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">Humanity's Last Exam (maker)</a>          8.5%  ▁▁▁●▆▇▅█▆▂▂▁ beats 14/122   very hard · avg 4.0%    1.0%  small run
 <a href="https://arxiv.org/html/2610.04118v1">LongSocialBench (full-context, 4-…</a>   47.3%  ▆▂·▄█·▂●·▄▄▂ beats 11/16    very hard · avg 36%     0.9%  blunt · at its level
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">FRAMES (maker)</a>                       82.5%  ▄···█▄··▄··● beats 5/6      easy · avg 66%          0.9%  small run · several runs
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">C-Eval (maker)</a>                       91.8%  ▁···▁▁▂▁▂▂█● beats 31/38    easy · avg 76%          0.8%  small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">C-Eval (maker)</a>                       91.8%  ▁···▁▁▂▁▃▂█● beats 33/40    easy · avg 76%          0.8%  small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528/blob/4236a6af538feda4548eca9ab308586007567f52/README.md">CNMO 2024 (maker)</a>                    78.8%  ●··········█ beats 0/1      medium · avg 61%        0.8%  small run · several runs
 <a href="https://github.com/EQ-bench/Judgemark-v2/blob/2388448a0401c4d6ed5502ff18953adba944a255/results/scores.csv">Judgemark v2 (LLM-as-judge for cr…</a>   77.0%  ▃▃··▃▅▅···●▃ beats 7/10     medium · avg 55%        0.7%  typical
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">ChineseSimpleQA (maker)</a>              63.7%  ▃··▃●▃·▃▃··█ beats 2/8      medium · avg 50%        0.6%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">DROP (maker)</a>                         92.2%  ▃▅█▅·▃·▆▄▂▁● beats 44/44    easy · avg 65%          0.2%  blunt · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-R1/blob/56d4cbbb4d29f4355bab4b9a39ccb717a14ad5ad/README.md">DROP (maker)</a>                         92.2%  ▃▅█▅·▃·▇▄▂▁● beats 45/45    easy · avg 65%          0.2%  blunt · small run
 <a href="https://arxiv.org/html/2504.21318v1">Omni-MATH</a>                            85.0%  █·█·█·██··█● beats 6/6      medium · avg 65%        0.1%  blunt · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/9ceb7826f56f6cdafbbf92c85b3980a7718e66f0/README.md">Vectara hallucination leaderboard…</a>   85.7%  ▁▁●▃▄▄█▆▃▂▂▁ beats 15/140   very easy · avg 94%     0.1%  blunt · maxed out · noisy
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   88.7%  ▁▂▁▂●█▂▃▃▃▁▁ beats 31/100   very easy · avg 90%     0.0%  blunt
@@ -135,7 +135,7 @@ source                                    results  share of the score
 <a name="card-deepseek-ai-deepseek-r1-0528-qwen3-8b"></a><a href="https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md">deepseek-ai/DeepSeek-R1-0528-Qwen3-8B m…</a>        4    6% ▇
 <a name="arena-hard-auto-readme-v2"></a><a href="https://github.com/lmarena/arena-hard-auto/blob/196f6b826783b3da7310e361a805fa36f0be83f3/README.md">Arena-Hard-Auto v2.0-Preview leaderboard</a>        2    4% ▇
 <a name="scicode-readme-leaderboard"></a><a href="https://github.com/scicode-bench/SciCode/blob/e3158ea011d4235245a547460d3688d7ccbf9900/README.md">SciCode leaderboard</a>                             1    3% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    2% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    2% ▇
 <a name="webapp1k-leaderboard"></a><a href="https://huggingface.co/spaces/onekq-ai/WebApp1K-models-leaderboard/blob/f05bc19c75983e09e6c3198ff13e28c8c9362ff0/results_duo.csv">WebApp1K models leaderboard</a>                     2    2% ▇
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                      1    2% ▇
 <a name="eqbench3-canonical-results"></a><a href="https://github.com/EQ-bench/eqbench3/blob/affc5a000bbdb965b807e09ca7875f8530fa8f56/data/canonical_leaderboard_elo_results.json.gz">EQ-Bench 3 canonical leaderboard results</a>        1    2% ▇

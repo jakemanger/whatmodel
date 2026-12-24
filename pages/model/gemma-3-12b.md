@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task                vs the others          rank  counts  tests
-agent tasks         ▁▁▄●▆▆▅▃▅▂▁▁   #290 of 341*    2.4%      2
-coding              ▁▁▁▃▆●▇▆▅▄▂▁    #325 of 493    8.8%      5
-chat &amp; writing      ▁▁▁▄▅▄▆●▆█▇▁   #190 of 417*    3.6%      2
+agent tasks         ▁▁▄●▆▆▅▃▅▂▁▁   #290 of 341*    2.3%      2
+coding              ▁▁▁▃▆●█▇▅▄▂▁    #326 of 494    8.8%      5
+chat &amp; writing      ▁▁▁▄▅▄▆●▆▇▇▁   #191 of 418*    3.6%      2
 math                ▁▂▃▆▇●█▅▂▁▁▁    #245 of 467     15%      6
-vision &amp; documents  ▁▁▂●▁▂▄▂▅▇█▄    #140 of 164    6.9%      9
+vision &amp; documents  ▁▁▂●▂▃▂▄▆█▃▁    #145 of 169    6.9%      9
 </pre>
 
-<details><summary>agent tasks · #290 of 341 · 2.4% of its score</summary>
+<details><summary>agent tasks · #290 of 341 · 2.3% of its score</summary>
 
 Beats [DeepSeek R1 0528 Qwen3 8B](deepseek-r1-0528-qwen3-8b.md), [Magistral Small 1.0 (2506)](magistral-small-2506.md), [Llama 4 Scout (109B-A17B)](llama-4-scout.md) here, though they rank higher overall. Trails [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md), [SmolLM3 3B](smollm3-3b.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #325 of 493 · 8.8% of its score</summary>
+<details><summary>coding · #326 of 494 · 8.8% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Yi 1.5 9B Chat](yi-1-5-9b-chat.md) here, though they rank lower overall.
 
@@ -44,19 +44,19 @@ test                                result  vs the others in its run    difficul
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    85.4%  ▁▁▁▁▂▂▆▆█●▂▁ beats 197/210  easy · avg 84%      2.9%  sharp
 <a href="https://arxiv.org/html/2608.10408v1">VisEditBench strict pass rate (1,…</a>   35.0%  ▄··●·▄··▄█·▄ beats 1/7      hard · avg 35%      1.9%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>   24.6%  ▁···▁●▁█▇▃▄▁ beats 3/39     hard · avg 24%      1.7%  at its level
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         73.0%  ▁▁▁▃▅█▆▆●▁▂▁ beats 78/93    easy · avg 72%      1.7%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         73.0%  ▁▁▁▃▅█▆▆●▂▂▁ beats 78/94    easy · avg 72%      1.7%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>               47.9%  ▂·······▂▂●▆ beats 4/11     medium · avg 44%    0.6%  at its level
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #190 of 417 · 3.6% of its score</summary>
+<details><summary>chat &amp; writing · #191 of 418 · 3.6% of its score</summary>
 
 Beats [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md), [Seed-OSS 36B Instruct](seed-oss-36b.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1341.7  ▁▁▁▃▃▂▄●▅█▇▁ beats 179/400  avg 1267               3.0%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1341.7  ▁▁▁▃▃▂▄●▅█▇▁ beats 179/401  avg 1267               3.0%  blunt
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">IFEval (aggregation unspecified) …</a>   88.9%  ▁▂▄▂▂▅▆█●▅▂▁ beats 110/153  very easy · avg 88%    0.6%  typical
 </pre>
 
@@ -78,7 +78,7 @@ test                          result  vs the others in its run   difficulty     
 
 </details>
 
-<details><summary>vision &amp; documents · #140 of 164 · 6.9% of its score</summary>
+<details><summary>vision &amp; documents · #145 of 169 · 6.9% of its score</summary>
 
 Trails [Qwen3.5 2B](qwen3-5-2b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [Qwen2.5-VL 7B Instruct](qwen2-5-vl-7b.md) here, though they rank lower overall.
 
@@ -92,7 +92,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">ChartQA (maker)</a>                      75.7%  ▁··▁▁▁▁▁●▅▅█ beats 9/46   easy · avg 78%         0.4%  blunt · small run
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">DocVQA (maker)</a>                       87.1%  ▁··●▁▁▁▆▇█▃▅ beats 2/30   very easy · avg 89%    0.3%  blunt · small run
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">TextVQA (maker)</a>                      67.7%  ▁▁▁●▄▂▂▁▂▂▂█ beats 4/28   easy · avg 74%         0.2%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2503.19786v1">AI2D test (maker)</a>                    84.2%  ▁▃█▅▃●▃▁▇▁▄▁ beats 15/30  easy · avg 84%         0.2%  blunt · small run
+<a href="https://arxiv.org/html/2503.19786v1">AI2D test (maker)</a>                    84.2%  ▁▃█▅▃●▃▁▇▁▄▁ beats 15/30  easy · avg 84%         0.1%  blunt · small run
 </pre>
 
 </details>
@@ -116,8 +116,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM full information (4 pat…</a>   74.4%  ▄·······▄●·▄ beats 2/4      easy · avg 73%          1.6%  typical
 <a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM clinical decision makin…</a>   66.2%  █······█··●█ beats 2/3      medium · avg 62%        1.6%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>        69.2%  ▃··▃▃··▅···● beats 6/7      medium · avg 58%        1.6%  at its level
-<a href="https://arxiv.org/html/2503.19786v1">Big Bench Extra Hard micro avg (m…</a>   16.3%  ▄▄·●▄·▄·▄·▄▄ beats 2/8      hard · avg 19%          1.4%  small run
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>             69.4%  ▄···▄·█·▄·▄● beats 6/7      medium · avg 60%        1.4%  at its level
+<a href="https://arxiv.org/html/2503.19786v1">Big Bench Extra Hard micro avg (m…</a>   16.3%  ▄▄·●▄·▄·▄·▄▄ beats 2/8      hard · avg 19%          1.4%  small run
 <a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>    43.6%  ▄··●█▄··▄··█ beats 1/7      medium · avg 47%        1.1%  blunt · at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">FACTS Grounding (maker)</a>              75.8%  ▄········▄·● beats 3/3      easy · avg 73%          1.1%  typical
 <a href="https://arxiv.org/html/2503.19786v1">RULER 128k (maker)</a>                   57.1%  ▂·▃●▆██·▂▂·▂ beats 8/36     medium · avg 60%        1.1%  at its level · small run
@@ -145,7 +145,7 @@ source                                    results  share of the score
 <a name="report-2503.19786v1"></a><a href="https://arxiv.org/html/2503.19786v1">Gemma Team (submitted / maker-reported)</a>         6    7% ▇
 <a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">Epoch AI</a>                                        3    7% ▇
 <a name="mimic-cdm-leaderboard"></a><a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC Clinical Decision Making leaderbo…</a>        2    3% ▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    3% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    3% ▇
 <a name="paper-2606.12250v1-polish-medical-exams"></a><a href="https://arxiv.org/html/2606.12250v1">Reassessing High-Performing LLMs on Pol…</a>        1    2% ▇
 <a name="bfcl-result-archive-v4"></a><a href="https://github.com/HuanzhiMao/BFCL-Result/blob/cadd76a8dc62984e7bf15ecaf358f070bae745cc/2025-12-16/score/data_overall.csv">Berkeley Function Calling Leaderboard r…</a>        2    2% ▇
 <a name="bridge-medical-leaderboard"></a><a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE Medical Leaderboard</a>                      1    2% ▇

@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁●█▆▆▅▃▅▂▁▁   #325 of 341*    3.6%      2
 coding          ●··········█        #3 of 4     39%      7
-chat &amp; writing  ▁▁▁●▅▄▆█▆█▇▁   #383 of 417*    7.3%      2
+chat &amp; writing  ▁▁▁●▅▄▆█▆▇▇▁   #383 of 418*    7.3%      2
 math            ▁●▃▆▇▄█▅▂▁▁▁    #452 of 467     25%      6
 </pre>
 
@@ -41,9 +41,9 @@ Beats [Granite 4.0 H 350M](granite-4-0-h-350m.md) here, though they rank higher 
 <pre>
 test                  result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">HumanEval (maker)</a>      39.0%  ▁▁▁▁▂▂●▆█▅▂▁ beats 64/210  very easy · avg 90%     12%  sharp · at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">HumanEval+ (maker)</a>     37.0%  ▁·▁▁▂▃●▄█▅▄▃ beats 28/149  very easy · avg 87%     10%  sharp · at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MBPP (maker)</a>           48.0%  ▁▁▁▃▅●▆▆▄▁▂▁ beats 31/93   easy · avg 82%         5.0%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MBPP+ (maker)</a>          38.0%  ▁··▁▁●▄█▆▅▁▁ beats 7/128   easy · avg 73%         3.4%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">HumanEval+ (maker)</a>     37.0%  ▁·▁▁▂▃●▄█▅▄▃ beats 28/151  very easy · avg 87%     10%  sharp · at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MBPP (maker)</a>           48.0%  ▁▁▁▃▅●▆▆▄▂▂▁ beats 31/94   easy · avg 82%         5.0%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MBPP+ (maker)</a>          38.0%  ▁··▁▁●▄█▆▅▁▁ beats 7/130   easy · avg 73%         3.4%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MultiPL-E (maker)</a>      16.0%  ●··▄·▅▅▇▄█▃▄ beats 1/31    medium · avg 52%       3.4%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">BigCodeBench (maker)</a>   11.1%  ●····▃·█▃▅█▃ beats 0/12    medium · avg 41%       3.0%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">CRUXEval-O (maker)</a>     23.8%  ●▂█▇▄▂▁·▁·▁▁ beats 1/52    medium · avg 50%       1.9%  blunt
@@ -51,14 +51,14 @@ test                  result  vs the others in its run   difficulty           co
 
 </details>
 
-<details><summary>chat &amp; writing · #383 of 417 · 7.3% of its score</summary>
+<details><summary>chat &amp; writing · #383 of 418 · 7.3% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">IFEval instruction-level strict (…</a>   61.6%  ●▄····▄▄█▄▄█ beats 0/9    very easy · avg 89%    3.8%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">IFEval prompt-level strict (maker)</a>   49.2%  ▁▁··●··▃▆█▃▃ beats 2/28   easy · avg 81%         3.5%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">IFEval prompt-level strict (maker)</a>   49.2%  ▁▁··●··▃▇█▃▃ beats 2/29   easy · avg 81%         3.5%  at its level
 </pre>
 
 </details>
@@ -69,7 +69,7 @@ Beats [Flan-T5 Large](flan-t5-large.md), [OPT-66B](opt-66b.md) here, though they
 
 <pre>
 test                                result  vs the others in its run   difficulty            counts  why
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GSM8K (maker)</a>                        30.7%  ▂▂▂▁▃▄●▆▇█▇▄ beats 61/217  very easy · avg 90%      12%  sharp · at its level
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GSM8K (maker)</a>                        30.7%  ▂▂▂▁▃▄●▆▇█▇▄ beats 61/218  very easy · avg 90%      12%  sharp · at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GSM-Symbolic (maker)</a>                 26.8%  ●▃····▃·▅▅█▃ beats 0/10    easy · avg 79%          4.2%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">DeepMind Mathematics (maker)</a>          8.5%  ●····▅·█▃▃·▅ beats 1/10    medium · avg 52%        3.6%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">Minerva MATH (maker)</a>                 13.0%  ▁·▃▁●▂▁█▄▁▄▃ beats 5/28    medium · avg 61%        3.0%  typical
@@ -84,9 +84,9 @@ test                                result  vs the others in its run   difficult
 <pre>
 test                               result  vs the others in its run   difficulty            counts  why
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">BIG-Bench Hard (maker)</a>              33.1%  ▁▁▁▁●▄▅▆█▃▃▁ beats 19/156  easy · avg 77%          6.9%  sharp
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU (maker)</a>                        35.0%  ▁▁▁▁▁●▂▅█▇▅▄ beats 20/225  easy · avg 76%          6.7%  typical
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU (maker)</a>                        35.0%  ▁▁▁▁▁●▂▅█▇▆▄ beats 20/227  easy · avg 76%          6.7%  typical
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">GPQA (subset unspecified) (maker)</a>   24.1%  ●▁▂▂▄▃▆▃▅█▃▃ beats 1/108   hard · avg 38%          3.4%  sharp · too hard for it
-<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU-Pro (maker)</a>                    12.1%  ●▁·▁▁▁▃▂▄▅█▁ beats 0/203   medium · avg 48%        2.9%  too hard for it
+<a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMLU-Pro (maker)</a>                    12.1%  ●▁·▁▁▁▃▂▄▅█▁ beats 0/205   medium · avg 48%        2.9%  too hard for it
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">INCLUDE (maker)</a>                     27.7%  ●····▂▂▅▄▄█▄ beats 1/37    medium · avg 53%        2.4%  too hard for it
 <a href="https://huggingface.co/ibm-granite/granite-4.0-h-1b/blob/d18cca4c121edb87d022116d281ce212c9136f57/README.md">MMMLU (maker)</a>                       28.2%  ●▁▁▂▂▂▃▅▅█▇▂ beats 1/48    medium · avg 58%        2.2%  typical
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>                0.0%  ●▁▁▁▂▄▃▆▂▁▁▁ beats 16/180  very hard · avg 5.7%    0.0%  sharp · too hard for it · noisy

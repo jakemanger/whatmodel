@@ -25,7 +25,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">CommonsenseQA</a>                        44.9%  █·····▂▂●▂▄▄ beats 20/38   easy · avg 81%       41%  sharp · at its level · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">ARC Challenge</a>                        40.5%  ▄▁▂▂▄●█▅▂▃▁▁ beats 51/145  medium · avg 71%     29%  sharp · small run
 <a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">OpenBookQA</a>                           37.2%  ▅▁▁▁▃●▆█▁▃▁▁ beats 40/108  medium · avg 56%     17%  small run
-<a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   52.4%  █▁····●▁·▁·▁ beats 9/14    hard · avg 67%       11%  sharp · too hard for it · noisy
+<a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset (negation),…</a>   52.4%  █▁····●▁·▁·▁ beats 9/14    hard · avg 67%       10%  sharp · too hard for it · noisy
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="acl-2023-findings-emnlp-242"></a><a href="https://aclanthology.org/2023.findings-emnlp.242.pdf">Search Augmented Instruction Learning</a>           3   87% ▇▇▇▇▇▇▇▇▇▇
-<a name="acl-2023-emnlp-main-531"></a><a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset: A Large Negation…</a>        1   11% ▇
+<a name="acl-2023-emnlp-main-531"></a><a href="https://aclanthology.org/2023.emnlp-main.531.pdf">This is not a Dataset: A Large Negation…</a>        1   10% ▇
 prior: pull toward the middle                        2% ▇
 weighted average                                   = 36.3
 </pre>

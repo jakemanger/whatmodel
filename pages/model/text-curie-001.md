@@ -44,7 +44,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-emnlp.81.pdf">OpenBookQA</a>                           30.6%  ▅▁▁▁●▃▆█▁▃▁▁ beats 30/108  medium · avg 71%       3.0%  too hard for it · small run
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Sports Understanding</a>        0.0%  ●·····▃·▁·▄▁ beats 3/12    medium · avg 82%       2.5%  sharp · too hard for it
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA</a>                           53.6%  █·····●▃▃▅▃█ beats 4/12    medium · avg 70%       2.3%  too hard for it
-<a href="https://aclanthology.org/2023.findings-emnlp.81.pdf">BoolQ</a>                                66.2%  ▁····▁▂█●▅▆▄ beats 42/103  easy · avg 88%         2.2%  noisy · small run
+<a href="https://aclanthology.org/2023.findings-emnlp.81.pdf">BoolQ</a>                                66.2%  ▁····▁▂█●▅▆▄ beats 42/104  easy · avg 88%         2.2%  noisy · small run
 <a href="https://aclanthology.org/2023.findings-acl.666.pdf">LMentry accuracy (zero-shot)</a>         41.7%  ▂▆·▄●█▂·▂··▂ beats 7/14    medium · avg 65%       1.2%  blunt · at its level
 <a href="https://aclanthology.org/2023.emnlp-main.429.pdf">ConvRe Re2Text, normal relation, …</a>   53.5%  ▂▂●··▂▂█▄··▂ beats 3/12    easy · avg 90%         1.2%  noisy
 <a href="https://aclanthology.org/2023.findings-eacl.31.pdf">CREPE event likelihood change (3-…</a>   35.6%  █●····█····█ beats 1/3     medium · avg 52%       1.0%  blunt

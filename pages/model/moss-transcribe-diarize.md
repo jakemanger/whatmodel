@@ -6,7 +6,7 @@
 
 OpenMOSS · released 2026-07 · 0.909B params · apache-2.0
 
-**score 52.6** ±3.5 · #92 of 174 · from 3 benchmark results across 1 source
+**score 52.6** ±3.5 · #93 of 175 · from 3 benchmark results across 1 source
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

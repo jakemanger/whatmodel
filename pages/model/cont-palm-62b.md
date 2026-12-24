@@ -25,7 +25,7 @@ math    ▁▂▃▆●▅█▄▂▁▁▁   #327 of 567*     23%      2
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   23.7%  ▁▁▁▁▂●▆▆█▅▂▁ beats 34/210  medium · avg 48%     10%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▆▄▁▂▁ beats 8/93    medium · avg 51%    4.5%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        31.2%  ▁▁▁●▅█▆▆▄▂▂▁ beats 8/94    medium · avg 51%    4.5%  at its level · small run
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 <pre>
 test           result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    32.0%  ▆·▂·▄▂▂▂▂●▄▆ beats 11/18   medium · avg 50%     13%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▁▃▄▄●▇█▇▄ beats 84/217  easy · avg 71%       10%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">GSM8K (maker)</a>   48.7%  ▂▂▂▁▃▄▄●▇█▇▄ beats 84/218  easy · avg 71%       10%  sharp · at its level · small run
 </pre>
 
 </details>
@@ -52,7 +52,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     71.8%  ▁▁▂▂▄▄▃▆▅█●▃ beats 71/82    easy · avg 81%         4.4%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.8%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 45/68    hard · avg 33%         4.4%  typical
 <a href="https://arxiv.org/html/2204.02311v5">WinoGrande (maker)</a>                   77.0%  ▁▁▁▁▂▁▁▄▇█●▁ beats 119/133  easy · avg 86%         4.3%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        83.9%  ▁····▁▂█▆▅●▄ beats 87/103   easy · avg 89%         3.2%  at its level
+<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        83.9%  ▁····▁▂█▆▅●▄ beats 88/104   easy · avg 89%         3.2%  at its level
 <a href="https://arxiv.org/html/2204.02311v5">HellaSwag (maker)</a>                    80.6%  ▁▁▁▂▂▂▄▆█●▄▂ beats 113/137  easy · avg 89%         2.9%  typical
 <a href="https://arxiv.org/html/2204.02311v5">LAMBADA (OpenAI version), last-wo…</a>   76.3%  ▁·····▁▁▃▃█● beats 81/86    very easy · avg 85%    1.3%  blunt
 <a href="https://arxiv.org/html/2204.02311v5">PIQA (maker)</a>                         81.4%  ▁▁▂▂▄▆█●▂▁·▁ beats 106/127  easy · avg 86%         1.1%  blunt · at its level

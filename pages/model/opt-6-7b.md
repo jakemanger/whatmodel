@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ●▁▁▃▆█▇▆▅▄▂▁   #491 of 493*    1.8%      1
+coding  ●▁▁▃▆██▇▅▄▂▁   #492 of 494*    1.8%      1
 math    ▁●▃▆▇▄█▅▂▁▁▁   #447 of 467*    5.2%      1
 </pre>
 
-<details><summary>coding · #491 of 493 · 1.8% of its score</summary>
+<details><summary>coding · #492 of 494 · 1.8% of its score</summary>
 
 Trails [GPT-Neo 2.7B](gpt-neo-2-7b.md), [Phi-1 (1.3B)](phi-1.md), [Pythia 6.9B](pythia-6-9b.md) here, though they rank lower overall.
 

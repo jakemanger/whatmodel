@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-03 · 31.6B params (3B active) · nvidia-open-model
 
-**score 63.2** ±1.3 · #182 of 772 · from 13 benchmark results across 2 sources
+**score 63.3** ±1.3 · #181 of 772 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      4
-coding          ▁▁▁▃▆█▇●▅▄▂▁      #129 of 493     27%      5
-chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁      #72 of 417*    6.8%      1
+coding          ▁▁▁▃▆██●▅▄▂▁      #130 of 494     27%      5
+chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁      #73 of 418*    6.8%      1
 math            ▁▂▃▆▇▄●▅▂▁▁▁      #144 of 467     41%      4
 </pre>
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #129 of 493 · 27% of its score</summary>
+<details><summary>coding · #130 of 494 · 27% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #72 of 417 · 6.8% of its score</summary>
+<details><summary>chat &amp; writing · #73 of 418 · 6.8% of its score</summary>
 
 Beats [Mistral 5 Flash (Preview)](mistral-5-flash.md), [Claude Haiku 5.5](claude-haiku-5-5.md), [GPT-6 Luna](gpt-6-luna.md) here, though they rank higher overall.
 
@@ -62,13 +62,13 @@ test                             result  vs the others in its run  difficulty   
 
 <details><summary>math · #144 of 467 · 41% of its score</summary>
 
-Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [gpt-oss-120b](gpt-oss-120b.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md) here, though they rank lower overall.
+Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [Claude Opus 4.5](claude-opus-4-5.md), [MiniMax-M3](minimax-m3.md) here, though they rank higher overall. Trails [Olmo 3.1 32B Think](olmo-3-1-32b-think.md), [Qwen3-VL 32B Thinking](qwen3-vl-32b-thinking.md), [gpt-oss-120b](gpt-oss-120b.md) here, though they rank lower overall.
 
 <pre>
 test                        result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2603.19220v2">AIME 2025 (maker)</a>            92.4%  ▁·▁▁▂▃▅▇█●▃▂ beats 126/144  easy · avg 66%       13%  sharp · maxed out
 <a href="https://arxiv.org/html/2603.19220v2">IMO-AnswerBench (maker)</a>      79.3%  ▁▁·▁▁▁▃▅●▄▃▃ beats 22/47    medium · avg 46%     11%  typical
-<a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>            90.9%  ▁▁▁▁▂▁▆●█▂·▁ beats 28/65    easy · avg 68%       10%  sharp · maxed out
+<a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>            90.9%  ▁▁▁▁▂▁▆●█▂·▁ beats 29/66    easy · avg 68%       10%  sharp · maxed out
 <a href="https://arxiv.org/html/2603.19220v2">HMMT February 2025 (maker)</a>   94.6%  ▁▁▁▂▁▅▅▂█●▁▃ beats 26/32    easy · avg 74%      6.0%  small run
 </pre>
 
@@ -84,9 +84,9 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2603.19220v2">MMLU-ProX (maker)</a>                    72.5%  ▁·▁▁▁▂▁●▃█▅▄ beats 10/36    medium · avg 56%        4.2%  small run
 <a href="https://arxiv.org/html/2603.19220v2">CL-bench (maker)</a>                     12.2%  ●··········▄ beats 1/2      very hard · avg 7.7%    3.3%  blunt · small run
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">GPQA Diamond (maker)</a>                 76.1%  ▁▁▁▁▁▃▄▆●██▂ beats 189/374  hard · avg 40%             —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Pro (maker)</a>                     79.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 133/203  medium · avg 56%           —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Pro (maker)</a>                     79.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 135/205  medium · avg 56%           —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">Humanity's Last Exam (maker)</a>         17.7%  ▁▁▁▄▆●▅█▆▂▂▁ beats 45/122   very hard · avg 4.0%       —  not counted yet: no other model in the …
-<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (maker)</a>                   86.3%  ▁▁▂▁▂▄▄●▆▇█▄ beats 28/71    easy · avg 78%             —  not counted yet: no other model in the …
+<a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">MMLU-Redux (maker)</a>                   86.3%  ▁▁▂▁▂▄▄●▆▇█▄ beats 28/72    easy · avg 78%             —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">LongBench v2 (maker)</a>                 40.3%  ▂·▁·▂▂▂●▃▄█▅ beats 10/38    very hard · avg 33%        —  not counted yet: no other model in the …
 <a href="https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B/blob/6327cdbcf907e1c7cec9cb29fb6e6cebdf8feaf7/README.md">IFBench prompt-level (maker)</a>         82.9%  ▄·····▄██▄▄● beats 8/8                                 —  not counted yet: no other model in the …
 </pre>
@@ -102,7 +102,7 @@ source                               results  share of the score
 <a name="report-2603.19220v2"></a><a href="https://arxiv.org/html/2603.19220v2">NVIDIA (submitted / maker-reported)</a>       11   88% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="euroeval-leaderboards"></a><a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval leaderboards</a>                      2   12% ▇
 prior: pull toward the middle                   1% ▇
-weighted average                              = 63.2
+weighted average                              = 63.3
 </pre>
 
 <sub>Licences: NVIDIA ([CC BY 4.0](../../licenses/report-2603.19220v2.txt)) · EuroEval leaderboards ([MIT](https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/LICENSE))</sub>

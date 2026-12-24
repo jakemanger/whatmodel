@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▄▂▁   #466 of 493     15%      6
+coding  ▁▁▁●▆██▇▅▄▂▁   #467 of 494     15%      6
 math    ▁▂▃▆▇●█▅▂▁▁▁   #224 of 467     49%      7
 </pre>
 
-<details><summary>coding · #466 of 493 · 15% of its score</summary>
+<details><summary>coding · #467 of 494 · 15% of its score</summary>
 
 Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md), [SmolLM2 1.7B Instruct](smollm2-1-7b.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 SpeechBrain · released 2025-02 · 0.48B params · apache-2.0
 
-**score 45.6** ±4.6 · #125 of 174 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 45.5** ±4.6 · #126 of 175 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -38,7 +38,7 @@ source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR Leaderboard</a>                            1   69% ▇▇▇▇▇▇▇▇
 <a name="first-party-speechbrain-asr-cards"></a><a href="https://huggingface.co/speechbrain/asr-conformer-loquacious/blob/42106e67e454ae361ca2d8311a7a807d5f95a3b9/README.md">SpeechBrain Hugging Face ASR model card…</a>        1   23% ▇▇▇
 prior: pull toward the middle                        8% ▇
-weighted average                                   = 45.6
+weighted average                                   = 45.5
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · SpeechBrain Hugging Face ASR model cards: published LibriSpeech/VoxPopuli WER for its own checkpoints ([Apache-2.0](https://huggingface.co/speechbrain/asr-wav2vec2-librispeech/blob/356e347b73885161e8996d9a79b6588dc8bf9f9b/README.md))</sub>

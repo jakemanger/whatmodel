@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 coding          ▄··········●       #2 of 3*    4.5%      2
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▆▁   #309 of 489*    1.8%      1
+chat &amp; writing  ▁▁▁▃▅▄●█▆▇▆▁   #310 of 490*    1.8%      1
 math            ▁▂▃●█▅█▄▂▁▁▁    #479 of 567     36%      5
 </pre>
 
@@ -26,12 +26,12 @@ math            ▁▂▃●█▅█▄▂▁▁▁    #479 of 567     36%     
 <pre>
 test               result  vs the others in its run    difficulty      counts  why
 <a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">HumanEval (maker)</a>   77.4%  ▁▁▁▁▂▂▆▆█●▂▁ beats 172/210  easy · avg 81%    2.4%  sharp · at its level · noisy · small run
-<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        67.7%  ▁▁▁▃▅█▆●▄▁▂▁ beats 70/93    easy · avg 75%    2.1%  at its level · small run
+<a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MBPP (maker)</a>        67.7%  ▁▁▁▃▅█▆●▄▂▂▁ beats 70/94    easy · avg 75%    2.1%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #309 of 489 · 1.8% of its score</summary>
+<details><summary>chat &amp; writing · #310 of 490 · 1.8% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
@@ -50,7 +50,7 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instru
 test                               result  vs the others in its run  difficulty           counts  why
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MGSM</a>                                44.6%  ●▃▃█·▅···▃·▃ beats 0/10   easy · avg 74%          13%  sharp · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">GSM8K</a>                               80.1%  █·●▄▄█···█·▄ beats 2/10   very easy · avg 91%     13%  sharp
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                41.8%  ●▄██···▄▄▄·▄ beats 1/10   medium · avg 63%       4.2%  at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MATH</a>                                41.8%  ●▄██···▄▄▄·▄ beats 1/10   medium · avg 63%       4.3%  at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>                        14.4%  ▂▂●▆▄█▆▃▅▂▃▄ beats 11/92  hard · avg 32%         4.1%  sharp · too hard for it
 <a href="https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/blob/2f494a194c5b980dfb9772cb92d26cbb671fce5a/README.md#benchmarks">MATH (subset unspecified) (maker)</a>   51.7%  ▂▄▃▃●▇▅▅▃▃▄▁ beats 29/82  medium · avg 65%       1.6%  at its level · noisy
 </pre>
@@ -63,7 +63,7 @@ test                               result  vs the others in its run  difficulty 
 test                                result  vs the others in its run   difficulty           counts  why
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">ARC Challenge</a>                        80.3%  ▂▂●█▂···▄··▂ beats 2/10    very easy · avg 90%     12%  sharp · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU</a>                                 60.8%  ●▄█▄▄▄·▄▄··▄ beats 0/10    easy · avg 76%         9.4%  at its level
-<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard</a>                       51.2%  ●█▄·█▄·▄▄··▄ beats 0/10    medium · avg 73%       7.4%  sharp · at its level
+<a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">BIG-Bench Hard</a>                       51.2%  ●█▄·█▄·▄▄··▄ beats 0/10    medium · avg 73%       7.3%  sharp · at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">OpenBookQA</a>                           79.8%  ▂··▄●▂·▂···▄ beats 3/10    easy · avg 86%         6.4%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">MMLU-Pro</a>                             35.3%  ●▄▄·█▄▄▄·▄·▄ beats 0/10    medium · avg 56%       5.2%  at its level
 <a href="https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/cfbefacb99257ffa30c83adab238a50856ac3083/README.md">Multilingual MMLU (Microsoft)</a>        46.4%  ●▄▄██··█···▄ beats 0/10    medium · avg 64%       4.5%  at its level

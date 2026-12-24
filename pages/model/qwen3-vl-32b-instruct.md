@@ -17,10 +17,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█●▆▅▃▅▂▁▁   #195 of 341*    2.1%      1
-coding              ▁▁▁▃▆●▇▆▅▄▂▁   #342 of 493*    4.2%      1
-chat &amp; writing      ▁▁▁▄▅▄▆●▆█▇▁   #200 of 417*    2.6%      1
+coding              ▁▁▁▃▆●█▇▅▄▂▁   #343 of 494*    4.2%      1
+chat &amp; writing      ▁▁▁▄▅▄▆●▆▇▇▁   #201 of 418*    2.7%      1
 math                ▁▂▃▆▇▄●▅▂▁▁▁   #190 of 467*    9.4%      2
-vision &amp; documents  ▁▁▂▂▁▂▄●▅▇█▄    #102 of 164     47%     13
+vision &amp; documents  ▁▁▂▂▂▃▂●▆█▃▁    #107 of 169     47%     13
 </pre>
 
 <details><summary>agent tasks · #195 of 341 · 2.1% of its score</summary>
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #342 of 493 · 4.2% of its score</summary>
+<details><summary>coding · #343 of 494 · 4.2% of its score</summary>
 
 Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank lower overall.
 
@@ -45,13 +45,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #200 of 417 · 2.6% of its score</summary>
+<details><summary>chat &amp; writing · #201 of 418 · 2.7% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/pdf/2511.21631v2#page=22">IFEval (aggregation unspecified) …</a>   84.7%  ▃··▃···██●▃▃ beats 8/11   easy · avg 78%    2.6%  typical
+<a href="https://arxiv.org/pdf/2511.21631v2#page=22">IFEval (aggregation unspecified) …</a>   84.7%  ▃··▃···██●▃▃ beats 8/11   easy · avg 78%    2.7%  typical
 </pre>
 
 </details>
@@ -68,7 +68,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #102 of 164 · 47% of its score</summary>
+<details><summary>vision &amp; documents · #107 of 169 · 47% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GLM-4.6V](glm-4-6v.md) here, though they rank higher overall.
 
