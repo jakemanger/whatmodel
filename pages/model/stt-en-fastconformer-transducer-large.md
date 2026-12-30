@@ -6,7 +6,7 @@
 
 NVIDIA · released 2023-06 · 0.114B params · cc-by-4.0
 
-**score 44.5** ±3.2 · #130 of 174 · from 4 benchmark results across 2 sources
+**score 44.4** ±3.2 · #131 of 175 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -50,7 +50,7 @@ source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   69% ▇▇▇▇▇▇▇▇
 <a name="speech-nemo-asr-scores-apache"></a><a href="https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/docs/source/asr/data/scores/en/fastconformer_en.csv">NVIDIA NeMo docs: ASR scores tables (su…</a>        2   27% ▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 44.5
+weighted average                                   = 44.4
 </pre>
 
 <sub>Licences: Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · NVIDIA NeMo docs: ASR scores tables ([Apache-2.0](https://github.com/NVIDIA/NeMo/blob/6f20e61e4d11ce4dafc0f037c3bad535e1ac3ea9/LICENSE))</sub>

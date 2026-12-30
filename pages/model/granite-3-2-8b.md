@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁●█▆▆▅▃▅▂▁▁   #299 of 341*    5.5%      1
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #292 of 417*     12%      2
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁   #292 of 418*     12%      2
 math            ▁▂▃●▇▄█▅▂▁▁▁    #343 of 467     42%      3
 </pre>
 
@@ -32,7 +32,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>chat &amp; writing · #292 of 417 · 12% of its score</summary>
+<details><summary>chat &amp; writing · #292 of 418 · 12% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Ministral 3 8B](ministral-3-8b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2 1.2B](lfm2-1-2b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md) here, though they rank lower overall.
 
@@ -52,7 +52,7 @@ Beats [Molmo 2 8B](molmo-2-8b.md), [GPT-4 (0613)](gpt-4-0613.md), [Llama 3.1 Nem
 test               result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">GSM8K (maker)</a>       81.7%  █··▄·····▄·● beats 5/5    very easy · avg 90%      20%  sharp
 <a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">AIME 2024 (maker)</a>    2.4%  █···▄●▄····▄ beats 3/5    very hard · avg 9.5%     13%  sharp · too hard for it
-<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">MATH-500 (maker)</a>    52.8%  █···▄·●▄···▄ beats 3/5    easy · avg 72%          9.4%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.3-8b-instruct/blob/51dd4bc2ade4059a6bd87649d68aa11e4fb2529b/README.md">MATH-500 (maker)</a>    52.8%  █···▄·●▄···▄ beats 3/5    easy · avg 72%          9.5%  at its level
 </pre>
 
 </details>

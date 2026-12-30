@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-03 · closed weights
 
-**score 70.4** ±3.2 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 70.5** ±3.2 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others         rank  counts  tests
-chat &amp; writing  ▁▁▁▃▄▅▆█▆▇●▁   #56 of 602*     95%      1
+chat &amp; writing  ▁▁▁▃▄▅▆█▅▆●▁   #55 of 603*     95%      1
 </pre>
 
-<details><summary>chat &amp; writing · #56 of 602 · 95% of its score</summary>
+<details><summary>chat &amp; writing · #55 of 603 · 95% of its score</summary>
 
-Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6 Sol](gpt-6-sol.md), [MiniMax-M4](minimax-m4.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
+Beats [GPT-6.2 Astra](gpt-6-2-astra.md), [GPT-6.2 Sol](gpt-6-2-sol.md), [GPT-6 Sol](gpt-6-sol.md) here, though they rank higher overall. Trails [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Claude Opus 4.5](claude-opus-4-5.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1465.2  ▁▁▁▃▃▂▄▇▅█●▁ beats 345/400  avg 1267       95%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1465.3  ▁▁▁▃▃▂▄▇▅█●▁ beats 346/401  avg 1267       95%  blunt
 </pre>
 
 </details>
@@ -36,9 +36,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   95% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             5% ▇
-weighted average                        = 70.4
+weighted average                        = 70.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

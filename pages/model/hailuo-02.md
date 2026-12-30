@@ -6,7 +6,7 @@
 
 MiniMax · released 2025-06 · closed weights
 
-**score 52.0** ±1.7 · #45 of 96 · from 4 benchmark results across 3 sources
+**score 51.6** ±1.6 · #45 of 96 · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,16 +14,18 @@ MiniMax · released 2025-06 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #31 of 72*     62%      2
-image to video  ▁▂·▃●▆▃▆▅▃▆▁   #39 of 53*     37%      2
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #32 of 72*     62%      2
+image to video  ▁▂·▄●▆▄▅▅▄▆▁   #39 of 53*     37%      2
 </pre>
 
-<details><summary>text to video · #31 of 72 · 62% of its score</summary>
+<details><summary>text to video · #32 of 72 · 62% of its score</summary>
+
+Trails [Cosmos3-Nano](cosmos3-nano.md) here, though they rank lower overall.
 
 <pre>
-test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1181.3  ▂▂▃●▅·▅▂▄▄▂▁ beats 12/46  avg 1162           60%  typical
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   85.8%  ▂··▂··●▄▂··▆ beats 4/11   easy · avg 85%    1.6%  blunt
+test              result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1181.3  ▂▂▃●▅·▅▂▄▄▂▂ beats 12/47  avg 1167                60%  typical
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   85.8%  ▂··▂··●▄▂··▆ beats 4/11   very easy · avg 85%    1.6%  blunt
 </pre>
 
 </details>
@@ -34,7 +36,7 @@ Beats [Kling 2.1 Standard](kling-2-1-standard.md) here, though they rank higher 
 
 <pre>
 test                            result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>            1225.0  ▁▁▁▄●▄▇▃▃█▅▁ beats 9/44   avg 1205           36%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>            1225.0  ▁▁▁▄●▄▇▃▃█▅▂ beats 9/45   avg 1209           36%  typical
 <a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>   37.5%  █·····▄···●▄ beats 3/4    hard · avg 19%    1.5%  noisy
 </pre>
 
@@ -46,11 +48,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   96% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    2% ▇
 <a name="visual-v-reasonbench"></a><a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench: Toward Unified Reasoning…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 52.0
+weighted average                                   = 51.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt)) · V-ReasonBench: Toward Unified Reasoning Benchmark Suite for Video Generation Models ([CC-BY-4.0](../../licenses/visual-v-reasonbench.txt))</sub>

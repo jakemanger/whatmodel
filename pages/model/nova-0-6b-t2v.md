@@ -6,7 +6,7 @@
 
 BAAI · released 2024-12 · 0.6B params · apache-2.0
 
-**score 29.6** ±3.1 · #87 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 29.7** ±3.0 · #87 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -21,7 +21,7 @@ text to video  ▅●▅▃▅█▂▂▁▃▃▁   #63 of 72*     96%      2
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   41.2%  ▄▄·●··█▄▄▄▄▄ beats 2/10   easy · avg 74%     60%  at its level
+<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   41.2%  ▄▄·●··█▄▄▄▄▄ beats 2/10   easy · avg 75%     60%  at its level
 <a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   47.2%  ▄▄·●▄█▄··▄▄▄ beats 2/10   easy · avg 71%     36%  at its level
 </pre>
 
@@ -35,7 +35,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   96% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 29.6
+weighted average                                   = 29.7
 </pre>
 
 <sub>Licences: LOVE: Benchmarking and Evaluating Text-to-Video Generation and Video-to-Text Interpretation ([CC-BY-4.0](../../licenses/video-love-aigve60k.txt))</sub>

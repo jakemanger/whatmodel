@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▆█▇▁   #340 of 417*    7.9%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▆▇▇▁   #339 of 418*    7.9%      1
 math            ▁▂▃●▇▄█▅▂▁▁▁   #401 of 467*     35%      1
 </pre>
 
-<details><summary>chat &amp; writing · #340 of 417 · 7.9% of its score</summary>
+<details><summary>chat &amp; writing · #339 of 418 · 7.9% of its score</summary>
 
 Beats [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md), [Code Llama 70B Instruct](codellama-70b-instruct.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank lower overall.
 
@@ -37,7 +37,7 @@ Beats [GPT-3.5 Turbo (0125)](gpt-3-5-turbo-0125.md), [DBRX Instruct](dbrx-instru
 
 <pre>
 test           result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">GSM8K (maker)</a>   49.0%  ▂▂▂▁▃▄▄●▇█▇▄ beats 86/217  very easy · avg 86%     35%  sharp · at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">GSM8K (maker)</a>   49.0%  ▂▂▂▁▃▄▄●▇█▇▄ beats 86/218  very easy · avg 86%     35%  sharp · at its level
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ test           result  vs the others in its run   difficulty           counts  w
 test                   result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">ARC Challenge (maker)</a>   50.4%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 87/145  easy · avg 78%       24%  sharp · at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">WinoGrande (maker)</a>      64.9%  ▁▁▁▁▂▁▁▄●█▃▁ beats 58/133  medium · avg 81%     12%  at its level
-<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            52.2%  ▁▁▁▁▁▂▂●█▇▅▄ beats 57/225  easy · avg 75%       10%  at its level
+<a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">MMLU (maker)</a>            52.2%  ▁▁▁▁▁▂▂●█▇▆▄ beats 57/227  easy · avg 75%       10%  at its level
 <a href="https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-instruct/blob/a02780686e08a03fe0d2679a293b5c74a90efa89/README.md">HellaSwag (maker)</a>       73.0%  ▁▁▁▂▂▂▄▆●█▄▂ beats 83/137  easy · avg 87%       10%  at its level
 </pre>
 

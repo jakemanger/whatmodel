@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁    #431 of 493     87%     11
+coding  ▁▁▁▃●██▇▅▄▂▁    #432 of 494     87%     11
 math    ▁▂▃●▇▄█▅▂▁▁▁   #360 of 467*    4.6%      1
 </pre>
 
-<details><summary>coding · #431 of 493 · 87% of its score</summary>
+<details><summary>coding · #432 of 494 · 87% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall. Trails [Code Llama 7B Instruct](codellama-7b-instruct.md), [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md) here, though they rank lower overall.
 

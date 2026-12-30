@@ -6,7 +6,7 @@
 
 Meta · released 2025-11 · 6.5B params · apache-2.0
 
-**score 53.7** ±2.3 · #85 of 174 · from 4 benchmark results across 3 sources
+**score 53.7** ±2.3 · #86 of 175 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -36,7 +36,7 @@ test                       result  vs the others in its run  difficulty  counts 
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://arxiv.org/html/2511.09690v1">Omnilingual ASR paper · FLEURS-81…</a>    7.3%  ▅···▃···▃▃●█ beats 7/10   avg 12%        14%  sharp · noisy
 <a href="https://arxiv.org/html/2511.09690v1">Omnilingual ASR paper · Common Vo…</a>   13.8%  ▂▂▂····▂●··█ beats 5/10   avg 18%        10%  sharp · noisy
-<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   38.1%  ▃▁▄▅●▄▁▄▁·▃▃ beats 11/27  avg 38%       8.6%  blunt
+<a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   38.1%  ▃▁▄▅●▄▁▄▁·▃▃ beats 11/27  avg 38%       8.5%  blunt
 </pre>
 
 </details>

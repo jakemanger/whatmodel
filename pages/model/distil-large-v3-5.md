@@ -6,7 +6,7 @@
 
 Hugging Face (Distil-Whisper) · released 2025-03 · 0.76B params · mit
 
-**score 56.3** ±1.5 · #62 of 174 · from 17 benchmark results across 4 sources
+**score 56.3** ±1.5 · #63 of 175 · from 17 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -36,8 +36,8 @@ test                            result  vs the others in its run  difficulty  co
 test                                result  vs the others in its run   difficulty  counts  why
 <a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · 7-region …</a>   22.3%  ▂····▂···▂▆● beats 10/11   avg 42%        14%  typical
 <a href="https://arxiv.org/html/2511.14255v1">AfriSpeech-MultiBench · Parliamen…</a>   18.0%  ▂▂····▂·▅·▃● beats 12/12   avg 47%        11%  sharp
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.2%  ▁▁▁▃··▁▁▂█●▆ beats 54/86   avg 8.0%      7.0%  blunt
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">SPGISpeech test WER (maker)</a>           2.9%  ▃···▃▃·▅●·██ beats 7/13    avg 4.8%      7.0%  sharp
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    7.2%  ▁▁▁▃··▁▁▂█●▆ beats 54/86   avg 8.0%      7.0%  blunt
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">Meanwhile long-form WER (maker)</a>       6.8%  █·······█●·█ beats 2/3     avg 10%       6.4%  sharp
 <a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">TED-LIUM long-form WER (maker)</a>        4.6%  █·█··●·█████ beats 2/7     avg 6.2%      6.0%  sharp
 <a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.7%  ●▃▃▅▃···▃··▃ beats 0/9     avg 14%       5.6%  typical

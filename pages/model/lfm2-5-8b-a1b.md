@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁    #265 of 341     17%      8
-coding          ▁▁▁▃●█▇▆▅▄▂▁    #427 of 493     18%      5
-chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁   #144 of 417*    1.6%      1
+coding          ▁▁▁▃●██▇▅▄▂▁    #428 of 494     18%      5
+chat &amp; writing  ▁▁▁▄▅▄▆█●▇▇▁   #146 of 418*    1.6%      1
 math            ▁▂▃▆●▄█▅▂▁▁▁    #259 of 467     45%      4
 web search      ▅·▅●█·▃▃▃·▅▃     #11 of 15*    2.1%      1
 </pre>
@@ -34,21 +34,21 @@ test                               result  vs the others in its run    difficult
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">BrowseComp-ZH</a>                       13.2%  ▄▄·▄▄●·█···█ beats 4/8      very hard · avg 14%     2.1%  noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>    0.4%  ●▂···▂···▄·▂ beats 0/8      very hard · avg 4.1%    1.8%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Retail (maker)</a>             39.8%  ▁····●▁▃▆█▃▁ beats 3/48     hard · avg 31%          1.7%  at its level · small run
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                     3.4%  ▂▂●▆▆▅▃▆█▅█▂ beats 2/33     very hard · avg 3.9%    1.3%  blunt · too hard for it
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">τ³-bench Banking</a>                     3.4%  ▂▂●█▆▃▅█▆▅▆▃ beats 2/34     very hard · avg 3.9%    1.3%  blunt · too hard for it
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">τ²-bench Telecom (maker)</a>            88.1%  ▄█▄········● beats 5/5      hard · avg 28%          1.3%  sharp · at its level · noisy
 <a href="https://huggingface.co/LiquidAI/LFM2.5-8B-A1B/blob/5dd22602c2e9f6a097b1de4c4efe0658b605015c/README.md">BFCL v3 (maker)</a>                     64.4%  ▁▁▁▁▁▃▅█●▅▄▁ beats 123/176  medium · avg 58%        0.9%  blunt · at its level · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #427 of 493 · 18% of its score</summary>
+<details><summary>coding · #428 of 494 · 18% of its score</summary>
 
 Trails [Qwen2.5 1.5B Instruct](qwen2-5-1-5b.md), [WizardLM 13B V1.2](wizardlm-13b-v1-2.md), [Falcon3 3B Instruct](falcon3-3b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench v6 (window unspecif…</a>   39.8%  ▃····●·▃▅▃·▃ beats 1/8    medium · avg 41%        6.5%  at its level
-<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Easy)</a>      27.8%  ▄···●▄··▄█▄▄ beats 2/8    medium · avg 35%        4.2%  at its level
+<a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Easy)</a>      27.8%  ▄···●▄··▄█▄▄ beats 2/8    hard · avg 35%          4.2%  at its level
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Verified</a>                    0.4%  ●··▄▄█··▄·▄█ beats 0/8    very hard · avg 12%     2.6%  sharp · noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">LiveCodeBench Pro 2025Q2 (Medium)</a>     0.0%  ●···▂··▄▂··▂ beats 0/8    very hard · avg 2.3%    2.4%  sharp · too hard for it · noisy
 <a href="https://huggingface.co/openbmb/MiniCPM5-2B/blob/f97400052a43d642bbc6e9975e2397e3ae6a6b52/README.md">SWE-bench Pro (split unspecified)</a>     0.4%  ●▂···▂···▄·▂ beats 0/8    very hard · avg 4.1%    1.8%  sharp · too hard for it · noisy
@@ -56,7 +56,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #144 of 417 · 1.6% of its score</summary>
+<details><summary>chat &amp; writing · #146 of 418 · 1.6% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [o3-mini](o3-mini.md) here, though they rank higher overall.
 

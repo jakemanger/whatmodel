@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄█▆▆▅▃●▂▁▁     #64 of 341     60%      4
-coding              ▁▁▁▃▆█▇▆●▄▂▁    #85 of 493*     14%      1
-vision &amp; documents  ▁▁▂▂●▂▄▂▅▇█▄   #138 of 164*    1.1%      1
+coding              ▁▁▁▃▆██▇●▄▂▁    #87 of 494*     14%      1
+vision &amp; documents  ▁▁▂▂●▃▂▄▆█▃▁   #143 of 169*    1.1%      1
 </pre>
 
 <details><summary>agent tasks · #64 of 341 · 60% of its score</summary>
@@ -27,17 +27,17 @@ Beats [GPT-5.6 Luna](gpt-5-6-luna.md), [Gemini 3.7 Flash](gemini-3-7-flash.md), 
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Terminal-Bench 2.1 (maker)</a>           83.9%  ▁·▁·▁▁▄▃▅█●█ beats 66/85  hard · avg 28%           26%  sharp · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Terminal-Bench 2.1 (maker)</a>           83.9%  ▁·▁·▁▁▄▃▅▇●█ beats 66/87  hard · avg 28%           26%  sharp · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">DeepSWE v1.1 (resolved) (maker)</a>      59.3%  ▁···▁··▁▁●▆█ beats 13/52  hard · avg 20%           14%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Agents' Last Exam (metric/harness…</a>   27.3%  ▃·▃▃●▅▅▃█·▅▃ beats 4/16   very hard · avg 8.1%     11%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Toolathlon-Verified (maker)</a>          75.9%  ▁·▁▁▄▃··▁▃●▇ beats 15/21  medium · avg 37%        9.0%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">Toolathlon-Verified (maker)</a>          75.9%  ▁·▁▁▃▂··▁▂●▇ beats 16/23  medium · avg 37%        9.0%  at its level · small run
 </pre>
 
 </details>
 
-<details><summary>coding · #85 of 493 · 14% of its score</summary>
+<details><summary>coding · #87 of 494 · 14% of its score</summary>
 
-Beats [GPT-5.4](gpt-5-4.md), [Muse Glimmer 1.5 30B](muse-glimmer-1-5-30b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
+Beats [GPT-5.4](gpt-5-4.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiniMax-M3](minimax-m3.md), [GLM-5.1](glm-5-1.md) here, though they rank lower overall.
 
 <pre>
 test                             result  vs the others in its run  difficulty      counts  why
@@ -46,7 +46,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>vision &amp; documents · #138 of 164 · 1.1% of its score</summary>
+<details><summary>vision &amp; documents · #143 of 169 · 1.1% of its score</summary>
 
 Trails [Qwen3.5 2B](qwen3-5-2b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md), [Qwen2.5-VL 7B Instruct](qwen2-5-vl-7b.md) here, though they rank lower overall.
 
@@ -62,7 +62,7 @@ test                                result  vs the others in its run  difficulty
 <pre>
 test                              result  vs the others in its run  difficulty            counts  why
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">NL2Repo (maker)</a>                    57.7%  ▂▂▂·▅▃▆█▃█●▅ beats 24/30  hard · avg 16%           16%  at its level · small run
-<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">CyberGym (maker)</a>                   75.3%  ▂··▂··▂●█·▄▂ beats 4/13   medium · avg 38%         11%  at its level · small run
+<a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">CyberGym (maker)</a>                   75.3%  ▂··▂··▂●█·▆▂ beats 4/14   medium · avg 38%         11%  at its level · small run
 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp/blob/6821d6ad3681a4b137b066b76094fa82ebd0a380/README.md">AutomationBench (Public) (maker)</a>   25.7%  ●····▄··▄·█▄ beats 1/6    very hard · avg 7.8%    9.3%  at its level · small run
 </pre>
 

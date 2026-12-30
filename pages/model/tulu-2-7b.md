@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁●▃▆█▇▆▅▄▂▁   #478 of 493*     19%      1
+coding  ▁▁●▃▆██▇▅▄▂▁   #479 of 494*     19%      1
 math    ▁▂▃●▇▄█▅▂▁▁▁   #346 of 467*     19%      1
 </pre>
 
-<details><summary>coding · #478 of 493 · 19% of its score</summary>
+<details><summary>coding · #479 of 494 · 19% of its score</summary>
 
 Beats [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Gemma 2B IT](gemma-2b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 

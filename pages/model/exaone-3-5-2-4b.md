@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃●█▇▆▅▄▂▁    #432 of 493     20%      4
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #293 of 417*     38%      2
+coding          ▁▁▁▃●██▇▅▄▂▁    #434 of 494     20%      4
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁   #294 of 418*     38%      2
 </pre>
 
-<details><summary>coding · #432 of 493 · 20% of its score</summary>
+<details><summary>coding · #434 of 494 · 20% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
@@ -34,13 +34,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #293 of 417 · 38% of its score</summary>
+<details><summary>chat &amp; writing · #294 of 418 · 38% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [Ministral 3 8B](ministral-3-8b.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct/blob/ccce25bd39c141fe053e0bc75818a8f5fe962802/README.md#evaluation">Arena-Hard (version/judge unspeci…</a>   48.2%  ▃▃▂▅●▆▅█▅▅▂▃ beats 8/30   easy · avg 69%     20%  at its level · small run
+<a href="https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct/blob/ccce25bd39c141fe053e0bc75818a8f5fe962802/README.md#evaluation">Arena-Hard (version/judge unspeci…</a>   48.2%  ▃▃▂▅●▆▅█▅▅▂▃ beats 8/30   easy · avg 69%     21%  at its level · small run
 <a href="https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct/blob/ccce25bd39c141fe053e0bc75818a8f5fe962802/README.md#evaluation">IFEval (aggregation unspecified) …</a>   73.6%  ▄·●·▄·▄▄···█ beats 1/6    easy · avg 79%     18%  at its level
 </pre>
 

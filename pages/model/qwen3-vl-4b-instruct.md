@@ -17,10 +17,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 agent tasks         ▁▁▄●▆▆▅▃▅▂▁▁   #238 of 341*    2.1%      1
-coding              ▁▁▁▃●█▇▆▅▄▂▁   #373 of 493*    3.8%      1
-chat &amp; writing      ▁▁▁▄▅▄▆●▆█▇▁   #227 of 417*    3.1%      1
+coding              ▁▁▁▃▆●█▇▅▄▂▁   #374 of 494*    3.8%      1
+chat &amp; writing      ▁▁▁▄▅▄▆●▆▇▇▁   #227 of 418*    3.1%      1
 math                ▁▂▃▆▇●█▅▂▁▁▁   #236 of 467*     11%      2
-vision &amp; documents  ▁▁▂▂▁●▄▂▅▇█▄    #130 of 164     51%     15
+vision &amp; documents  ▁▁▂▂▂●▂▄▆█▃▁    #135 of 169     51%     15
 </pre>
 
 <details><summary>agent tasks · #238 of 341 · 2.1% of its score</summary>
@@ -34,7 +34,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>coding · #373 of 493 · 3.8% of its score</summary>
+<details><summary>coding · #374 of 494 · 3.8% of its score</summary>
 
 Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [OpenChat 3.5](openchat-3-5.md) here, though they rank lower overall.
 
@@ -45,9 +45,9 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #227 of 417 · 3.1% of its score</summary>
+<details><summary>chat &amp; writing · #227 of 418 · 3.1% of its score</summary>
 
-Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Granite 4.0 H Micro 3B](granite-4-0-h-micro.md), [Gemma 3n E4B](gemma-3n-e4b.md) here, though they rank lower overall.
+Beats [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3n E4B](gemma-3n-e4b.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -63,12 +63,12 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Qwen3 235B-A22B (Apr 2025, hybrid)](qwen
 <pre>
 test                          result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MathVista (testmini) (maker)</a>   73.7%  ▃··▃▅·▃●▅▅▅█ beats 7/16   medium · avg 70%    5.5%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=23">AIME 2025 (maker)</a>              46.6%  ▃·▃▃●··▃▅▃·█ beats 4/12   medium · avg 46%    5.3%  sharp · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=23">AIME 2025 (maker)</a>              46.6%  ▃·▃▃●··▃▅▃·█ beats 4/12   medium · avg 46%    5.4%  sharp · at its level
 </pre>
 
 </details>
 
-<details><summary>vision &amp; documents · #130 of 164 · 51% of its score</summary>
+<details><summary>vision &amp; documents · #135 of 169 · 51% of its score</summary>
 
 Beats [DeepSeek V4 Flash Vision (Exp)](deepseek-v4-flash-vision-exp.md), [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [GPT-4o mini (2024-07-18)](gpt-4o-mini-2024-07-18.md) here, though they rank higher overall. Trails [Gemma 4 E4B](gemma-4-e4b.md) here, though they rank lower overall.
 
@@ -102,7 +102,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">MMLU-Redux (maker)</a>                   81.5%  ▃··▃·●·█▃▅▃▅ beats 2/11   easy · avg 80%      5.9%  typical
 <a href="https://arxiv.org/pdf/2511.21631v2#page=23">SuperGPQA (maker)</a>                    40.3%  ▄··▄·●▄▄█▄██ beats 2/11   medium · avg 39%    3.8%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">AndroidWorld (maker)</a>                 45.3%  ▃··●▅▃▃▃▃▃·█ beats 1/11   medium · avg 44%    2.9%  at its level
-<a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   69.3%  ▃··█··●█▃▃▅▃ beats 5/13   medium · avg 67%    2.8%  blunt · at its level
+<a href="https://arxiv.org/pdf/2511.21631v2#page=18">Video-MME (without subtitles) (ma…</a>   69.3%  ▃··█··●█▃▃▅▃ beats 5/13   medium · avg 67%    2.7%  blunt · at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">LVBench (maker)</a>                      56.2%  ▅··▃·●▃▃·█·▃ beats 4/10   medium · avg 52%    2.7%  at its level
 <a href="https://arxiv.org/pdf/2511.21631v2#page=18">MVBench (maker)</a>                      68.9%  ▂▂▂·▂●··▆▄·▂ beats 5/13   medium · avg 67%    1.1%  blunt · at its level
 </pre>

@@ -6,7 +6,7 @@
 
 Shanghai AI Laboratory (OpenGVLab) · released 2024-07 · 4.15B params · mit
 
-**score 41.9** ±1.8 · #566 of 772 · from 19 benchmark results across 4 sources
+**score 41.8** ±1.8 · #568 of 772 · from 19 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 math                ▁▂▃▆●▄█▅▂▁▁▁   #292 of 467*     15%      1
-vision &amp; documents  ▁●▂▂▁▂▄▂▅▇█▄    #159 of 164     84%     13
+vision &amp; documents  ▁●▂▂▂▃▂▄▆█▃▁    #164 of 169     84%     13
 </pre>
 
 <details><summary>math · #292 of 467 · 15% of its score</summary>
@@ -31,21 +31,21 @@ test                  result  vs the others in its run  difficulty        counts
 
 </details>
 
-<details><summary>vision &amp; documents · #159 of 164 · 84% of its score</summary>
+<details><summary>vision &amp; documents · #164 of 169 · 84% of its score</summary>
 
-Beats [Gemma 3 4B](gemma-3-4b.md), [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Molmo 7B-D (0924)](molmo-7b-d.md) here, though they rank lower overall.
+Beats [Gemma 3 4B](gemma-3-4b.md), [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>      958.7  ▁▁●▂▂▂▃▄▅▆██ beats 2/160  avg 1070                22%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/vision_style_control/latest-00000-of-00001.parquet">Arena vision (style controlled)</a>      958.6  ▁●▂▂▁▂▄▃▅█▄▁ beats 2/167  avg 1071                22%  blunt
 <a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">MMMU (val)</a>                           44.2%  ▁····▁▁●█▆▅▅ beats 7/56   medium · avg 52%        20%  several runs
 <a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">MathVista (testmini)</a>                 53.7%  ▁··▁▃▃●█▄▆▇▃ beats 13/52  medium · avg 66%        15%  at its level · small run · several runs
 <a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">ChartQA</a>                              78.8%  ▁··▁▁▁▁▁▁●▅█ beats 17/46  easy · avg 83%         4.8%  blunt · small run · several runs
 <a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">DocVQA (maker)</a>                       89.2%  ▁··▂●▁▁▆▇█▃▅ beats 3/30   very easy · avg 93%    3.9%  blunt · small run
 <a href="https://arxiv.org/html/2501.16411v2">PhysBench physical-world understa…</a>   39.7%  ▅▃●··▅▃····▃ beats 4/9    hard · avg 42%         3.8%  blunt
-<a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">HallusionBench (maker)</a>               41.9%  ●▁▁▂▂▂▂▂▄█▃▂ beats 1/37   medium · avg 56%       3.7%  blunt · at its level · small run
+<a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">HallusionBench (maker)</a>               41.9%  ●▁▁▂▂▂▂▂▄█▃▂ beats 1/37   medium · avg 56%       3.8%  blunt · at its level · small run
 <a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">TextVQA</a>                              66.2%  ▁▁▁▃▄▂●▁▂▂▂█ beats 12/28  easy · avg 75%         3.3%  blunt · at its level · several runs
-<a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">RealWorldQA (maker)</a>                  60.7%  ▁▂●▆▂██▄▆▁▄▄ beats 3/46   easy · avg 71%         2.9%  blunt · at its level · small run
+<a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">RealWorldQA (maker)</a>                  60.7%  ▁▂●▆▂██▄▆▁▄▄ beats 3/46   easy · avg 71%         3.0%  blunt · at its level · small run
 <a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">AI2D test</a>                            77.3%  ▁▃█●▃▄▃▁▇▁▄▁ beats 11/30  easy · avg 84%         2.7%  blunt · small run · several runs
 <a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">OCRBench (maker)</a>                     78.8%  ▁·▃▁●▅▃█▄▇▁▃ beats 6/40   easy · avg 83%         2.5%  blunt · small run
 <a href="https://arxiv.org/html/2412.05271v5#S5.T7">CharXiv (reasoning questions) (ma…</a>   24.5%  ●▄▃▅▅▆▅▅▅█▆▂ beats 1/107  medium · avg 36%          —  not counted yet: no other model in the …
@@ -58,8 +58,8 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">Video-MME (with subtitles) (maker)</a>   53.4%  ●▁▁▁▁·▄▃▁▁▁█ beats 0/18   medium · avg 68%    6.5%  at its level · small run
-<a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">Video-MME (without subtitles) (ma…</a>   51.4%  ●▃▁▃▁▃█▄▄▅·▇ beats 0/29   medium · avg 64%    5.1%  blunt · at its level · small run
+<a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">Video-MME (with subtitles) (maker)</a>   53.4%  ●▁▁▁▁·▄▃▁▁▁█ beats 0/18   medium · avg 68%    6.6%  at its level · small run
+<a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">Video-MME (without subtitles) (ma…</a>   51.4%  ●▃▁▃▁▃█▄▄▅·▇ beats 0/29   medium · avg 64%    5.2%  blunt · at its level · small run
 <a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">MVBench (maker)</a>                      63.7%  ▁··▂●▁▂▃▃▃█▃ beats 3/28   medium · avg 67%    2.7%  blunt · at its level · small run
 </pre>
 
@@ -71,12 +71,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="card-opengvlab-internvl2-cards"></a><a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">OpenGVLab InternVL2 model cards (submit…</a>       12   53% ▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/vision_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   22% ▇▇▇
+<a name="card-opengvlab-internvl2-cards"></a><a href="https://huggingface.co/OpenGVLab/InternVL2-4B/blob/6eb21ec278fbdb03b751a3d48d8dfc9724e05608/README.md#evaluation">OpenGVLab InternVL2 model cards (submit…</a>       12   54% ▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/vision_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   22% ▇▇▇
 <a name="microsoft-phi35-vision-card-benchmarks"></a><a href="https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/README.md#benchmarks">Microsoft Phi-3.5-vision-instruct model…</a>        5   19% ▇▇
 <a name="paper-2501.16411v2-physbench"></a><a href="https://arxiv.org/html/2501.16411v2">PhysBench: Benchmarking and Enhancing V…</a>        1    4% ▇
-prior: pull toward the middle                        1% ▇
-weighted average                                   = 41.9
+prior: pull toward the middle                        2% ▇
+weighted average                                   = 41.8
 </pre>
 
 <sub>Licences: OpenGVLab InternVL2 model cards ([MIT](https://huggingface.co/OpenGVLab/InternVL2-26B/blob/46f37972e05604cc44a59f72334df220fa197a7b/README.md)) · LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Microsoft Phi-3.5-vision-instruct model card: Benchmarks table ([MIT](https://huggingface.co/microsoft/Phi-3.5-vision-instruct/blob/12b77fb40b63a2c73c68243d3f767aab688a1b2a/LICENSE)) · PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

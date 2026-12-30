@@ -25,7 +25,7 @@ Beats [Command R Plus (04-2024)](command-r-plus-04-2024.md), [Phi-3-mini-4k-inst
 
 <pre>
 test   result  vs the others in its run   difficulty      counts  why
-<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">GSM8K</a>   14.7%  ▂▂▂▁●▄▄▆▇█▇▄ beats 41/217  easy · avg 71%     28%  sharp · several runs
+<a href="https://aclanthology.org/2023.ijcnlp-main.20.pdf">GSM8K</a>   14.7%  ▂▂▂▁●▄▄▆▇█▇▄ beats 41/218  easy · avg 71%     28%  sharp · several runs
 </pre>
 
 </details>

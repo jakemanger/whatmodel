@@ -6,7 +6,7 @@
 
 MBZUAI IFM (LLM360) · released 2025-09 · 32.76B params · apache-2.0
 
-**score 55.0** ±3.7 · #350 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 55.0** ±3.7 · #351 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

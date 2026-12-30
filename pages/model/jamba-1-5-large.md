@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄█▆▆●▃▅▂▁▁   #133 of 341*    2.3%      1
 coding          █··········●       #1 of 2*    7.6%      1
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁    #257 of 417     18%      3
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁    #258 of 418     18%      3
 math            ▁▂▃▆●▄█▅▂▁▁▁   #309 of 467*     11%      1
 </pre>
 
@@ -42,14 +42,14 @@ test               result  vs the others in its run    difficulty      counts  w
 
 </details>
 
-<details><summary>chat &amp; writing · #257 of 417 · 18% of its score</summary>
+<details><summary>chat &amp; writing · #258 of 418 · 18% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [Gemma 3 4B](gemma-3-4b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1289.5  ▁▁▁▃▃▂●▇▅█▇▁ beats 120/400  avg 1267             11%  blunt
-<a href="https://arxiv.org/html/2408.12570v1#S6.T3">Arena-Hard (version/judge unspeci…</a>   65.4%  ▃▃▂▅▃▆●█▅▅▂▃ beats 15/30    medium · avg 57%    4.1%  at its level · small run
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1289.5  ▁▁▁▃▃▂●▇▅█▇▁ beats 120/401  avg 1267             11%  blunt
+<a href="https://arxiv.org/html/2408.12570v1#S6.T3">Arena-Hard (version/judge unspeci…</a>   65.4%  ▃▃▂▅▃▆●█▅▅▂▃ beats 15/30    medium · avg 56%    4.1%  at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">IFEval (aggregation unspecified) …</a>   81.5%  ▁▂▄▂▂▅●██▅▂▁ beats 61/153   easy · avg 80%      2.8%  small run
 </pre>
 
@@ -61,7 +61,7 @@ Beats [GPT-4 Turbo (2024-04-09)](gpt-4-turbo-2024-04-09.md), [Molmo 2 8B](molmo-
 
 <pre>
 test           result  vs the others in its run    difficulty      counts  why
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K (maker)</a>   87.0%  ▂▂▂▁▃▄▄▆▇●▇▄ beats 164/217  easy · avg 84%     11%  sharp · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">GSM8K (maker)</a>   87.0%  ▂▂▂▁▃▄▄▆▇●▇▄ beats 165/218  easy · avg 84%     11%  sharp · small run
 </pre>
 
 </details>
@@ -73,7 +73,7 @@ test                               result  vs the others in its run    difficult
 <a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_jamba-1.5-large_5shots.zip">MMLU-Pro</a>                            49.5%  ▃▂▅█●·█▃▅··▂ beats 12/23    medium · avg 56%        29%  at its level · several runs
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">GPQA (subset unspecified) (maker)</a>   36.9%  ▂▁▂▂▄●▆▃▅█▃▃ beats 33/108   very hard · avg 36%     11%  sharp · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">BIG-Bench Hard (maker)</a>              65.5%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 98/156   medium · avg 63%        10%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                        80.0%  ▁▁▁▁▁▂▂▅█▇●▄ beats 172/225  easy · avg 76%         8.2%  at its level · small run
+<a href="https://arxiv.org/html/2408.12570v1#S6.T2">MMLU (maker)</a>                        80.0%  ▁▁▁▁▁▂▂▅█▇●▄ beats 173/227  easy · avg 76%         8.2%  at its level · small run
 <a href="https://arxiv.org/html/2408.12570v1#S6.T2">ARC Challenge (maker)</a>               93.0%  ▄▁▂▂▄▇█▅▂▃●▁ beats 140/145  easy · avg 78%         1.9%  sharp · at its level · noisy · small run
 </pre>
 
@@ -87,7 +87,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="paper-2408.12570v1-jamba15"></a><a href="https://arxiv.org/html/2408.12570v1#S6.T2">Jamba-1.5: Hybrid Transformer-Mamba Mod…</a>       10   67% ▇▇▇▇▇▇▇▇
 <a name="mmlu-pro-author-runs"></a><a href="https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/f418b116db00b065c2aea046518d8fcf74d39872/eval_results/model_outputs_jamba-1.5-large_5shots.zip">MMLU-Pro author-released evaluation runs</a>        1   22% ▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   11% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   11% ▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 50.8
 </pre>

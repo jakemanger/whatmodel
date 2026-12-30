@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▄█▆●▅▃▅▂▁▁   #156 of 341*     11%      1
-coding       ▁▁▁▃▆█▇▆●▄▂▁    #89 of 493*     43%      1
+coding       ▁▁▁▃▆██▇●▄▂▁    #90 of 494*     43%      1
 math         ▁▂▃▆▇▄█●▂▁▁▁    #93 of 467*     15%      1
 </pre>
 
@@ -32,7 +32,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>coding · #89 of 493 · 43% of its score</summary>
+<details><summary>coding · #90 of 494 · 43% of its score</summary>
 
 Beats [GPT-5.4](gpt-5-4.md), [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
@@ -49,7 +49,7 @@ Beats [Qwen3.8 27B](qwen3-8-27b.md), [Claude Sonnet 4.6](claude-sonnet-4-6.md), 
 
 <pre>
 test               result  vs the others in its run  difficulty        counts  why
-<a href="https://help.openai.com/en/articles/9624314-model-release-notes">AIME 2024 (maker)</a>   93.0%  ▁▂·▂▁▂▂▄█▅●▁ beats 83/88  medium · avg 53%     15%  sharp · maxed out · small run
+<a href="https://help.openai.com/en/articles/9624314-model-release-notes">AIME 2024 (maker)</a>   93.0%  ▁▁·▂▁▂▂▄█▅●▁ beats 84/89  medium · avg 52%     15%  sharp · maxed out · small run
 </pre>
 
 </details>
@@ -58,7 +58,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 <pre>
 test                                result  vs the others in its run    difficulty           counts  why
-<a href="https://help.openai.com/en/articles/9624314-model-release-notes">GPQA Diamond (maker)</a>                 84.0%  ▁▁▁▁▁▃▄▆▇●█▂ beats 236/374  hard · avg 39%          30%  sharp
+<a href="https://help.openai.com/en/articles/9624314-model-release-notes">GPQA Diamond (maker)</a>                 84.0%  ▁▁▁▁▁▃▄▆▇●█▂ beats 236/374  hard · avg 39%          31%  sharp
 <a href="https://github.com/vectara/hallucination-leaderboard/blob/af0e3207741054b44e7c87688a40a815ecf446df/README.md">Vectara hallucination leaderboard…</a>   76.7%  ●▂▁▂▅█▂▃▃▃▁▁ beats 2/100    very easy · avg 90%    0.0%  blunt
 </pre>
 

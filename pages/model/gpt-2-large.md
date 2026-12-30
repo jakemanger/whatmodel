@@ -45,7 +45,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.findings-emnlp.152.pdf">12-dataset text classification, 4…</a>   36.4%  ●▂··▂·█···▂▂ beats 0/8     easy · avg 80%         2.8%  blunt · at its level
 <a href="https://aclanthology.org/2023.findings-emnlp.180.pdf">Social IQA</a>                           42.0%  ▁·▁█●▄▅▁▂▃▇▂ beats 17/61   medium · avg 72%       2.3%  blunt
 <a href="https://aclanthology.org/2022.acl-long.565.pdf">PIQA</a>                                 70.3%  ▁▁▂●▄▆█▄▂▁·▁ beats 20/127  easy · avg 89%         1.8%  blunt · at its level
-<a href="https://aclanthology.org/2022.acl-long.565.pdf">BoolQ</a>                                61.2%  ▁····▁▂●▆▅▆▄ beats 19/103  easy · avg 91%         1.7%  noisy
+<a href="https://aclanthology.org/2022.acl-long.565.pdf">BoolQ</a>                                61.2%  ▁····▁▂●▆▅▆▄ beats 19/104  easy · avg 91%         1.7%  noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>   11.3%  ▄···█···█●·▄ beats 5/7     hard · avg 22%         0.5%  blunt · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 0.0%  ●·▆▂▄▂▂····▂ beats 0/12    easy · avg 72%         0.5%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">CommonsenseQA</a>                         0.2%  ●····▁·····▁ beats 0/9     easy · avg 77%         0.4%  sharp · too hard for it · several runs

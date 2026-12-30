@@ -6,7 +6,7 @@
 
 Tsinghua / Zhipu · released 2022-05 · 9.4B params · cogvideo-license
 
-**score 23.7** ±6.6 · #96 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 23.9** ±6.5 · #96 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,14 +14,14 @@ Tsinghua / Zhipu · released 2022-05 · 9.4B params · cogvideo-license
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ●▃▅▃▅█▂▂▁▃▃▁   #72 of 72*     81%      1
+text to video  ●▃▅▃▅█▂▂▁▃▃▁   #72 of 72*     82%      1
 </pre>
 
-<details><summary>text to video · #72 of 72 · 81% of its score</summary>
+<details><summary>text to video · #72 of 72 · 82% of its score</summary>
 
 <pre>
 test                                  result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2311.01813v3#A6.F20">FETV manual video quality (mean o…</a>  3.27 / 5  ●·····█····█ beats 0/2    very easy · avg 4.63 / 5     81%  at its level · small run
+<a href="https://arxiv.org/html/2311.01813v3#A6.F20">FETV manual video quality (mean o…</a>  3.27 / 5  ●·····█····█ beats 0/2    very easy · avg 4.62 / 5     82%  at its level · small run
 </pre>
 
 </details>
@@ -32,9 +32,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-fetv-ccby"></a><a href="https://arxiv.org/html/2311.01813v3#A6.F20">FETV: A Benchmark for Fine-Grained Eval…</a>        1   81% ▇▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       19% ▇▇
-weighted average                                   = 23.7
+<a name="visual-fetv-ccby"></a><a href="https://arxiv.org/html/2311.01813v3#A6.F20">FETV: A Benchmark for Fine-Grained Eval…</a>        1   82% ▇▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       18% ▇▇
+weighted average                                   = 23.9
 </pre>
 
 <sub>Licences: FETV: A Benchmark for Fine-Grained Evaluation of Open-Domain Text-to-Video Generation ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

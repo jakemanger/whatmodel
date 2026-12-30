@@ -23,8 +23,8 @@ math  ●··········█   #2 of 2     96%      3
 
 <pre>
 test                  result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/PRIME-RL/Eurus-2-7B-PRIME/blob/2f47d199012a5d37d0dcedbeff1e2802a0ea443c/README.md#evaluation">MATH-500 (maker)</a>       65.1%  ▁▃▂●▆▇▅▇█▄▂▁ beats 14/91  very easy · avg 87%     38%  at its level · small run
-<a href="https://huggingface.co/PRIME-RL/Eurus-2-7B-PRIME/blob/2f47d199012a5d37d0dcedbeff1e2802a0ea443c/README.md#evaluation">AIME 2024 (maker)</a>       3.3%  ▁●·▂▁▂▂▄█▅▆▁ beats 5/88   medium · avg 40%        32%  sharp · small run
+<a href="https://huggingface.co/PRIME-RL/Eurus-2-7B-PRIME/blob/2f47d199012a5d37d0dcedbeff1e2802a0ea443c/README.md#evaluation">MATH-500 (maker)</a>       65.1%  ▁▃▂●▆▆▄▆█▄▁▁ beats 14/93  very easy · avg 87%     38%  at its level · small run
+<a href="https://huggingface.co/PRIME-RL/Eurus-2-7B-PRIME/blob/2f47d199012a5d37d0dcedbeff1e2802a0ea443c/README.md#evaluation">AIME 2024 (maker)</a>       3.3%  ▁●·▂▁▂▂▄█▅▅▁ beats 5/89   medium · avg 40%        32%  sharp · small run
 <a href="https://huggingface.co/PRIME-RL/Eurus-2-7B-PRIME/blob/2f47d199012a5d37d0dcedbeff1e2802a0ea443c/README.md#evaluation">Minerva MATH (maker)</a>   32.7%  ▁·▃▁▁▂▁●▄▁▄▃ beats 12/28  medium · avg 56%        26%  at its level · small run
 </pre>
 

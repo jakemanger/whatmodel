@@ -6,7 +6,7 @@
 
 Tencent · released 2025-03 · tencent-hunyuan-community
 
-**score 43.8** ±3.4 · #66 of 96 · from 3 benchmark results across 2 sources
+**score 43.5** ±3.4 · #67 of 96 · from 3 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ Tencent · released 2025-03 · tencent-hunyuan-community
 
 <pre>
 task            vs the others       rank  counts  tests
-image to video  ▁▂·●█▆▃▆▅▃▆▁   #47 of 53     95%      3
+image to video  ▁▂·●█▆▄▅▅▄▆▁   #47 of 53     95%      3
 </pre>
 
 <details><summary>image to video · #47 of 53 · 95% of its score</summary>
@@ -23,9 +23,9 @@ Beats [Wan 2.2 A14B](wan-2-2-a14b.md), [LTX-2](ltx-2.md) here, though they rank 
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>   964.3  ▄······●█··█ beats 1/6    avg 1014             44%  typical
-<a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-Bench I2V (human rating)</a>    56.8%  ●···▄······█ beats 0/3    medium · avg 67%     36%  at its level
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   77.6%  ▃······●·█▅█ beats 2/10   easy · avg 81%       15%  blunt
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>   964.3  ▄······●█··█ beats 1/6    avg 1017             44%  typical
+<a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-Bench I2V (human rating)</a>    56.8%  ●···▄······█ beats 0/3    medium · avg 68%     35%  at its level
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   77.6%  ▃······●·█▅█ beats 2/10   easy · avg 82%       15%  blunt
 </pre>
 
 </details>
@@ -36,10 +36,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="paper-2512.01989v1-paibench"></a><a href="https://arxiv.org/html/2512.01989v1">PAI-Bench: A Comprehensive Benchmark Fo…</a>        2   59% ▇▇▇▇▇▇▇
-<a name="visual-skyreels-v2"></a><a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-V2: Infinite-length Film Gener…</a>        1   36% ▇▇▇▇
+<a name="paper-2512.01989v1-paibench"></a><a href="https://arxiv.org/html/2512.01989v1">PAI-Bench: A Comprehensive Benchmark Fo…</a>        2   60% ▇▇▇▇▇▇▇
+<a name="visual-skyreels-v2"></a><a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-V2: Infinite-length Film Gener…</a>        1   35% ▇▇▇▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 43.8
+weighted average                                   = 43.5
 </pre>
 
 <sub>Licences: PAI-Bench: A Comprehensive Benchmark For Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · SkyReels-V2: Infinite-length Film Generative Model ([CC-BY-4.0](../../licenses/visual-skyreels-v2.txt))</sub>

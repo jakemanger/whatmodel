@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 5B params · apache-2.0
 
-**score 46.0** ±2.3 · #61 of 96 · from 10 benchmark results across 9 sources
+**score 45.7** ±2.3 · #61 of 96 · from 10 benchmark results across 9 sources
 
 ## What it's good at
 
@@ -15,7 +15,7 @@ Alibaba · released 2025-07 · 5B params · apache-2.0
 <pre>
 task            vs the others       rank  counts  tests
 text to video   ▅▃▅●▅█▂▂▁▃▃▁   #46 of 72     40%      4
-image to video  ▁▂·▃●▆▃▆▅▃▆▁   #45 of 53     38%      4
+image to video  ▁▂·▄●▆▄▅▅▄▆▁   #45 of 53     38%      4
 </pre>
 
 <details><summary>text to video · #46 of 72 · 40% of its score</summary>
@@ -25,8 +25,8 @@ Trails [CogVideoX-5B](cogvideox-5b.md), [Hailuo 01 (MiniMax video-01 / I2V-01)](
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>   80.8%  ●▄▄··▄▄▄▄▄·▄ beats 0/9    very easy · avg 86%     21%  typical
-<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>         63.6%  ●····▄····▄█ beats 0/4    easy · avg 69%          12%  at its level
-<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   44.4%  ▅·▃●▃·▅▃▅▃▃▃ beats 3/14   hard · avg 45%         7.2%  blunt · at its level
+<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>         63.6%  ●····▄····▄█ beats 0/4    easy · avg 70%          12%  at its level
+<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   44.4%  ▅·▃●▃·▅▃▅▃▃▃ beats 3/14   hard · avg 45%         7.3%  blunt · at its level
 <a href="https://arxiv.org/html/2607.06173v1#A1.T10">VBench T2V total (MobileWan 480p …</a>   81.3%  no other model yet                                  —  not counted yet: no other model in the …
 </pre>
 
@@ -38,9 +38,9 @@ Beats [HunyuanVideo 1.5](hunyuanvideo-1-5.md), [Wan 2.2 A14B](wan-2-2-a14b.md), 
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   80.4%  ●·█··▄··▄▄▄█ beats 0/8    easy · avg 85%          16%  typical
-<a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>    8.4%  ▃·●···▃▃█·▃▃ beats 1/8    very hard · avg 10%     11%  typical
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   81.3%  ▃······▅·█●█ beats 7/10   easy · avg 81%         6.7%  blunt
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   80.4%  ●·█··▄··▄▄▄█ beats 0/8    very easy · avg 85%     16%  typical
+<a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>    8.4%  ▃·●···▃▃█·▃▃ beats 1/8    very hard · avg 11%     11%  typical
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   81.3%  ▃······▅·█●█ beats 7/10   easy · avg 82%         6.7%  blunt
 <a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   28.4%  ●·▄····▄···█ beats 1/5    hard · avg 29%         4.4%  blunt · at its level
 </pre>
 
@@ -73,7 +73,7 @@ source                                    results  share of the score
 <a name="visual-mechverse"></a><a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse: Evaluating Physical Motion C…</a>        1    5% ▇
 <a name="visual-whatif-world-ccby"></a><a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World: A Causal Benchmark for G…</a>        1    4% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 46.0
+weighted average                                   = 45.7
 </pre>
 
 <sub>Licences: Cosmos 3: Omnimodal World Models for Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · VABench: A Comprehensive Benchmark for Audio-Video Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Target-Bench: Can Video World Models Achieve Mapless Path Planning with Semantic Targets? ([CC-BY-4.0](../../licenses/visual-gap-target-bench.txt)) · VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt)) · PAI-Bench: A Comprehensive Benchmark For Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · PhyGround: Benchmarking Physical Reasoning in Generative World Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · MechVerse: Evaluating Physical Motion Consistency in Video Generation Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · What-If World: A Causal Benchmark for General World Models in Embodied Scenarios ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

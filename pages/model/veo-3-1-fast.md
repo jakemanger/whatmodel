@@ -6,7 +6,7 @@
 
 Google · released 2025-10 · proprietary
 
-**score 66.3** ±1.3 · #21 of 96 · from 8 benchmark results across 7 sources
+**score 65.8** ±1.3 · #20 of 96 · from 8 benchmark results across 7 sources
 
 ## What it's good at
 
@@ -15,33 +15,31 @@ Google · released 2025-10 · proprietary
 <pre>
 task            vs the others       rank  counts  tests
 text to video   ▅▃▅▃▅█▂▂●▃▃▁   #15 of 72     43%      4
-image to video  ▁▂·▃█▆▃▆●▃▆▁   #18 of 53     57%      4
+image to video  ▁▂·▄█▆▄●▅▄▆▁   #20 of 53     56%      4
 </pre>
 
 <details><summary>text to video · #15 of 72 · 43% of its score</summary>
 
-Beats [Grok Imagine Video](grok-imagine-video.md) here, though they rank higher overall.
-
 <pre>
-test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1361.2  ▂▂▃█▅·▅●▄▄▂▁ beats 30/46  avg 1162           35%  typical
-<a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradle…</a>  1614.0  █···██·█··█● beats 5/5    avg 1484          4.3%  typical
-<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   55.8%  ▅·▃█▃·▅▃●▃▃▃ beats 10/14  hard · avg 45%    2.7%  blunt · at its level
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                     85.9%  ▂··▂··●▄▂··▆ beats 5/11   easy · avg 85%    0.7%  blunt
+test                                result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1361.2  ▂▂▃█▅·▅●▄▄▂▂ beats 30/47  avg 1167                36%  typical
+<a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradle…</a>  1614.0  █···██·█··█● beats 5/5    avg 1487               4.2%  typical
+<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   55.8%  ▅·▃█▃·▅▃●▃▃▃ beats 10/14  hard · avg 45%         2.7%  blunt · at its level
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                     85.9%  ▂··▂··●▄▂··▆ beats 5/11   very easy · avg 85%    0.7%  blunt
 </pre>
 
 </details>
 
-<details><summary>image to video · #18 of 53 · 57% of its score</summary>
+<details><summary>image to video · #20 of 53 · 56% of its score</summary>
 
-Beats [HappyHorse 1.1](happyhorse-1-1.md), [Veo 3.1](veo-3-1.md) here, though they rank higher overall. Trails [Kling 3.0](kling-3-0.md) here, though they rank lower overall.
+Beats [Veo 3.1](veo-3-1.md) here, though they rank higher overall. Trails [Wan 2.7](wan-2-7.md), [Kling 3.0](kling-3-0.md), [Grok Imagine Video](grok-imagine-video.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1386.2  ▁▁▁▄▇▄▇●▃█▅▁ beats 27/44  avg 1205                21%  typical
-<a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image…</a>  1253.0  ▃▃··█··▃▃●·▃ beats 7/8    avg 901                 20%  sharp
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1068.0  ▂··▂▂▆●▆▂▂▆▄ beats 7/19   avg 781                8.6%  sharp
-<a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>   19.2%  ▃·▃···▃●█·▃▃ beats 3/8    very hard · avg 10%    7.3%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1386.2  ▁▁▁▄▇▄▇●▃█▅▂ beats 27/45  avg 1209                21%  typical
+<a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image…</a>  1253.0  ▃▃··█··▃▃●·▃ beats 7/8    avg 908                 19%  sharp
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1068.0  ▂··▂▂▆●▆▂▂▆▄ beats 7/19   avg 788                8.4%  sharp
+<a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench v2 (VGGT planning sc…</a>   19.2%  ▃·▃···▃●█·▃▃ beats 3/8    very hard · avg 11%    7.2%  typical
 </pre>
 
 </details>
@@ -52,15 +50,15 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   56% ▇▇▇▇▇▇▇
-<a name="video-worldreasonbench"></a><a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench: Human-Aligned Stress …</a>        1   20% ▇▇
-<a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1    9% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   57% ▇▇▇▇▇▇▇
+<a name="video-worldreasonbench"></a><a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench: Human-Aligned Stress …</a>        1   19% ▇▇
+<a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1    8% ▇
 <a name="visual-gap-target-bench"></a><a href="https://arxiv.org/html/2511.17792v2#S4.T3">Target-Bench: Can Video World Models Ac…</a>        1    7% ▇
 <a name="visual-worldjen"></a><a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen: An End-to-End Multi-Dimension…</a>        1    4% ▇
 <a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1    3% ▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 66.3
+weighted average                                   = 65.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors ([CC-BY-4.0](../../licenses/video-worldreasonbench.txt)) · Rapidata/world-model-physics published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-physics.txt)) · Target-Bench: Can Video World Models Achieve Mapless Path Planning with Semantic Targets? ([CC-BY-4.0](../../licenses/visual-gap-target-bench.txt)) · WorldJen: An End-to-End Multi-Dimensional Benchmark for Generative Video Models ([CC-BY-4.0](../../licenses/visual-worldjen.txt)) · Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt)) · HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt))</sub>

@@ -6,7 +6,7 @@
 
 Tencent · released 2025-11 · 8.3B params · tencent-hunyuan-community
 
-**score 50.4** ±1.5 · #52 of 96 · from 7 benchmark results across 6 sources
+**score 50.1** ±1.5 · #52 of 96 · from 7 benchmark results across 6 sources
 
 ## What it's good at
 
@@ -14,21 +14,21 @@ Tencent · released 2025-11 · 8.3B params · tencent-hunyuan-community
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅●▂▂▁▃▃▁    #36 of 72     66%      5
-image to video  ▁▂·▃●▆▃▆▅▃▆▁   #46 of 53*     29%      1
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁    #36 of 72     67%      5
+image to video  ▁▂·▄●▆▄▅▅▄▆▁   #46 of 53*     29%      1
 </pre>
 
-<details><summary>text to video · #36 of 72 · 66% of its score</summary>
+<details><summary>text to video · #36 of 72 · 67% of its score</summary>
 
 Beats [Kling 2.1 Master](kling-2-1-master.md) here, though they rank higher overall. Trails [LongCat-Video](longcat-video.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1166.1  ▂▂▃●▅·▅▂▄▄▂▁ beats 10/46  avg 1162                48%  typical
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>   86.5%  █▄▄··●▄▄▄▄·▄ beats 4/9    very easy · avg 86%    7.7%  typical
-<a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradle…</a>  1462.0  █···●█·█··██ beats 1/5    avg 1484               5.9%  typical
-<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   46.8%  ▅·▃█●·▅▃▅▃▃▃ beats 6/14   hard · avg 45%         3.3%  blunt · at its level
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                     91.1%  ▂··▂··█▄▂··● beats 10/11  easy · avg 85%         1.3%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1166.1  ▂▂▃●▅·▅▂▄▄▂▂ beats 10/47  avg 1167                49%  typical
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, text…</a>   86.5%  █▄▄··●▄▄▄▄·▄ beats 4/9    very easy · avg 86%    7.6%  typical
+<a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradle…</a>  1462.0  █···●█·█··██ beats 1/5    avg 1487               5.7%  typical
+<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   46.8%  ▅·▃█●·▅▃▅▃▃▃ beats 6/14   hard · avg 45%         3.2%  blunt · at its level
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                     91.1%  ▂··▂··█▄▂··● beats 10/11  very easy · avg 85%    1.3%  blunt
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Trails [Hailuo 01 (MiniMax video-01 / I2V-01)](hailuo-01.md), [Wan 2.2 TI2V 5B](
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1198.8  ▁▁▁▄●▄▇▃▃█▅▁ beats 7/44   avg 1205       29%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1198.8  ▁▁▁▄●▄▇▃▃█▅▂ beats 7/45   avg 1209       29%  typical
 </pre>
 
 </details>
@@ -59,14 +59,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   77% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   77% ▇▇▇▇▇▇▇▇▇
 <a name="visual-cosmos3-report"></a><a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos 3: Omnimodal World Models for Ph…</a>        1    8% ▇
 <a name="visual-worldjen"></a><a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen: An End-to-End Multi-Dimension…</a>        1    6% ▇
 <a name="visual-videoargus"></a><a href="https://arxiv.org/html/2608.05485v1#S3.T2">VideoArgus: Agentic Rubric-Grounded Uni…</a>        1    4% ▇
 <a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1    3% ▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 50.4
+weighted average                                   = 50.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Cosmos 3: Omnimodal World Models for Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · WorldJen: An End-to-End Multi-Dimensional Benchmark for Generative Video Models ([CC-BY-4.0](../../licenses/visual-worldjen.txt)) · VideoArgus: Agentic Rubric-Grounded Unified Evaluation for Video Generation and Editing ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt)) · HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt))</sub>

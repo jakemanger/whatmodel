@@ -6,7 +6,7 @@
 
 Hugging Face (Distil-Whisper) · released 2023-12 · 0.17B params · mit
 
-**score 46.7** ±4.4 · #121 of 174 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 46.7** ±4.4 · #121 of 175 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

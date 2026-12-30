@@ -6,7 +6,7 @@
 
 ESPnet (CMU WAVLab) · released 2024-02 · 1.01B params · cc-by-4.0
 
-**score 48.8** ±4.2 · #114 of 174 · from 3 benchmark results across 2 sources
+**score 48.8** ±4.2 · #115 of 175 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

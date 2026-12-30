@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #247 of 341     16%      8
-coding          ▁▁▁▃▆●▇▆▅▄▂▁   #343 of 493    7.4%      4
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #268 of 417    8.8%      5
+coding          ▁▁▁▃▆●█▇▅▄▂▁   #344 of 494    7.4%      4
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁   #270 of 418    8.8%      5
 math            ▁▂▃▆●▄█▅▂▁▁▁   #256 of 467     15%      5
 </pre>
 
@@ -40,7 +40,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #343 of 493 · 7.4% of its score</summary>
+<details><summary>coding · #344 of 494 · 7.4% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3-VL 30B-A3B Instruct](qwen3-vl-30b-a3b-instruct.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md), [Phi-4-mini 3.8B](phi-4-mini.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #268 of 417 · 8.8% of its score</summary>
+<details><summary>chat &amp; writing · #270 of 418 · 8.8% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md), [Granite 4.0 1B](granite-4-0-1b.md) here, though they rank lower overall.
 
@@ -91,8 +91,8 @@ test                                result  vs the others in its run    difficul
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         52.3%  ▁▁▁▁▂▃●▄▄▇█▃ beats 74/242   medium · avg 54%         11%  sharp · at its level · small run · seve…
 <a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro</a>                             52.3%  ███···██···● beats 5/5      medium · avg 44%        5.1%  at its level · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">GPQA (subset unspecified) (maker)</a>    55.9%  ▂▁▂▂▄▃▆▃●█▃▃ beats 61/108   medium · avg 53%        4.7%  sharp · at its level · small run · seve…
-<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-Redux (maker)</a>                   83.7%  ▁▁▂▁▂▄●▅▆▇█▄ beats 18/71    easy · avg 79%          2.8%  at its level · small run · several runs
-<a href="https://arxiv.org/html/2511.23404v1">MMLU</a>                                 72.3%  ▄█···█·····● beats 5/5      easy · avg 75%          2.5%  at its level
+<a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">MMLU-Redux (maker)</a>                   83.7%  ▁▁▂▁▂▄●▆▆▇█▄ beats 18/72    easy · avg 79%          2.8%  at its level · small run · several runs
+<a href="https://arxiv.org/html/2511.23404v1">MMLU</a>                                 72.3%  ▄█···█·····● beats 5/5      easy · avg 74%          2.5%  at its level
 <a href="https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/768f209d9ea81521153ed38c47d515654e938aea/README.md">INCLUDE (maker)</a>                      61.8%  ▂····▂▂▅●▄█▄ beats 14/37    medium · avg 60%        2.4%  at its level · small run · several runs
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   38.5%  ▁▁▁▁▁▂▂▃▄▆●▃ beats 63/97    hard · avg 32%          1.8%  blunt · at its level
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)</a>    30.3%  █··███··█··● beats 5/5      hard · avg 32%          1.8%  at its level

@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 0.98B params · apache-2.0
 
-**score 48.4** ±2.6 · #116 of 174 · from 4 benchmark results across 3 sources
+**score 48.4** ±2.6 · #117 of 175 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md), [GPT-4o Mini T
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             8.0%  ▂··▂●▂█▃█▂▁▁ beats 6/29   avg 8.2%       84%  typical
-<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   21.5%  █▃▃··●▃▃··▃▃ beats 6/10   avg 35%       3.4%  noisy
+<a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>   21.5%  █▃▃··●▃▃··▃▃ beats 6/10   avg 35%       3.5%  noisy
 </pre>
 
 </details>

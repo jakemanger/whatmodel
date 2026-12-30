@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #235 of 341*    7.8%      2
-coding          ▁▁▁▃▆█●▆▅▄▂▁    #232 of 493     49%      4
-chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #126 of 417*    1.9%      1
+coding          ▁▁▁▃▆█●▇▅▄▂▁    #234 of 494     49%      4
+chat &amp; writing  ▁▁▁▄▅▄▆█▆●▇▁   #127 of 418*    1.9%      1
 math            ▁▂▃▆▇▄●▅▂▁▁▁   #156 of 467*     20%      2
 </pre>
 
@@ -34,7 +34,7 @@ test                        result  vs the others in its run    difficulty      
 
 </details>
 
-<details><summary>coding · #232 of 493 · 49% of its score</summary>
+<details><summary>coding · #234 of 494 · 49% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [s1.1 32B](s1-1-32b.md) here, though they rank lower overall.
 
@@ -48,13 +48,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #126 of 417 · 1.9% of its score</summary>
+<details><summary>chat &amp; writing · #127 of 418 · 1.9% of its score</summary>
 
 Beats [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [Inkling 2 Mini (26.4B-A3.4B)](inkling-2-mini.md), [GPT-5.4 nano](gpt-5-4-nano.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2512.13607v2">IFEval prompt-level strict (maker)</a>   90.2%  ▁▁··▂··▃▆█▃● beats 26/28  easy · avg 78%    1.9%  small run
+<a href="https://arxiv.org/html/2512.13607v2">IFEval prompt-level strict (maker)</a>   90.2%  ▁▁··▂··▃▇█▃● beats 27/29  easy · avg 78%    1.9%  small run
 </pre>
 
 </details>
@@ -66,7 +66,7 @@ Beats [Claude Sonnet 4.6](claude-sonnet-4-6.md), [MiniMax-M3](minimax-m3.md), [M
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13607v2">AIME 2025 (maker)</a>   80.1%  ▁·▁▁▂▃▅▇●▆▃▂ beats 88/144  medium · avg 56%     11%  sharp · small run
-<a href="https://arxiv.org/html/2512.13607v2">AIME 2024 (maker)</a>   89.5%  ▁▂·▂▁▂▂▄█▅●▁ beats 72/88   easy · avg 71%      8.7%  sharp · small run
+<a href="https://arxiv.org/html/2512.13607v2">AIME 2024 (maker)</a>   89.5%  ▁▁·▂▁▂▂▄█▅●▁ beats 73/89   easy · avg 71%      8.7%  sharp · small run
 </pre>
 
 </details>
@@ -76,8 +76,8 @@ test               result  vs the others in its run   difficulty        counts  
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13607v2">GPQA Diamond (maker)</a>                 66.5%  ▁▁▁▁▁▃▄●▇██▂ beats 144/374  hard · avg 47%       12%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         83.7%  ▁▁▁▁▁▂▂▅█▇●▄ beats 187/225  medium · avg 73%    6.8%  small run
-<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     75.7%  ▁▁·▁▁▁▃▂▄●█▁ beats 112/203  medium · avg 61%    5.4%  at its level · small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU (maker)</a>                         83.7%  ▁▁▁▁▁▂▂▅█▇●▄ beats 188/227  medium · avg 73%    6.8%  small run
+<a href="https://arxiv.org/html/2512.13607v2">MMLU-Pro (maker)</a>                     75.7%  ▁▁·▁▁▁▃▂▄●█▁ beats 114/205  medium · avg 61%    5.4%  at its level · small run
 <a href="https://arxiv.org/html/2512.13607v2">IFBench (aggregation unspecified)…</a>   40.8%  ▅▃▁▄●▁▃▅█▇▁▁ beats 29/94    hard · avg 31%      3.4%  at its level · small run
 </pre>
 

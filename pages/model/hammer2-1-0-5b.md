@@ -6,7 +6,7 @@
 
 MadeAgents · released 2024-12 · 0.49B params · cc-by-nc-4.0
 
-**score 43.6** ±3.9 · #701 of 1006 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 43.6** ±3.9 · #699 of 1006 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

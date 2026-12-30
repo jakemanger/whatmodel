@@ -25,7 +25,7 @@ Beats [GPT-4o (2024-08-06)](gpt-4o-2024-08-06.md), [Command A (03-2025)](command
 
 <pre>
 test                      result  vs the others in its run   difficulty            counts  why
-<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               56.2%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 49/92   hard · avg 32%           50%  sharp · at its level
+<a href="https://epoch.ai/data/benchmark_data.zip#math_level_5.csv">MATH level 5</a>               56.2%  ▂▂▅▆▄●▆▃▅▂▃▄ beats 49/92   hard · avg 32%           49%  sharp · at its level
 <a href="https://epoch.ai/data/benchmark_data.zip#otis_mock_aime_2024_2025.csv">OTIS mock AIME 2024–2025</a>    6.1%  ▂▂●▂▂▂▅▅▆▃▂█ beats 33/231  very hard · avg 7.9%     12%  sharp · noisy
 </pre>
 

@@ -18,7 +18,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 task            vs the others            rank  counts  tests
 agent tasks                    not ranked yet       —      1
 coding                         not ranked yet       —      1
-chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁      #203 of 417     34%      3
+chat &amp; writing  ▁▁▁▄▅▄▆●▆▇▇▁      #204 of 418     34%      3
 math            █··········●          #1 of 2     44%      3
 </pre>
 
@@ -40,13 +40,13 @@ test                                result  vs the others in its run  counts  wh
 
 </details>
 
-<details><summary>chat &amp; writing · #203 of 417 · 34% of its score</summary>
+<details><summary>chat &amp; writing · #204 of 418 · 34% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1327.7  ▁▁▁▃▃▂▄●▅█▇▁ beats 166/400  avg 1267           22%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1327.7  ▁▁▁▃▃▂▄●▅█▇▁ beats 166/401  avg 1267           21%  blunt
 <a href="https://arxiv.org/html/2505.00949v5">Arena-Hard (version/judge unspeci…</a>   88.3%  ▃▃▂▅▃▆▅█▅▅▂● beats 30/30    easy · avg 72%    7.7%  small run
 <a href="https://arxiv.org/html/2505.00949v5">IFEval (aggregation unspecified) …</a>   89.2%  ▁▂▄▂▂▅▆█●▅▂▁ beats 113/153  easy · avg 81%    5.0%  small run
 </pre>
@@ -60,8 +60,8 @@ Beats [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here,
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
 <a href="https://arxiv.org/html/2505.00949v5">AIME 2025 (maker)</a>   60.0%  ▁·▁▁▂▃▅●█▆▃▂ beats 49/144  medium · avg 38%        18%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2505.00949v5">AIME 2024 (maker)</a>   67.5%  ▁▂·▂▁▂▂●█▅▆▁ beats 34/88   medium · avg 50%        15%  sharp · at its level · small run
-<a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    96.6%  ▁▃▂▃▆▇▅▇●▄▂▁ beats 69/91   very easy · avg 91%     11%  maxed out · small run
+<a href="https://arxiv.org/html/2505.00949v5">AIME 2024 (maker)</a>   67.5%  ▁▁·▂▁▂▂●█▅▅▁ beats 34/89   medium · avg 50%        15%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2505.00949v5">MATH-500 (maker)</a>    96.6%  ▁▃▂▃▆▆▄▆●▄▁▁ beats 71/93   very easy · avg 91%     11%  maxed out · small run
 </pre>
 
 </details>
@@ -81,8 +81,8 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                               results  share of the score
-<a name="report-2505.00949v5"></a><a href="https://arxiv.org/html/2505.00949v5">NVIDIA (submitted / maker-reported)</a>        6   77% ▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                1   22% ▇▇▇
+<a name="report-2505.00949v5"></a><a href="https://arxiv.org/html/2505.00949v5">NVIDIA (submitted / maker-reported)</a>        6   78% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                1   21% ▇▇▇
 prior: pull toward the middle                   1% ▇
 weighted average                              = 57.3
 </pre>

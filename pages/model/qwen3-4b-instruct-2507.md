@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #257 of 341     13%      7
-coding          ▁▁▁▃▆●▇▆▅▄▂▁   #366 of 493     12%      5
-chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #201 of 417    3.8%      2
+coding          ▁▁▁▃▆●█▇▅▄▂▁   #367 of 494     12%      5
+chat &amp; writing  ▁▁▁▄▅▄▆●▆▇▇▁   #202 of 418    3.8%      2
 math            ▁▂▃▆▇●█▅▂▁▁▁   #213 of 467     16%      8
 </pre>
 
@@ -39,7 +39,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #366 of 493 · 12% of its score</summary>
+<details><summary>coding · #367 of 494 · 12% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 
@@ -54,7 +54,7 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>chat &amp; writing · #201 of 417 · 3.8% of its score</summary>
+<details><summary>chat &amp; writing · #202 of 418 · 3.8% of its score</summary>
 
 Beats [Seed-OSS 36B Instruct](seed-oss-36b.md), [Gemma 2 9B IT SimPO](gemma-2-9b-simpo.md), [Nemotron-Cascade-14B-Thinking](nemotron-cascade-14b-thinking.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md), [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md) here, though they rank lower overall.
 

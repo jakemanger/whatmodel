@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task                vs the others          rank  counts  tests
 math                ▁▂●▆▇▄█▅▂▁▁▁   #442 of 467*     19%      2
-vision &amp; documents  ●▁▂▂▁▂▄▂▅▇█▄    #163 of 164     85%     12
+vision &amp; documents  ●▁▂▂▂▃▂▄▆█▃▁    #168 of 169     85%     12
 </pre>
 
 <details><summary>math · #442 of 467 · 19% of its score</summary>
@@ -32,7 +32,7 @@ test                          result  vs the others in its run  difficulty      
 
 </details>
 
-<details><summary>vision &amp; documents · #163 of 164 · 85% of its score</summary>
+<details><summary>vision &amp; documents · #168 of 169 · 85% of its score</summary>
 
 Beats [Phi-3-vision-128k-instruct](phi-3-vision-128k-instruct.md) here, though they rank higher overall. Trails [Qwen3.5 0.8B](qwen3-5-0-8b.md) here, though they rank lower overall.
 
@@ -42,7 +42,7 @@ test                          result  vs the others in its run  difficulty      
 <a href="https://arxiv.org/html/2409.12191v2">MathVista (testmini) (maker)</a>   43.0%  ●··▃▅·▃█▅▅▅█ beats 0/16   medium · avg 70%        15%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMStar (maker)</a>                 48.0%  ●··▄▂▂·▄█▂▄▆ beats 0/16   medium · avg 66%        12%  at its level
 <a href="https://arxiv.org/html/2409.12191v2">MMMU Pro (maker)</a>               37.6%  ▃·●·▅▃▃▃▅▅▃█ beats 2/16   medium · avg 47%       7.1%  typical
-<a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                 90.1%  ●··▅▃▅▃█▃█▅▅ beats 0/17   very easy · avg 95%    6.6%  blunt
+<a href="https://arxiv.org/html/2409.12191v2">DocVQA (maker)</a>                 90.1%  ●··▅▃▅▃█▃█▅▅ beats 0/17   very easy · avg 95%    6.5%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">ChartQA (maker)</a>                73.5%  ●··▂·▂▃·▅▂▆█ beats 0/17   very easy · avg 85%    6.2%  blunt
 <a href="https://arxiv.org/html/2409.12191v2">HallusionBench (maker)</a>         41.7%  ●·▃·▅▃▅▅▃▅█▅ beats 0/16   medium · avg 55%       5.3%  blunt · at its level
 <a href="https://arxiv.org/html/2409.12191v2">InfographicVQA (maker)</a>         65.5%  ▃·▃●█▃▃▃█▃▃▃ beats 3/15   easy · avg 81%         5.1%  at its level · small run

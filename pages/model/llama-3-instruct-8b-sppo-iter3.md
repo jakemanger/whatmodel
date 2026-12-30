@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▆▆●█▆▇▆▁   #299 of 488*     94%      1
+chat &amp; writing  ▁▁▁▄▆▆●█▅▆▆▁   #300 of 489*     94%      1
 </pre>
 
-<details><summary>chat &amp; writing · #299 of 488 · 94% of its score</summary>
+<details><summary>chat &amp; writing · #300 of 489 · 94% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Ministral 3 14B](ministral-3-14b.md), [OpenThinker2 32B](openthinker2-32b.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [North Micro Vision Instruct (2.4B)](north-micro-vision-instruct.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 

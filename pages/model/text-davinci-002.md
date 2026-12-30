@@ -56,7 +56,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://aclanthology.org/2023.findings-emnlp.743.pdf">COPA</a>                                 94.4%  ▁·▁▁▁▅▄█▆▂●▁ beats 63/68    very easy · avg 96%    0.5%  several runs
 <a href="https://aclanthology.org/2023.nlrse-1.2.pdf">HellaSwag</a>                            71.7%  ▁▁▁▂▂▂▄▆●█▄▂ beats 74/137   easy · avg 78%         0.5%  at its level · several runs
 <a href="https://aclanthology.org/2023.emnlp-main.530.pdf">Anthropic HH helpful preference c…</a>   61.0%  █········●·█ beats 1/2      hard · avg 65%         0.4%  small run
-<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">BoolQ</a>                                58.8%  ▁····▁●█▆▅▆▄ beats 8/103    medium · avg 76%       0.4%  at its level · small run
+<a href="https://aclanthology.org/2023.emnlp-main.392.pdf">BoolQ</a>                                58.8%  ▁····▁●█▆▅▆▄ beats 8/104    medium · avg 76%       0.4%  at its level · small run
 <a href="https://aclanthology.org/2023.acl-long.202.pdf">ACE05-E event argument extraction…</a>   56.5%  ●·····█····█ beats 0/2      easy · avg 66%         0.4%  at its level · small run
 <a href="https://aclanthology.org/2023.acl-long.855.pdf">CoNLL-2003 English NER, few-shot …</a>   81.0%  ▃···▅·▃▅··▃● beats 7/9      easy · avg 85%         0.4%  small run
 <a href="https://aclanthology.org/2023.acl-long.136.pdf">PopQA</a>                                34.7%  ▁▂▁▃▃█▂█▆●▁▆ beats 32/40    hard · avg 32%         0.4%  typical

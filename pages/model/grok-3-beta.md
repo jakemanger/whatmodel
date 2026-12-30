@@ -16,13 +16,13 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▃█●▅▅▃▄▂▁▁   #250 of 382*     10%      2
-coding       ▁▁▁▃▅██●▅▃▂▁   #184 of 563*     37%      2
+agent tasks  ▁▁▃█●▅▅▃▄▁▁▁   #251 of 382*     10%      2
+coding       ▁▁▁▃▅▇█●▅▃▂▁   #185 of 564*     37%      2
 math         ▁▂▃▆█●█▄▂▁▁▁   #221 of 567*     24%      2
 web search   ▂▁▂▆▄█▅▄▁●▁▁     #6 of 102*    7.9%      1
 </pre>
 
-<details><summary>agent tasks · #250 of 382 · 10% of its score</summary>
+<details><summary>agent tasks · #251 of 382 · 10% of its score</summary>
 
 Beats [o1 (2024-12-17)](o1-2024-12-17.md), [o3-mini](o3-mini.md), [DeepSeek R1 0528](deepseek-r1-0528.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Mellum2 12B-A2.5B Instruct](mellum2-12b-a2-5b-instruct.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #184 of 563 · 37% of its score</summary>
+<details><summary>coding · #185 of 564 · 37% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Phi-4-reasoning 14B](phi-4-reasoning.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Gemma 4 12B](gemma-4-12b.md) here, though they rank lower overall.
 

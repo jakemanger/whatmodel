@@ -6,7 +6,7 @@
 
 TII · released 2024-11 · 7.46B params · falcon-llm
 
-**score 44.7** ±2.4 · #508 of 772 · from 7 benchmark results across 3 sources
+**score 44.7** ±2.4 · #507 of 772 · from 7 benchmark results across 3 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁●█▆▆▅▃▅▂▁▁   #314 of 341*     36%      2
-coding       ▁▁▁▃▆●▇▆▅▄▂▁    #362 of 493     46%      4
+coding       ▁▁▁▃▆●█▇▅▄▂▁    #363 of 494     46%      4
 </pre>
 
 <details><summary>agent tasks · #314 of 341 · 36% of its score</summary>
@@ -32,7 +32,7 @@ test                             result  vs the others in its run   difficulty  
 
 </details>
 
-<details><summary>coding · #362 of 493 · 46% of its score</summary>
+<details><summary>coding · #363 of 494 · 46% of its score</summary>
 
 Beats [Solar Open 100B (102B-A12B)](solar-open-100b.md), [Qwen3 4B Instruct 2507](qwen3-4b-instruct-2507.md), [Qwen3-VL 8B Instruct](qwen3-vl-8b-instruct.md) here, though they rank higher overall. Trails [Phi-3-mini-128k-instruct (Apr 2024)](phi-3-mini-128k-instruct.md), [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [WizardLM 70B V1.0](wizardlm-70b-v1-0.md) here, though they rank lower overall.
 

@@ -6,7 +6,7 @@
 
 Kuaishou (Kling AI) · released 2026-02 · proprietary
 
-**score 66.0** ±4.1 · #22 of 96 · from 3 benchmark results across 3 sources
+**score 65.6** ±4.1 · #22 of 96 · from 3 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ Kuaishou (Kling AI) · released 2026-02 · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▂·▃█▆▃▆●▃▆▁   #13 of 53*     39%      1
+image to video  ▁▂·▄█▆▄▅▅●▆▁   #13 of 53*     39%      1
 </pre>
 
 <details><summary>image to video · #13 of 53 · 39% of its score</summary>
@@ -48,7 +48,7 @@ source                                    results  share of the score
 <a name="visual-vgi"></a><a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench: Probing Visual Intelligence …</a>        1   39% ▇▇▇▇▇
 <a name="visual-mechverse"></a><a href="https://arxiv.org/html/2605.14843v1#S4.T1">MechVerse: Evaluating Physical Motion C…</a>        1   14% ▇▇
 prior: pull toward the middle                        7% ▇
-weighted average                                   = 66.0
+weighted average                                   = 65.6
 </pre>
 
 <sub>Licences: SWITCH: Benchmarking Modeling and Handling of Tangible Interfaces in Long-horizon Embodied Scenarios ([CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · VGI-Bench: Probing Visual Intelligence in Video Generation Models ([CC-BY-4.0](../../licenses/visual-vgi.txt)) · MechVerse: Evaluating Physical Motion Consistency in Video Generation Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

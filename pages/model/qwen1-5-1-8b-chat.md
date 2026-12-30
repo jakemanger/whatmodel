@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁●▁▄▅▄▆█▆█▇▁   #412 of 417*     30%      1
+chat &amp; writing  ▁●▁▄▅▄▆█▆▇▇▁   #413 of 418*     30%      1
 </pre>
 
-<details><summary>chat &amp; writing · #412 of 417 · 30% of its score</summary>
+<details><summary>chat &amp; writing · #413 of 418 · 30% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Falcon 7B Instruct](falcon-7b-instruct.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                            result  vs the others in its run  difficulty    
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                  6.0%  ●▁▁▂▂▃▂█▆▃▅▃ beats 1/61    medium · avg 40%     55%  too hard for it
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   43.2%  ▃▁▁▁▁▁●▁▂█▅▁ beats 53/276  medium · avg 73%    6.5%  noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   57.2%  ▁▁▁▁▁▁▁●▄█▄▃ beats 28/146  easy · avg 83%      6.3%  noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   57.2%  ▁▁▁▁▁▁▁●▄█▄▃ beats 28/146  easy · avg 83%      6.2%  noisy
 </pre>
 
 </details>

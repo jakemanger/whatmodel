@@ -6,7 +6,7 @@
 
 Fermion Research · released 2026-09 · 0.6B params · cc-by-4.0
 
-**score 55.2** ±6.5 · #73 of 174 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 55.2** ±6.5 · #74 of 175 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

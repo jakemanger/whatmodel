@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others         rank  counts  tests
 agent tasks  █···●······█       #2 of 3     98%      4
-coding       ▁▁▁▃▆█▇●▅▄▂▁   #141 of 493     73%      3
+coding       ▁▁▁▃▆██●▅▄▂▁   #142 of 494     73%      3
 </pre>
 
 <details><summary>agent tasks · #2 of 3 · 98% of its score</summary>
@@ -32,7 +32,7 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>coding · #141 of 493 · 73% of its score</summary>
+<details><summary>coding · #142 of 494 · 73% of its score</summary>
 
 Beats [Grok 4.3](grok-4-3.md), [Qwen3.5 122B-A10B](qwen3-5-122b-a10b.md), [Muse Glimmer 30B](muse-glimmer-30b.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
 

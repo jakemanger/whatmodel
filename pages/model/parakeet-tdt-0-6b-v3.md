@@ -6,7 +6,7 @@
 
 NVIDIA · released 2025-08 · 0.63B params · cc-by-4.0
 
-**score 55.7** ±1.0 · #67 of 174 · from 40 benchmark results across 17 sources
+**score 55.6** ±1.0 · #68 of 175 · from 40 benchmark results across 17 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -48,25 +48,25 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-tdt-0.6b-v3.json">FLEURS 25 European languages, mea…</a>   12.9%  ●···█·█····█ beats 0/3    avg 17%           9.3%  several runs
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-tdt-0.6b-v3.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 27/56  avg 2.2%          5.4%  blunt · several runs
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-tdt-0.6b-v3.json">FLEURS 25 European languages, mea…</a>   12.9%  ●···█·█····█ beats 0/3    avg 17%           9.4%  several runs
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-tdt-0.6b-v3.json">LibriSpeech test-clean WER</a>            1.9%  ▁···▁▁▂·▄▄●█ beats 27/56  avg 2.2%          5.3%  blunt · several runs
 <a href="https://arxiv.org/html/2605.19833v1">Mega-ASR adverse-condition suite …</a>   11.2%  ▄····█●▄···▄ beats 3/5    avg 18%           4.1%  typical
-<a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/README.md">SPGISpeech test WER (maker)</a>           4.0%  ▃···▃●·▅█·██ beats 2/13   avg 5.0%          3.8%  sharp
+<a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/README.md">SPGISpeech test WER (maker)</a>           4.0%  ▃···▃●·▅█·██ beats 2/13   avg 5.0%          3.9%  sharp
 <a href="https://arxiv.org/html/2509.14128v2#A2.T13">CoVoST 2 source speech, 13 langua…</a>   12.0%  ●·····█····█ beats 0/2    avg 16%           3.8%  small run · several runs
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.3%  ▁▁▁▃··▁▁▂██● beats 74/86  avg 8.0%          3.6%  blunt
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.3%  ▁▁▁▃··▁▁▂██● beats 74/86  avg 8.0%          3.5%  blunt
 <a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   78.6%  ●···▄··▄▄▄·█ beats 0/6    easy · avg 78%    3.3%  typical
 <a href="https://arxiv.org/html/2509.14128v2#A2.T12">Multilingual LibriSpeech 6 langua…</a>    7.8%  ●·▄········▄ beats 1/3    avg 9.9%          3.1%  several runs
-<a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/README.md">Earnings-22 WER (short-form, Open…</a>   11.4%  ▁·▁·●▃·····▁ beats 5/10   avg 20%           3.1%  typical
-<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__parakeet-tdt-0.6b-v3.json">Dutch ASR Leaderboard · average W…</a>    9.7%  ▃·▃·●··█···▅ beats 3/8    avg 14%           2.9%  typical
+<a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/README.md">Earnings-22 WER (short-form, Open…</a>   11.4%  ▁·▁·●▃·····▁ beats 5/10   avg 19%           3.1%  typical
 <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/README.md">AMI WER (Open ASR / ESB test spli…</a>   11.3%  ▂···█▄··●▂·▂ beats 7/10   avg 22%           2.9%  typical
-<a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    8.3%  █▃▃▅●···▃··▃ beats 7/9    avg 14%           2.8%  typical
+<a href="https://huggingface.co/spaces/tvosch/Dutch-ASR-Leaderboard/blob/b79414e389022b627af4c4cc5ac268f249bc3dca/results/nvidia__parakeet-tdt-0.6b-v3.json">Dutch ASR Leaderboard · average W…</a>    9.7%  ▃·▃·●··█···▅ beats 3/8    avg 14%           2.9%  typical
+<a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    8.3%  █▃▃▅●···▃··▃ beats 7/9    avg 14%           2.9%  typical
 <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/README.md">GigaSpeech test WER (maker)</a>           9.6%  ▁····▁·▁█●▂▁ beats 14/18  avg 16%           2.7%  typical
 <a href="https://huggingface.co/moondream/parakeet-ultra/blob/73175eb7aeb0d82f1e2a6b53b3aabc10a90bcd0b/README.md">TED-LIUM long-form WER</a>                2.7%  █·█··█·██●██ beats 5/7    avg 4.0%          2.6%  sharp · small run
 <a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/blob/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/README.md">LibriSpeech test-other WER (maker)</a>    3.6%  ▁···▁▁▁▆▆█●▂ beats 49/59  avg 5.0%          2.3%  typical
 <a href="https://huggingface.co/moondream/parakeet-ultra/blob/73175eb7aeb0d82f1e2a6b53b3aabc10a90bcd0b/README.md">Granite 5.0 report · Open ASR pub…</a>    6.3%  █···●······█ beats 1/2    avg 9.5%          2.2%  small run
 <a href="https://huggingface.co/spaces/ESpeech/russian_asr_leaderboard/blob/cc62862c6f7d12840458f868a17a3058da7e639f/index.html">Russian ASR Leaderboard (N. Shmyr…</a>   14.8%  █·····█····● beats 2/2    avg 23%           2.2%  small run
-<a href="https://github.com/vakovalskii/stt-ru-benchmark/blob/387548b8d9fdf51791a837b0c42059d2c2ebcaa9/README.md">Russian STT · podlodka corpus WER…</a>    9.3%  ●··········▄ beats 0/2    avg 15%           2.1%  small run
 <a href="https://github.com/vakovalskii/stt-ru-benchmark/blob/387548b8d9fdf51791a837b0c42059d2c2ebcaa9/README.md">Russian STT · rulibrispeech corpu…</a>   10.8%  ●··█·······█ beats 0/2    avg 17%           2.1%  small run
+<a href="https://github.com/vakovalskii/stt-ru-benchmark/blob/387548b8d9fdf51791a837b0c42059d2c2ebcaa9/README.md">Russian STT · podlodka corpus WER…</a>    9.3%  ●··········▄ beats 0/2    avg 15%           2.1%  small run
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   30.7%  ▁▁···▂▁●█▂▃▂ beats 6/21   avg 31%           2.1%  blunt
 <a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    9.3%  ●·▄·▄·▄█···▄ beats 0/6    avg 12%           2.0%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-tdt-0.6b-v3.json">FLEURS English test WER</a>               4.8%  ▁··▁▁▁▁▁▁▃●▁ beats 28/56  avg 5.6%          1.8%  blunt
@@ -106,7 +106,7 @@ source                                    results  share of the score
 <a name="speech-stt-bavarian-betthupferl-mit"></a><a href="https://huggingface.co/spaces/kamaal-08/bavarian-asr-leaderboard/blob/1a8d0ac6d092ce3d5fc46d41e9cbc2cd74240bed/data/leaderboard.csv">German dialect ASR Benchmark</a>                    2    2% ▇
 <a name="speech-stt-iberian-bench-ccby"></a><a href="https://arxiv.org/html/2609.36920v1">Benchmarking Automatic Speech Recogniti…</a>        1    1% ▇
 prior: pull toward the middle                        0% ▇
-weighted average                                   = 55.7
+weighted average                                   = 55.6
 </pre>
 
 <sub>Licences: NVIDIA ASR model cards ([CC BY 4.0](../../licenses/nvidia--parakeet-tdt-0.6b-v2.txt)) · Open ASR Leaderboard ([Apache-2.0](../../licenses/open-asr-Apache-2.0.txt)) · transcribe.cpp model catalog · LibriSpeech test-clean WER of validated full-precision ports ([MIT](../../licenses/speech-stt-transcribecpp-mit.txt)) · Moondream parakeet-ultra and parakeet-redux model cards ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Canary-1B-v2 & Parakeet-TDT-0.6B-v3: Efficient and High-Performance Models for Multilingual ASR and AST ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) · Russian STT benchmark by domain ([MIT](../../licenses/speech-stt-ru-mit.txt)) · VoiceCodeBench ([CC BY 4.0](../../licenses/speech-stt-voicecodebench-report.txt)) · Mega-ASR ([CC BY 4.0](../../licenses/speech-stt-megaasr-report.txt)) · CoSE-E: A Benchmark for Code-switched Speech Evaluation in Enterprise Settings ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Dutch ASR Leaderboard ([Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)) · RW-Voice-EQ Bench ([CC BY 4.0](../../licenses/speech-rw-voice-eq-report.txt)) · Russian ASR Leaderboard ([MIT](../../licenses/speech-stt-ru-shmyrev-espeech-mit.txt)) · Danish Speech-to-Text Leaderboard ([MIT](https://github.com/Rye-A1/danish-asr-leaderboard/blob/f4a0ddc2d6703c43130788507a89231a44f32d1d/LICENSE)) · verliapp/stt-benchmark · independent STT accuracy benchmark ([MIT](../../licenses/speech-stt-verli-mit.txt)) · Open ASR Leaderboard – Chilean Spanish ([Apache-2.0](../../licenses/speech-stt-cl-spanish-asr-apache.txt)) · German dialect ASR Benchmark ([MIT](../../licenses/speech-stt-bavarian-betthupferl-mit.txt)) · Benchmarking Automatic Speech Recognition Tools for Iberian Languages ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

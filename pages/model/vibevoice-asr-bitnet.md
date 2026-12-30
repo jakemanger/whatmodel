@@ -6,7 +6,7 @@
 
 Microsoft · released 2026-07 · 2.81B params · mit
 
-**score 49.4** ±4.0 · #108 of 174 · from 5 benchmark results across 1 source · † no independently run results verified
+**score 49.4** ±4.0 · #109 of 175 · from 5 benchmark results across 1 source · † no independently run results verified
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,8 +25,8 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-other WER (maker)</a>    6.3%  █●█·····██·█ beats 1/5    avg 5.4%       41%  typical
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">VoxPopuli English test WER (maker)</a>    5.2%  ▄··▄··▄···●▄ beats 4/5    avg 7.1%       20%  typical
 <a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">LibriSpeech test-clean WER (maker)</a>    2.4%  █·●·█·█···██ beats 1/5    avg 2.2%       12%  blunt
-<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS Mandarin test error rate (…</a>    8.3%  ▂·▁▂▁▂▅●▁▁·▃ beats 13/25  avg 7.4%       11%  blunt
-<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS English test WER (maker)</a>       5.2%  ▄·····●▄▄··█ beats 1/5    avg 5.3%       11%  blunt
+<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS Mandarin test error rate (…</a>    8.3%  ▂·▁▂▁▂▄●▁▁·▂ beats 13/27  avg 7.5%       11%  blunt
+<a href="https://huggingface.co/microsoft/VibeVoice-ASR-BitNet/blob/66e78021ab8f5f06133d1ab421ba4d348bda97c9/README.md">FLEURS English test WER (maker)</a>       5.2%  ▄·····●▄▄··█ beats 1/5    avg 5.2%       11%  blunt
 </pre>
 
 </details>

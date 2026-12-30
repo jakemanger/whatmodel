@@ -6,37 +6,37 @@
 
 ByteDance Seed · closed weights
 
-**score 47.0** ±1.6 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
+**score 46.6** ±1.6 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
 <sub>● marks Seedance 1.0 Lite among every model on that task or test, worst to best.</sub>
 
 <pre>
-task            vs the others        rank  counts  tests
-text to video   ▆▅▆▆●█▂▄▂▄▃▁   #52 of 99*     63%      2
-image to video  ▁▁▁●█▄▃▃▃▃▃▁   #64 of 78*     35%      2
+task            vs the others         rank  counts  tests
+text to video   ▆▅▆▆●█▂▄▂▄▃▁   #53 of 100*     64%      2
+image to video  ▁▁▁●█▄▃▃▃▃▃▁    #66 of 79*     35%      2
 </pre>
 
-<details><summary>text to video · #52 of 99 · 63% of its score</summary>
+<details><summary>text to video · #53 of 100 · 64% of its score</summary>
 
-Trails [Cosmos-1.0-Diffusion-7B-Text2World](cosmos-1-0-diffusion-7b-text2world.md), [LTX-2 19B Distilled](ltx-2-19b-distilled.md), [Wan 2.1 14B](wan-2-1-14b.md) here, though they rank lower overall.
+Trails [Cosmos-1.0-Diffusion-7B-Text2World](cosmos-1-0-diffusion-7b-text2world.md), [LTX-2 19B Distilled](ltx-2-19b-distilled.md) here, though they rank lower overall.
 
 <pre>
 test                          result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                 1112.6  ▂▂●█▅·▅▂▄▄▂▁ beats 5/46   avg 1162           58%  typical
-<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>   72.7%  ▄····●····▄█ beats 1/4    easy · avg 69%    5.9%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                 1112.6  ▂▂●█▅·▅▂▄▄▂▂ beats 5/47   avg 1167           58%  typical
+<a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench T2AV micro Visual QA</a>   72.7%  ▄····●····▄█ beats 1/4    easy · avg 70%    5.7%  at its level
 </pre>
 
 </details>
 
-<details><summary>image to video · #64 of 78 · 35% of its score</summary>
+<details><summary>image to video · #66 of 79 · 35% of its score</summary>
 
-Beats [Wan 2.2 A14B](wan-2-2-a14b.md), [LTX-2](ltx-2.md) here, though they rank higher overall. Trails [Hailuo 01 (MiniMax video-01 / I2V-01)](hailuo-01.md), [Wan 2.2 TI2V 5B](wan-2-2-5b.md) here, though they rank lower overall.
+Beats [Wan 2.2 A14B](wan-2-2-a14b.md), [LTX-2](ltx-2.md) here, though they rank higher overall. Trails [HunyuanVideo-I2V](hunyuanvideo-i2v.md), [Hailuo 01 (MiniMax video-01 / I2V-01)](hailuo-01.md), [Wan 2.2 TI2V 5B](wan-2-2-5b.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>            1186.5  ▁▁▁●▇▄▇▃▃█▅▁ beats 6/44   avg 1205           34%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>            1186.5  ▁▁▁●▇▄▇▃▃█▅▂ beats 6/45   avg 1209           34%  typical
 <a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench (average pass@5)</a>   10.7%  ●·····▄···▄▄ beats 0/4    hard · avg 19%    1.2%  noisy
 </pre>
 
@@ -48,11 +48,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vabench"></a><a href="https://arxiv.org/html/2512.09299v2#S3.T1">VABench: A Comprehensive Benchmark for …</a>        1    6% ▇
 <a name="visual-v-reasonbench"></a><a href="https://arxiv.org/html/2511.16668v1#S3.T2">V-ReasonBench: Toward Unified Reasoning…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 47.0
+weighted average                                   = 46.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · VABench: A Comprehensive Benchmark for Audio-Video Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · V-ReasonBench: Toward Unified Reasoning Benchmark Suite for Video Generation Models ([CC-BY-4.0](../../licenses/visual-v-reasonbench.txt))</sub>

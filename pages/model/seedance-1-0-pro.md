@@ -6,7 +6,7 @@
 
 ByteDance Seed · released 2025-06 · closed weights
 
-**score 54.1** ±1.7 · #38 of 96 · from 3 benchmark results across 2 sources
+**score 53.7** ±1.7 · #38 of 96 · from 3 benchmark results across 2 sources
 
 ## What it's good at
 
@@ -14,28 +14,28 @@ ByteDance Seed · released 2025-06 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #30 of 72*     61%      1
-image to video  ▁▂·▃█●▃▆▅▃▆▁   #33 of 53*     37%      1
+text to video   ▅▃▅▃▅●▂▂▁▃▃▁   #30 of 72*     62%      1
+image to video  ▁▂·▄█●▄▅▅▄▆▁   #33 of 53*     36%      1
 </pre>
 
-<details><summary>text to video · #30 of 72 · 61% of its score</summary>
+<details><summary>text to video · #30 of 72 · 62% of its score</summary>
 
 Trails [Hailuo 2.3](hailuo-2-3.md), [P-Video](p-video.md), [Kling O1 Pro](kling-o1-pro.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1191.7  ▂▂▃●▅·▅▂▄▄▂▁ beats 13/46  avg 1162       61%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1191.7  ▂▂▃●▅·▅▂▄▄▂▂ beats 13/47  avg 1167       62%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #33 of 53 · 37% of its score</summary>
+<details><summary>image to video · #33 of 53 · 36% of its score</summary>
 
 Beats [Seedance 1.5 Pro](seedance-1-5-pro.md), [Wan 2.2 I2V A14B](wan-2-2-i2v-a14b.md) here, though they rank higher overall. Trails [Cosmos3-Nano](cosmos3-nano.md), [Wan 2.6 Flash](wan-2-6-flash.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1274.0  ▁▁▁▄▇●▇▃▃█▅▁ beats 16/44  avg 1205       37%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1274.0  ▁▁▁▄▇●▇▃▃█▅▂ beats 16/45  avg 1209       36%  typical
 </pre>
 
 </details>
@@ -44,7 +44,7 @@ test                  result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   29.6%  █··█·······● beats 2/2    hard · avg 16%    0.8%  blunt · noisy · small run
+<a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench zero-shot visual reas…</a>   29.6%  █··█·······● beats 2/2    hard · avg 17%    0.8%  blunt · noisy · small run
 </pre>
 
 </details>
@@ -55,10 +55,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-vigor-bench"></a><a href="https://arxiv.org/html/2603.25823v1#S3.T3">ViGoR-Bench: How Far Are Visual Generat…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 54.1
+weighted average                                   = 53.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · ViGoR-Bench: How Far Are Visual Generative Models From Zero-Shot Visual Reasoners? ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-06 · closed weights
 
-**score 75.0** ±3.2 · #12 of 96 · from 5 benchmark results across 5 sources
+**score 74.5** ±3.1 · #11 of 96 · from 5 benchmark results across 5 sources
 
 ## What it's good at
 
@@ -15,12 +15,12 @@ Alibaba · released 2026-06 · closed weights
 <pre>
 task            vs the others        rank  counts  tests
 text to video   ▅▃▅▃▅█▂▂▁●▃▁   #12 of 72*     17%      1
-image to video  ▁▂·▃█▆▃●▅▃▆▁   #22 of 53*    4.6%      1
+image to video  ▁▂·▄█▆▄▅●▄▆▁   #18 of 53*    4.7%      1
 </pre>
 
 <details><summary>text to video · #12 of 72 · 17% of its score</summary>
 
-Trails [FLUX 3 Video](flux-3-video.md) here, though they rank lower overall.
+Trails [FLUX 3 Video](flux-3-video.md), [Grok Imagine Video 1.5](grok-imagine-video-1-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
@@ -29,13 +29,13 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>image to video · #22 of 53 · 4.6% of its score</summary>
+<details><summary>image to video · #18 of 53 · 4.7% of its score</summary>
 
-Trails [Runway Gen-4.5](runway-gen-4-5.md), [Wan 2.7](wan-2-7.md), [Kling 3.0](kling-3-0.md) here, though they rank lower overall.
+Trails [Kling 3.0](kling-3-0.md), [Grok Imagine Video](grok-imagine-video.md), [Kling 3.0 Pro](kling-3-0-pro.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/Rapidata/camera-movement/blob/7e12622bf6a39b07bfead20e2cede1ae056459ea/README.md#overall-ranking-elo-on-the-movement-leaderboard">Rapidata camera movement (I2V)</a>  1181.1  ▄···▄▄▄█··●█ beats 6/8    avg 766       4.6%  noisy
+<a href="https://huggingface.co/datasets/Rapidata/camera-movement/blob/7e12622bf6a39b07bfead20e2cede1ae056459ea/README.md#overall-ranking-elo-on-the-movement-leaderboard">Rapidata camera movement (I2V)</a>  1181.1  ▄···▄▄▄█··●█ beats 6/8    avg 769       4.7%  noisy
 </pre>
 
 </details>
@@ -44,9 +44,9 @@ test                            result  vs the others in its run  difficulty  co
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata relative camera movement…</a>  1290.8  █···▄▄██·█●█ beats 10/12  avg 687        46%  sharp · noisy
-<a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata image-to-video realism (…</a>  1137.9  ▂······▃●▃▃█ beats 3/12   avg 900        20%  sharp · noisy
-<a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench (overall El…</a>   998.6  ▃▃·▅·●·▃··▃█ beats 4/9    avg 904       8.6%  blunt
+<a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata relative camera movement…</a>  1290.8  █···▄▄██·█●█ beats 10/12  avg 696        46%  sharp · noisy
+<a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata image-to-video realism (…</a>  1137.9  ▂······▃●▃▃█ beats 3/12   avg 906        19%  sharp · noisy
+<a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench (overall El…</a>   998.6  ▃▃·▅·●·▃··▃█ beats 4/9    avg 905       8.8%  blunt
 </pre>
 
 </details>
@@ -58,12 +58,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="visual-rapid-relative-camera"></a><a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata/relative-camera-movement-human…</a>        1   46% ▇▇▇▇▇▇
-<a name="visual-rapid-i2v-realism"></a><a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata/image-to-video-realism publish…</a>        1   20% ▇▇
+<a name="visual-rapid-i2v-realism"></a><a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata/image-to-video-realism publish…</a>        1   19% ▇▇
 <a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1   17% ▇▇
 <a name="visual-datapoint-video-bench"></a><a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench leaderboard</a>               1    9% ▇
 <a name="visual-rapid-camera"></a><a href="https://huggingface.co/datasets/Rapidata/camera-movement/blob/7e12622bf6a39b07bfead20e2cede1ae056459ea/README.md#overall-ranking-elo-on-the-movement-leaderboard">Rapidata/camera-movement published data…</a>        1    5% ▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 75.0
+weighted average                                   = 74.5
 </pre>
 
 <sub>Licences: Rapidata/relative-camera-movement-human-preference-900k published dataset-card rankings ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/image-to-video-realism published dataset-card rankings ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt)) · Datapoint Video Bench leaderboard ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/camera-movement published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-camera.txt))</sub>

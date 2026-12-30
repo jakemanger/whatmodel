@@ -4,13 +4,40 @@
 
 # Gemini Transcribe 1
 
-Google · released 2026-12
+Google · released 2026-12 · proprietary
 
-Google's Gemini Transcribe 1 (API id gemini-transcribe-1, listed as Stable), released December 10, 2026 per the Gemini API changelog: 'Released Gemini Transcribe 1 on the Interactions API and generateContent API as a drop-in upgrade from gemini-3.5-transcribe', up to 8 hours of audio and 93 languages. Separate from gemini-3-5-transcribe and from the streaming gemini-transcribe-live-1. Closed weights; parameter count not published. No benchmark scores published on the changelog or model page.
+**score 62.5** ±9.1 · #23 of 175 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
-[Catalogue source](https://aistudio.google.com/docs/models/gemini-transcribe-1)
+Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
-No reviewed benchmark results yet. This catalogue entry has no score or rank.
+## What it's good at
+
+<sub>● marks Gemini Transcribe 1 among every model on that task or test, worst to best.</sub>
+
+<pre>
+
+</pre>
+
+<details><summary>other tests (2)</summary>
+
+<pre>
+test                                result  vs the others in its run  difficulty  counts  why
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">FLEURS Mandarin test error rate (…</a>    6.8%  ▂·▁▂▁▂▄●▁▁·▂ beats 20/27  avg 11%        42%  blunt · small run
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">FLEURS English test WER (maker)</a>       2.7%  ▁··▁▁▁▁▂▄█▂● beats 68/71  avg 5.1%       26%  blunt · small run
+</pre>
+
+</details>
+
+## How the score was worked out
+
+Each result implies a score on its own, after adjusting for how hard that test is and who ran it. The model's score is their weighted average, with a small pull toward the middle for thinly tested models. Each test's weight is its *counts* column above; here it is added up by who ran the tests. [Method](../method.md)
+
+<pre>
+source                                    results  share of the score
+<a name="first-party-google-scores"></a><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google DeepMind Gemini model page and m…</a>        2   68% ▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       32% ▇▇▇▇
+weighted average                                   = 62.5
+</pre>
 
 ## How to run it
 
@@ -20,4 +47,4 @@ api (Google) · $0.0032/audio min · [aistudio.google.com](https://aistudio.goog
 
 <sub>[price source](https://aistudio.google.com/docs/pricing): Provider-published estimated cost per audio minute: Google lists gemini-transcribe-1 (paid tier) at $1.25/1M audio input tokens or $0.0019/min and $7.50/1M text output tokens or $0.0013/min, 'for an effective blended rate of approximately $0.0032 per min ($0.19 per hour) for Gemini Transcribe 1'; underlying billing is per token. Product: Gemini Developer API. API model: gemini-transcribe-1. Settings: Standard paid tier. Price basis: vendor-published per-minute estimate (25 audio tokens/s, 175 text tokens/min). Exclusions: free tier, Transcribe Live. Currency: USD. Google Gemini API pricing page (ai.google.dev/gemini-api/docs/pricing now redirects here), observed 2026-12-10.</sub>
 
-[Sources and licences](../method.md#sources) · [raw data](../../data/results.json) · [interactive version](https://whatmodel.sh/model/gemini-transcribe-1)
+[interactive version](https://whatmodel.sh/model/gemini-transcribe-1) · [JSON](https://whatmodel.sh/api?format=json&all=1)

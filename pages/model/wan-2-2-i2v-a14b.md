@@ -6,7 +6,7 @@
 
 Alibaba · released 2025-07 · 27B params · apache-2.0
 
-**score 54.5** ±1.8 · #37 of 96 · from 9 benchmark results across 8 sources
+**score 54.1** ±1.8 · #37 of 96 · from 9 benchmark results across 8 sources
 
 ## What it's good at
 
@@ -14,7 +14,7 @@ Alibaba · released 2025-07 · 27B params · apache-2.0
 
 <pre>
 task            vs the others       rank  counts  tests
-image to video  ▁▂·▃█●▃▆▅▃▆▁   #34 of 53     86%      7
+image to video  ▁▂·▄█●▄▅▅▄▆▁   #34 of 53     86%      7
 </pre>
 
 <details><summary>image to video · #34 of 53 · 86% of its score</summary>
@@ -23,13 +23,13 @@ Beats [Seedance 1.5 Pro](seedance-1-5-pro.md) here, though they rank higher over
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
-<a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image…</a>   953.0  ▃▃··●··▃▃▃·▃ beats 4/8    avg 901                 38%  sharp
+<a href="https://arxiv.org/html/2605.10434v1#S4.T4">WorldReasonBench human Elo (image…</a>   953.0  ▃▃··●··▃▃▃·▃ beats 4/8    avg 908                 38%  sharp
 <a href="https://arxiv.org/html/2605.23699v1#S4.T1">CRONOS counterfactual rigid-body …</a>   20.0%  █·····█··█·● beats 3/3    very hard · avg 13%     16%  sharp
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>  1082.6  ▄······██··● beats 5/6    avg 1014                12%  typical
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   88.4%  ▄·█··▄··▄●▄█ beats 5/8    easy · avg 85%         7.6%  typical
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G human preference aren…</a>  1082.6  ▄······██··● beats 5/6    avg 1017                12%  typical
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   88.4%  ▄·█··▄··▄●▄█ beats 5/8    very easy · avg 85%    7.7%  typical
 <a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench visual reasoning (I2V)</a>     21.6%  ▄●···▄▄█·█·▄ beats 1/8    hard · avg 21%         5.9%  typical
-<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   82.3%  ▃······▅·█▅● beats 10/10  easy · avg 81%         3.5%  blunt
-<a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-pr…</a>   32.2%  ██···█··●·██ beats 3/5    hard · avg 25%         2.5%  blunt · at its level
+<a href="https://arxiv.org/html/2512.01989v1">PAI-Bench-G physical-AI video gen…</a>   82.3%  ▃······▅·█▅● beats 10/10  easy · avg 82%         3.5%  blunt
+<a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-pr…</a>   32.2%  ██···█··●·██ beats 3/5    hard · avg 26%         2.5%  blunt · at its level
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench intention accuracy…</a>   28.7%  ▅·▃▅·●·▃···▃ beats 6/9    hard · avg 23%      9.3%  at its level
+<a href="https://arxiv.org/html/2609.39147v1#S3.T1">MindWorldBench intention accuracy…</a>   28.7%  ▅·▃▅·●·▃···▃ beats 6/9    hard · avg 23%      9.4%  at its level
 <a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluatio…</a>   65.6%  █▄▄··▄···▄·● beats 7/7    medium · avg 58%    3.6%  blunt · at its level
 </pre>
 
@@ -57,9 +57,9 @@ source                                    results  share of the score
 <a name="visual-cosmos3-report"></a><a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos 3: Omnimodal World Models for Ph…</a>        1    8% ▇
 <a name="visual-vgi"></a><a href="https://arxiv.org/html/2608.19583v3#S3.T2">VGI-Bench: Probing Visual Intelligence …</a>        1    6% ▇
 <a name="visual-phyground"></a><a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround: Benchmarking Physical Reason…</a>        1    4% ▇
-<a name="visual-physics-verified"></a><a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified</a>                             1    2% ▇
+<a name="visual-physics-verified"></a><a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified</a>                             1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 54.5
+weighted average                                   = 54.1
 </pre>
 
 <sub>Licences: WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors ([CC-BY-4.0](../../licenses/video-worldreasonbench.txt)) · CRONOS: Benchmarking Counterfactual Physical Consistency in Video Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · PAI-Bench: A Comprehensive Benchmark For Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · MindWorldBench: Evaluating Mental-State-to-Behavior Reasoning in Image-to-Video Generation ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Cosmos 3: Omnimodal World Models for Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · VGI-Bench: Probing Visual Intelligence in Video Generation Models ([CC-BY-4.0](../../licenses/visual-vgi.txt)) · PhyGround: Benchmarking Physical Reasoning in Generative World Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Physics-IQ Verified ([CC-BY-4.0](../../licenses/visual-physics-verified.txt))</sub>

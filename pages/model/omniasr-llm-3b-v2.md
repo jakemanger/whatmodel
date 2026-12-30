@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 4.38B params · apache-2.0
 
-**score 54.4** ±2.8 · #78 of 174 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 54.4** ±2.8 · #79 of 175 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -21,7 +21,7 @@ multilingual transcri…  ▂··▅▂▆●▆▄▂▂▁   #23 of 38*     97
 
 <details><summary>multilingual transcription · #23 of 38 · 97% of its score</summary>
 
-Beats [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md), [Omnilingual ASR LLM 3B](omniasr-llm-3b.md), [GPT-4o Mini Transcribe](gpt-4o-mini-transcribe.md) here, though they rank higher overall. Trails [Omnilingual ASR CTC 7B v2](omniasr-ctc-7b-v2.md), [SeamlessM4T v2 Large](seamless-m4t-v2-large.md) here, though they rank lower overall.
+Beats [Voxtral Mini Transcribe V2](voxtral-mini-transcribe-2.md), [Omnilingual ASR LLM 3B](omniasr-llm-3b.md), [GPT-4o Mini Transcribe](gpt-4o-mini-transcribe.md) here, though they rank higher overall. Trails [Omnilingual ASR CTC 7B v2](omniasr-ctc-7b-v2.md), [SeamlessM4T v2 Large](seamless-m4t-v2-large.md), [Omnilingual ASR LLM 1B v2](omniasr-llm-1b-v2.md) here, though they rank lower overall.
 
 <pre>
 test                       result  vs the others in its run  difficulty  counts  why

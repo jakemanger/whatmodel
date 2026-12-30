@@ -26,10 +26,10 @@ math                           not ranked yet       —      1
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">WebArena-Verified (maker)</a>            26.8%  ●··█···█·█·█ beats 0/4     hard · avg 32%       27%  sharp · at its level · small run
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">WebArena-Verified (maker)</a>            26.8%  ●··▃··▃·▃··█ beats 0/6     hard · avg 32%       27%  sharp · at its level · small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">SWE-bench Verified (maker)</a>           51.0%  ▁▁▁▁▁▁▂●█▆▁▁ beats 44/152  medium · avg 47%    4.1%  at its level · small run
 <a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">BFCL V4 (December 2025 archive) (…</a>   65.0%  ▁▁▁▂▆▆▅▆█▂●▃ beats 98/114                         —  not counted yet: no other model in the …
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">τ³-bench Banking (maker)</a>              8.0%  ▂▂▂▆▆●▃▆█▅█▂ beats 12/33                          —  not counted yet: no other model in the …
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">τ³-bench Banking (maker)</a>              8.0%  ▂▂▂█▆●▅█▆▅▆▃ beats 12/34                          —  not counted yet: no other model in the …
 </pre>
 
 </details>
@@ -57,7 +57,7 @@ test                                result  vs the others in its run    difficul
 
 <pre>
 test              result  vs the others in its run  counts  why
-<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">MATH-500 (maker)</a>   96.0%  ▁▃▂▃▆▇▅▇●▄▂▁ beats 65/91       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/3fcfdbfa1a1b6d8166846a6323e69f1e1254440d/README.md#evaluations">MATH-500 (maker)</a>   96.0%  ▁▃▂▃▆▆▄▆●▄▁▁ beats 66/93       —  not counted yet: no other model in the …
 </pre>
 
 </details>

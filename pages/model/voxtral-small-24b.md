@@ -6,7 +6,7 @@
 
 Mistral · released 2025-07 · 24.3B params · apache-2.0
 
-**score 59.6** ±1.5 · #40 of 174 · from 18 benchmark results across 7 sources
+**score 59.6** ±1.5 · #41 of 175 · from 18 benchmark results across 7 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -26,7 +26,7 @@ Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Jais-ASR](jais-asr.md), 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             3.7%  ▂··▂▃▂█▃█●▁▁ beats 27/29  avg 8.2%       25%  typical
-<a href="https://arxiv.org/html/2609.35645v1">CoSE-E enterprise code-switching …</a>    6.2%  █··●█···█··█ beats 1/4    avg 12%       6.5%  typical
+<a href="https://arxiv.org/html/2609.35645v1">CoSE-E enterprise code-switching …</a>    6.2%  █··●█···█··█ beats 1/4    avg 12%       6.7%  typical
 </pre>
 
 </details>
@@ -40,14 +40,14 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2507.13264v1">SPGISpeech test WER (maker)</a>           1.9%  ▃···▃▃·▅█·█● beats 13/13  avg 4.9%      6.0%  sharp
 <a href="https://arxiv.org/html/2507.13264v1">SwitchBoard WER (maker)</a>              11.1%  ▄······▄···● beats 3/3    avg 21%       5.5%  typical
 <a href="https://arxiv.org/html/2507.13264v1">CHiME-4 WER (maker)</a>                   9.6%  █··█·█·····● beats 3/3    avg 17%       5.2%  typical
-<a href="https://arxiv.org/html/2507.13264v1">Earnings-21 10-minute long-form W…</a>    9.6%  █···█·····█● beats 3/3    avg 15%       4.8%  typical
+<a href="https://arxiv.org/html/2507.13264v1">Earnings-21 10-minute long-form W…</a>    9.6%  █···█·····█● beats 3/3    avg 15%       4.9%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-22 10-minute long-form W…</a>   12.5%  █····●·█···█ beats 1/3    avg 19%       4.7%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/voxtral-small-24b-2507.json">FLEURS English test WER</a>               3.5%  ▁··▁▁▁▁▁▁▃█● beats 55/56  avg 5.6%      4.6%  blunt · several runs
 <a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER (maker)</a>          10.3%  ▁····▁·▁●▅▂▁ beats 5/18   avg 17%       4.4%  typical
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   20.8%  ▁▁···▂▁▃█●▃▂ beats 16/21  avg 31%       4.0%  blunt
 <a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER (maker)</a>    3.1%  ▁···▁▁▁▆▆█●▂ beats 53/59  avg 5.6%      4.0%  typical
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   34.5%  ▃▁▄▅█●▁▄▁·▃▃ beats 16/27  avg 38%       3.3%  blunt
-<a href="https://arxiv.org/html/2507.13264v1">VoxPopuli English test WER (maker)</a>    6.6%  ▅▂▅●▅▃·····▂ beats 8/17   avg 10%       2.4%  typical
+<a href="https://arxiv.org/html/2507.13264v1">VoxPopuli English test WER (maker)</a>    6.6%  ▅▂▅●▅▃·····▂ beats 8/17   avg 10%       2.5%  typical
 <a href="https://arxiv.org/html/2605.02782v2">Speech Accessibility Project dysa…</a>   13.9%  ▂·▂··▂····▆● beats 8/9    avg 18%       0.8%  blunt
 </pre>
 

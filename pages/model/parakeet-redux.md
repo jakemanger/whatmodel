@@ -6,7 +6,7 @@
 
 Moondream · released 2026-09 · cc-by-4.0
 
-**score 55.3** ±3.3 · #72 of 174 · from 4 benchmark results across 2 sources
+**score 55.3** ±3.3 · #73 of 175 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▄█●▆▅▃▅▂▁▁   #219 of 341*     19%      2
-coding       ▁▁▁▃▆█●▆▅▄▂▁   #248 of 493*    8.9%      2
+coding       ▁▁▁▃▆█●▇▅▄▂▁   #248 of 494*    8.9%      2
 math         ▁▂▃▆▇▄●▅▂▁▁▁    #160 of 467     39%      4
 </pre>
 
@@ -33,7 +33,7 @@ test                         result  vs the others in its run  difficulty       
 
 </details>
 
-<details><summary>coding · #248 of 493 · 8.9% of its score</summary>
+<details><summary>coding · #248 of 494 · 8.9% of its score</summary>
 
 Beats [Qwen3 30B-A3B Instruct 2507](qwen3-30b-a3b-instruct-2507.md), [Qwen3.5 4B](qwen3-5-4b.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 3B Reasoning 2512](ministral-3-3b-reasoning.md), [GPT-4 (0613)](gpt-4-0613.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2601.02346v1">GPQA Diamond (maker)</a>                 61.3%  ●·········▂▂ beats 2/5    hard · avg 45%           16%  sharp · at its level
 <a href="https://arxiv.org/html/2601.02346v1">Humanity's Last Exam (maker)</a>         11.1%  █··██···█·█● beats 5/5    very hard · avg 3.8%    8.6%  typical
 <a href="https://arxiv.org/html/2601.02346v1">MMLU-Pro (maker)</a>                     72.1%  █··█··●██··█ beats 2/5    medium · avg 58%        6.8%  at its level
-<a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)…</a>   53.4%  ███···█●···█ beats 4/5    medium · avg 36%        2.0%  at its level
+<a href="https://arxiv.org/html/2601.02346v1">IFBench (aggregation unspecified)…</a>   53.4%  ███···█●···█ beats 4/5    medium · avg 36%        1.9%  at its level
 </pre>
 
 </details>

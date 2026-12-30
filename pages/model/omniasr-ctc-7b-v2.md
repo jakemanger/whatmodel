@@ -6,7 +6,7 @@
 
 Meta · released 2025-12 · 6.5B params · apache-2.0
 
-**score 51.3** ±2.5 · #98 of 174 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 51.3** ±2.5 · #98 of 175 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

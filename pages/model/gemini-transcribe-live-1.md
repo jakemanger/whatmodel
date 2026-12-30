@@ -6,7 +6,7 @@
 
 Google · released 2026-12 · proprietary
 
-**score 73.2** ±3.3 · #1 of 174 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 71.8** ±3.1 · #1 of 175 · from 3 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -18,11 +18,13 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 </pre>
 
-<details><summary>other tests (1)</summary>
+<details><summary>other tests (3)</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/README.md">Pipecat STT Benchmark · pooled se…</a>    0.4%  ▂▂▂▂·▂▅▅▂█▃● beats 19/19  avg 3.1%       96%  typical
+<a href="https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/README.md">Pipecat STT Benchmark · pooled se…</a>    0.4%  ▂▂▂▂·▂▅▅▂█▃● beats 19/19  avg 3.1%       89%  typical
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">FLEURS Mandarin test error rate (…</a>    7.0%  ▂·▁▂▁▂▄●▁▁·▂ beats 17/27  avg 11%       4.8%  blunt · small run
+<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">FLEURS English test WER (maker)</a>       3.0%  ▁··▁▁▁▁▂▄█▂● beats 66/71  avg 5.1%      2.9%  blunt · small run
 </pre>
 
 </details>
@@ -33,9 +35,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-stt-pipecat-bsd2"></a><a href="https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/README.md">Pipecat STT Benchmark · semantic WER re…</a>        1   96% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="speech-stt-pipecat-bsd2"></a><a href="https://github.com/pipecat-ai/stt-benchmark/blob/730961afbf456e1c67b9c752cad77dc197548968/README.md">Pipecat STT Benchmark · semantic WER re…</a>        1   89% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="first-party-google-scores"></a><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google DeepMind Gemini model page and m…</a>        2    8% ▇
 prior: pull toward the middle                        4% ▇
-weighted average                                   = 73.2
+weighted average                                   = 71.8
 </pre>
 
 <sub>Licences: Pipecat STT Benchmark · semantic WER results table ([BSD-2-Clause](https://github.com/pipecat-ai/stt-benchmark/blob/94f567299a21f8d617039bc69f137a131f5dedd5/LICENSE))</sub>

@@ -6,7 +6,7 @@
 
 Moondream · released 2026-09 · 0.627B params · cc-by-4.0
 
-**score 57.0** ±2.4 · #55 of 174 · from 7 benchmark results across 3 sources
+**score 57.0** ±2.4 · #56 of 175 · from 7 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -25,9 +25,9 @@ test                                result  vs the others in its run  difficulty
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-ultra.json">FLEURS 25 European languages, mea…</a>   10.8%  █···█·●····█ beats 2/3    avg 17%        28%  several runs
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-ultra.json">LibriSpeech test-clean WER</a>            1.8%  ▁···▁▁▂·▄▄●█ beats 36/56  avg 2.2%       24%  blunt
 <a href="https://huggingface.co/moondream/parakeet-ultra/blob/73175eb7aeb0d82f1e2a6b53b3aabc10a90bcd0b/README.md">TED-LIUM long-form WER (maker)</a>        1.9%  █·█··█·████● beats 7/7    avg 4.0%       14%  sharp · small run
-<a href="https://huggingface.co/moondream/parakeet-ultra/blob/73175eb7aeb0d82f1e2a6b53b3aabc10a90bcd0b/README.md">Granite 5.0 report · Open ASR pub…</a>    5.8%  █···█······● beats 2/2    avg 9.5%       11%  small run
+<a href="https://huggingface.co/moondream/parakeet-ultra/blob/73175eb7aeb0d82f1e2a6b53b3aabc10a90bcd0b/README.md">Granite 5.0 report · Open ASR pub…</a>    5.8%  █···█······● beats 2/2    avg 9.5%       12%  small run
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   25.6%  ▁▁···▂▁▃●▂▃▂ beats 10/21  avg 31%        11%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-ultra.json">FLEURS English test WER</a>               4.3%  ▁··▁▁▁▁▁▁▃●▁ beats 44/56  avg 5.6%       10%  blunt
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-ultra.json">FLEURS English test WER</a>               4.3%  ▁··▁▁▁▁▁▁▃●▁ beats 44/56  avg 5.6%      9.4%  blunt
 </pre>
 
 </details>
@@ -38,7 +38,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-ultra.json">transcribe.cpp model catalog · LibriSpe…</a>        3   50% ▇▇▇▇▇▇
+<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/18947cf405f957195dd457db4e34c1cff9e88889/catalog/parakeet-ultra.json">transcribe.cpp model catalog · LibriSpe…</a>        3   49% ▇▇▇▇▇▇
 <a name="card3-moondream-parakeet-cards"></a><a href="https://huggingface.co/moondream/parakeet-ultra/blob/73175eb7aeb0d82f1e2a6b53b3aabc10a90bcd0b/README.md">Moondream parakeet-ultra and parakeet-r…</a>        3   38% ▇▇▇▇▇
 <a name="speech-stt-danish-asr-ryeai-mit"></a><a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/074f06e14ee80db2951f265df9555bc5c83c295d/data/results.parquet">Danish Speech-to-Text Leaderboard</a>               1   11% ▇
 prior: pull toward the middle                        2% ▇

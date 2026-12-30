@@ -6,25 +6,25 @@
 
 Google · released 2024-01 · proprietary
 
-**score 27.4** ±3.6 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 27.6** ±3.6 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
 <sub>● marks Lumiere (T2V) among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others        rank  counts  tests
-text to video  ●▅▆▆▆█▂▄▂▄▃▁   #92 of 99*     95%      2
+task           vs the others         rank  counts  tests
+text to video  ●▅▆▆▆█▂▄▂▄▃▁   #93 of 100*     95%      2
 </pre>
 
-<details><summary>text to video · #92 of 99 · 95% of its score</summary>
+<details><summary>text to video · #93 of 100 · 95% of its score</summary>
 
 Trails [VideoCrafter1 T2V](videocrafter1-t2v.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy (human, SA=1 &amp; PC=1)</a>        9.0%  ▄●▄·▄▄█····▄ beats 1/7    medium · avg 48%     63%  sharp
-<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>   33.0%  ▅·●▅··▃█···▃ beats 2/9    medium · avg 57%     31%  at its level
+<a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#automatic-leaderboard-">VideoPhy (auto-evaluator average)</a>   33.0%  ▅·●▅··▃█···▃ beats 2/9    medium · avg 57%     32%  at its level
 </pre>
 
 </details>
@@ -37,7 +37,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-videophy-readme"></a><a href="https://github.com/Hritikbansal/videophy/blob/01d366c979e4a82875852adbf427ccc036e7373a/README.md#human-leaderboard-">VideoPhy / VideoPhy-2 official reposito…</a>        2   95% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        5% ▇
-weighted average                                   = 27.4
+weighted average                                   = 27.6
 </pre>
 
 <sub>Licences: VideoPhy / VideoPhy-2 official repository leaderboards ([MIT](../../licenses/visual-videophy-readme.txt))</sub>

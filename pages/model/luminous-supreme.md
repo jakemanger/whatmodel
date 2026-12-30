@@ -25,7 +25,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">OpenBookQA (maker)</a>                   33.0%  ▅▁▁▁●▃▆█▁▃▁▁ beats 34/108  very hard · avg 29%     17%  sharp · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">COPA (maker)</a>                         90.0%  ▁·▁▁▁▅▄█●▂▁▁ beats 54/68   easy · avg 86%          13%  sharp · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">TriviaQA (maker)</a>                     37.7%  ▁▁▂▂▄▄▃●▅█▅▃ beats 32/82   hard · avg 28%          11%  at its level · small run
-<a href="https://aleph-alpha.com/luminous-performance-benchmarks/">BoolQ (maker)</a>                        74.3%  ▁····▁▂█▆●▆▄ beats 63/103  medium · avg 70%        10%  at its level · small run
+<a href="https://aleph-alpha.com/luminous-performance-benchmarks/">BoolQ (maker)</a>                        74.3%  ▁····▁▂█▆●▆▄ beats 63/104  medium · avg 70%        10%  at its level · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">ARC Challenge (maker)</a>                44.2%  ▄▁▂▂▄▇●▅▂▃▁▁ beats 72/145  hard · avg 40%         8.5%  at its level · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">WinoGrande (maker)</a>                   70.0%  ▁▁▁▁▂▁▁▄▇●▃▁ beats 91/133  hard · avg 67%         7.6%  at its level · small run
 <a href="https://aleph-alpha.com/luminous-performance-benchmarks/">HellaSwag (maker)</a>                    59.2%  ▁▁▁▂▂▂●▆██▄▂ beats 37/137  medium · avg 56%       5.7%  at its level · small run

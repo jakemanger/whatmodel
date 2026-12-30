@@ -49,7 +49,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2023.acl-long.150.pdf">CommonsenseQA</a>                        17.9%  ●·····▂▂▃▂▄▄ beats 5/38    easy · avg 84%         1.2%  sharp · too hard for it · small run
 <a href="https://arxiv.org/html/2212.12017v3">RTE (prompted) (maker)</a>               54.2%  ▅▃·▃··●·▅▅▃█ beats 4/13    medium · avg 75%       1.1%  too hard for it · small run
 <a href="https://arxiv.org/html/2212.12017v3">Winograd Schema Challenge (WSC273…</a>   73.3%  █▃·●▃▃█▅██▅▃ beats 5/21    very easy · avg 93%    1.0%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         25.9%  ▁●▁▁▁▂▂▅█▇▅▄ beats 3/225   medium · avg 60%       0.9%  too hard for it · small run
+<a href="https://arxiv.org/html/2212.12017v3">MMLU (maker)</a>                         25.9%  ▁●▁▁▁▂▂▅█▇▆▄ beats 3/227   medium · avg 60%       0.9%  too hard for it · small run
 <a href="https://aclanthology.org/2023.emnlp-main.726.pdf">VEC embodied concepts, zero-shot …</a>   51.3%  ▁····●▁·▁·▃█ beats 1/11    hard · avg 63%         0.8%  too hard for it
 <a href="https://arxiv.org/html/2212.12017v3">BIG-Bench Hard (maker)</a>               27.9%  ▁▁●▁▂▄▅▆█▃▃▁ beats 5/156   medium · avg 61%       0.6%  sharp · too hard for it · noisy · small…
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   25.6%  ●▁▁▁▁▁▁▁▂█▅▁ beats 17/276  medium · avg 73%       0.4%  too hard for it · noisy

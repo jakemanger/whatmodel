@@ -6,7 +6,7 @@
 
 Google · released 2026-05 · proprietary
 
-**score 77.7** ±1.5 · #6 of 96 · from 5 benchmark results across 3 sources
+**score 77.1** ±1.4 · #6 of 96 · from 5 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -15,8 +15,8 @@ Google · released 2026-05 · proprietary
 <pre>
 task            vs the others       rank  counts  tests
 text to video   ▅▃▅▃▅█▂▂▁▃●▁   #3 of 72*     51%      2
-image to video  ▁▂·▃█▆▃▆▅▃●▁   #7 of 53*     39%      2
-video editing   ▄·▄▄·▄·▄●█▄▄   #6 of 11*    9.0%      1
+image to video  ▁▂·▄█▆▄▅▅▄●▁   #7 of 53*     39%      2
+video editing   ▄·▄▄·▄·▄●█▄▄   #6 of 11*    9.3%      1
 </pre>
 
 <details><summary>text to video · #3 of 72 · 51% of its score</summary>
@@ -25,7 +25,7 @@ Beats [Gemini Omni 1.1 Flash](gemini-omni-1-1-flash.md), [Kling 4.0](kling-4-0.m
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1511.1  ▂▂▃█▅·▅▂▄▄●▁ beats 43/46  avg 1162           47%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1511.1  ▂▂▃█▅·▅▂▄▄●▂ beats 43/47  avg 1167           47%  typical
 <a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   63.6%  ▅·▃█▃·▅▃▅▃▃● beats 14/14  hard · avg 45%    3.6%  blunt · at its level
 </pre>
 
@@ -37,19 +37,19 @@ Trails [MiniMax H3](minimax-h3.md), [Dreamina Seedance 2.0](seedance-2-0.md) her
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1470.3  ▁▁▁▄▇▄▇▃▃●▅▁ beats 35/44  avg 1205       28%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1286.0  ▂··▂▂▆█▆▂▂●▄ beats 17/19  avg 781        12%  sharp
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1470.3  ▁▁▁▄▇▄▇▃▃●▅▂ beats 35/45  avg 1209       28%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1286.0  ▂··▂▂▆█▆▂▂●▄ beats 17/19  avg 788        11%  sharp
 </pre>
 
 </details>
 
-<details><summary>video editing · #6 of 11 · 9.0% of its score</summary>
+<details><summary>video editing · #6 of 11 · 9.3% of its score</summary>
 
 Trails [MiniMax H3](minimax-h3.md), [Dreamina Seedance 2.5](seedance-2-5.md), [Wan 3.0](wan-3-0.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1384.4  █·▄▄·▄·█●██▄ beats 7/12   avg 1134      9.0%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1384.4  █·▄▄·▄·█●███ beats 7/13   avg 1138      9.3%  typical
 </pre>
 
 </details>
@@ -60,11 +60,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   84% ▇▇▇▇▇▇▇▇▇▇
-<a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   12% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   84% ▇▇▇▇▇▇▇▇▇▇
+<a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   11% ▇
 <a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1    4% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 77.7
+weighted average                                   = 77.1
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/world-model-physics published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-physics.txt)) · Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt))</sub>

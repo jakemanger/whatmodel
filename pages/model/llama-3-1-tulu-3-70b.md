@@ -16,17 +16,17 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁    #261 of 417     34%      3
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁    #262 of 418     34%      3
 math            ▁▂▃▆●▄█▅▂▁▁▁   #300 of 467*     27%      2
 </pre>
 
-<details><summary>chat &amp; writing · #261 of 417 · 34% of its score</summary>
+<details><summary>chat &amp; writing · #262 of 418 · 34% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md), [LFM2.5 1.2B Instruct](lfm2-5-1-2b-instruct.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run    difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1286.2  ▁▁▁▃▃▂●▇▅█▇▁ beats 114/400  avg 1267             19%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>                      1286.2  ▁▁▁▃▃▂●▇▅█▇▁ beats 114/401  avg 1267             19%  blunt
 <a href="https://arxiv.org/html/2411.15124v5">AlpacaEval 2 length-controlled (m…</a>   49.8%  ▁▁▃▄▆██●▃▃▁▁ beats 128/155  medium · avg 46%     10%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">IFEval prompt-level loose (maker)</a>    83.2%  ▁▂▁▂▁▃▁▃●▂▂▁ beats 19/26    easy · avg 79%      5.3%  small run
 </pre>
@@ -39,7 +39,7 @@ Beats [GPT-4o (2024-11-20)](gpt-4o-2024-11-20.md), [GPT-4 Turbo (2024-04-09)](gp
 
 <pre>
 test                               result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▁▃▄▄▆▇█▇● beats 200/217  very easy · avg 86%     14%  sharp · small run
+<a href="https://arxiv.org/html/2411.15124v5">GSM8K (maker)</a>                       93.5%  ▂▂▂▁▃▄▄▆▇█▇● beats 201/218  very easy · avg 86%     14%  sharp · small run
 <a href="https://arxiv.org/html/2411.15124v5">MATH (subset unspecified) (maker)</a>   63.0%  ▂▄▃▃█●▅▅▃▃▄▁ beats 38/82    medium · avg 56%        13%  at its level · small run
 </pre>
 
@@ -50,9 +50,9 @@ test                               result  vs the others in its run    difficult
 <pre>
 test                    result  vs the others in its run    difficulty        counts  why
 <a href="https://arxiv.org/html/2411.15124v5">BIG-Bench Hard (maker)</a>   85.0%  ▁▁▁▁▂▄▅▆█▃●▁ beats 145/156  easy · avg 76%       17%  sharp · small run
-<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 184/225  easy · avg 78%       14%  small run
+<a href="https://arxiv.org/html/2411.15124v5">MMLU (maker)</a>             83.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 185/227  easy · avg 78%       14%  small run
 <a href="https://arxiv.org/html/2411.15124v5">PopQA (maker)</a>            46.5%  ▁▂▁▃▃█▂█▆▅▁● beats 38/40    medium · avg 35%    5.3%  at its level · small run
-<a href="https://arxiv.org/html/2411.15124v5">DROP (maker)</a>             74.3%  ▃▅█▅·▃·▆●▂▁▃ beats 38/44    medium · avg 62%    2.0%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2411.15124v5">DROP (maker)</a>             74.3%  ▃▅█▅·▃·▇●▂▁▃ beats 39/45    medium · avg 62%    2.0%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2411.15124v5">TruthfulQA MC2 (maker)</a>   67.6%  █▇▇▄▂▄▁▆●▄▁▁ beats 69/79    medium · avg 60%    0.6%  blunt · at its level · small run
 </pre>
 
@@ -65,7 +65,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="paper-2411.15124v5"></a><a href="https://arxiv.org/html/2411.15124v5">Tülu 3: Pushing Frontiers in Open Langu…</a>        9   80% ▇▇▇▇▇▇▇▇▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   19% ▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 54.0
 </pre>

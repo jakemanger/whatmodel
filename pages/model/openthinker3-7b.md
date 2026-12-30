@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁▃▆●▇▆▅▄▂▁    #290 of 493     10%      3
-chat &amp; writing  ▁▁▁▄●▄▆█▆█▇▁   #360 of 417*    5.2%      2
+coding          ▁▁▁▃▆●█▇▅▄▂▁    #291 of 494     10%      3
+chat &amp; writing  ▁▁▁▄●▄▆█▆▇▇▁   #361 of 418*    5.2%      2
 math            ▁▂▃▆▇▄●▅▂▁▁▁    #199 of 467     37%      4
 </pre>
 
-<details><summary>coding · #290 of 493 · 10% of its score</summary>
+<details><summary>coding · #291 of 494 · 10% of its score</summary>
 
 Beats [Qwen3-VL 32B Instruct](qwen3-vl-32b-instruct.md), [Solar Open 100B (102B-A12B)](solar-open-100b.md), [GLM-4.7-Flash](glm-4-7-flash.md) here, though they rank higher overall. Trails [DeepSeek LLM 67B Chat](deepseek-llm-67b-chat.md), [Phi-3 Medium 128K Instruct](phi-3-medium-128k-instruct.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank lower overall.
 
@@ -34,7 +34,7 @@ test              result  vs the others in its run  difficulty        counts  wh
 
 </details>
 
-<details><summary>chat &amp; writing · #360 of 417 · 5.2% of its score</summary>
+<details><summary>chat &amp; writing · #361 of 418 · 5.2% of its score</summary>
 
 Trails [Granite 4.0 H 350M](granite-4-0-h-350m.md), [LFM2 350M](lfm2-350m.md), [Gemma 3 1B](gemma-3-1b.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ test                         result  vs the others in its run  difficulty       
 test                                result  vs the others in its run  difficulty        counts  why
 <a href="https://arxiv.org/html/2512.13961v2">BIG-Bench Hard</a>                       77.1%  ▄·····▄·●·██ beats 2/6    easy · avg 78%       11%  sharp · at its level
 <a href="https://arxiv.org/html/2512.13961v2">GPQA (subset unspecified)</a>            47.6%  ▃······▃·●·█ beats 3/6    hard · avg 44%       11%  sharp · at its level
-<a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 77.4%  ▄···▄··●··▄█ beats 2/6    easy · avg 77%      8.4%  at its level
+<a href="https://arxiv.org/html/2512.13961v2">MMLU</a>                                 77.4%  ▄···▄··●··▄█ beats 2/6    easy · avg 77%      8.3%  at its level
 <a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   19.8%  ▁▁▁▁●▂▂▃▄▆█▃ beats 8/97   hard · avg 32%      4.7%  blunt · at its level
 <a href="https://arxiv.org/html/2512.13961v2">AGIEval English</a>                      78.6%  ▄····●·▄▄··█ beats 1/5    easy · avg 77%      4.4%  typical
 <a href="https://arxiv.org/html/2512.13961v2">ZebraLogic</a>                           34.9%  █●····▄·▄·▄▄ beats 2/6    medium · avg 54%    3.5%  at its level

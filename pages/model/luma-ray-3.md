@@ -6,37 +6,37 @@
 
 Luma AI · released 2025-09 · proprietary
 
-**score 53.1** ±1.7 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
+**score 52.7** ±1.6 · comparison only: no current run option verified · from 3 benchmark results across 2 sources
 
 ## What it's good at
 
 <sub>● marks Ray 3 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task            vs the others        rank  counts  tests
-text to video   ▆▅▆▆▆●▂▄▂▄▃▁   #33 of 99*     63%      2
-image to video  ▁▁▁▃●▄▃▃▃▃▃▁   #51 of 78*     36%      1
+task            vs the others         rank  counts  tests
+text to video   ▆▅▆▆▆●▂▄▂▄▃▁   #34 of 100*     63%      2
+image to video  ▁▁▁▃●▄▃▃▃▃▃▁    #52 of 79*     36%      1
 </pre>
 
-<details><summary>text to video · #33 of 99 · 63% of its score</summary>
+<details><summary>text to video · #34 of 100 · 63% of its score</summary>
 
 Beats [Seedance 1.0 Pro](seedance-1-0-pro.md), [Kling O1 Pro](kling-o1-pro.md), [P-Video](p-video.md) here, though they rank higher overall.
 
 <pre>
-test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1206.2  ▂▂▃●▅·▅▂▄▄▂▁ beats 16/46  avg 1162           61%  typical
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   87.7%  ▂··▂··█▄●··▆ beats 8/11   easy · avg 85%    1.6%  blunt
+test              result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1206.2  ▂▂▃●▅·▅▂▄▄▂▂ beats 16/47  avg 1167                61%  typical
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   87.7%  ▂··▂··█▄●··▆ beats 8/11   very easy · avg 85%    1.6%  blunt
 </pre>
 
 </details>
 
-<details><summary>image to video · #51 of 78 · 36% of its score</summary>
+<details><summary>image to video · #52 of 79 · 36% of its score</summary>
 
 Trails [Cosmos3-Nano](cosmos3-nano.md), [Kling 2.1 Master](kling-2-1-master.md), [HunyuanVideo 1.5 (I2V)](hunyuanvideo-1-5-i2v.md) here, though they rank lower overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1227.2  ▁▁▁▄●▄▇▃▃█▅▁ beats 10/44  avg 1205       36%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1227.2  ▁▁▁▄●▄▇▃▃█▅▂ beats 10/45  avg 1209       36%  typical
 </pre>
 
 </details>
@@ -47,10 +47,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 53.1
+weighted average                                   = 52.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt))</sub>

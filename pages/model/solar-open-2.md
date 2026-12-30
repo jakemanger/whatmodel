@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others         rank  counts  tests
 agent tasks  ▁▁▄█▆▆●▃▅▂▁▁    #95 of 341     28%      5
-coding       ▁▁▁▃▆█▇▆●▄▂▁   #94 of 493*    8.3%      2
+coding       ▁▁▁▃▆██▇●▄▂▁   #95 of 494*    8.3%      2
 math         ▁▂▃▆▇▄█●▂▁▁▁   #90 of 467*     11%      2
 </pre>
 
@@ -27,16 +27,16 @@ Beats [GPT-5 Pro](gpt-5-pro.md), [LongCat 2.0 (1.6T-A48B)](longcat-2-0.md), [GPT
 
 <pre>
 test                            result  vs the others in its run  difficulty            counts  why
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>      28.3%  ▄········●█▄ beats 2/5    very hard · avg 5.4%    9.0%  sharp · at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Terminal-Bench Hard (maker)</a>      28.3%  ▄········●█▄ beats 2/5    very hard · avg 5.3%    9.0%  sharp · at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">APEX-Agents (pass@1) (maker)</a>     16.6%  ▄▄····▄···█● beats 5/5    very hard · avg 2.2%    8.2%  typical
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   58.2%  ▄▄▄·······●▄ beats 3/5    hard · avg 21%          4.9%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">MCP-Atlas (public set) (maker)</a>   58.2%  ▄▄▄·······●▄ beats 3/5    hard · avg 21%          4.8%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">SWE-bench Verified (maker)</a>       70.4%  ▄··········● beats 3/5    hard · avg 17%          3.8%  sharp · at its level · noisy
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">τ³-bench Banking (maker)</a>         19.6%  █·▄▄······●▄ beats 4/5    very hard · avg 5.7%    1.9%  blunt
 </pre>
 
 </details>
 
-<details><summary>coding · #94 of 493 · 8.3% of its score</summary>
+<details><summary>coding · #95 of 494 · 8.3% of its score</summary>
 
 Beats [Gemini 3.1 Pro (Preview)](gemini-3-1-pro.md), [GPT-5.2](gpt-5-2.md), [GPT-5](gpt-5.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [MiMo-V2.5-Pro (1T-A42B)](mimo-v2-5-pro.md), [MiniMax-M3](minimax-m3.md) here, though they rank lower overall.
 
@@ -65,7 +65,7 @@ test                        result  vs the others in its run  difficulty      co
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">GPQA Diamond (maker)</a>                 86.3%  █···██·█··●█ beats 4/5    hard · avg 43%           23%  sharp
-<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         28.8%  █▄······▄·●▄ beats 4/5    very hard · avg 4.9%     15%  at its level
+<a href="https://arxiv.org/html/2607.20062v2#S5.T3">Humanity's Last Exam (maker)</a>         28.8%  █▄······▄·●▄ beats 4/5    very hard · avg 4.8%     15%  at its level
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MMLU-Pro (maker)</a>                     86.2%  ▄·▄▄····▄··● beats 5/5    medium · avg 57%        7.8%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">IFBench (aggregation unspecified)…</a>   80.0%  ▄···▄▄··▄··● beats 4/5    medium · avg 45%        5.5%  typical
 <a href="https://arxiv.org/html/2607.20062v2#S5.T3">MultiChallenge (maker)</a>               61.0%  █··▄·▄·····● beats 4/5    hard · avg 26%          5.2%  at its level

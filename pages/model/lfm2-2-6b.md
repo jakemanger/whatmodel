@@ -6,7 +6,7 @@
 
 Liquid AI · released 2025-09 · 2.57B params · lfm1.0
 
-**score 43.6** ±1.3 · #535 of 772 · from 13 benchmark results across 2 sources
+**score 43.6** ±1.3 · #533 of 772 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▅▄●█▆█▇▁   #264 of 417*     11%      1
+chat &amp; writing  ▁▁▁▄▅▄●█▆▇▇▁   #265 of 418*     11%      1
 math            ▁▂▃▆●▄█▅▂▁▁▁   #334 of 467*     11%      2
 </pre>
 
-<details><summary>chat &amp; writing · #264 of 417 · 11% of its score</summary>
+<details><summary>chat &amp; writing · #265 of 418 · 11% of its score</summary>
 
 Beats [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Qwen2.5 Coder 32B Instruct](qwen2-5-coder-32b.md), [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md) here, though they rank higher overall. Trails [Flan-T5 XXL](flan-t5-xxl.md), [Granite 4.0 H 1B](granite-4-0-h-1b.md) here, though they rank lower overall.
 
@@ -47,7 +47,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run   difficulty           counts  why
-<a href="https://arxiv.org/html/2511.23404v1">MMLU (maker)</a>                         64.4%  ▄█···●·····▄ beats 3/5     easy · avg 75%          17%  at its level
+<a href="https://arxiv.org/html/2511.23404v1">MMLU (maker)</a>                         64.4%  ▄█···●·····▄ beats 3/5     easy · avg 74%          17%  at its level
 <a href="https://arxiv.org/html/2511.23404v1">GPQA Diamond (maker)</a>                 26.6%  █●····███··█ beats 1/5     very hard · avg 35%     11%  sharp · too hard for it
 <a href="https://arxiv.org/html/2511.23404v1">MMLU-Pro (maker)</a>                     26.0%  ██●···██···█ beats 2/5     medium · avg 44%        10%  typical
 <a href="https://arxiv.org/html/2511.23404v1">IFBench (aggregation unspecified)…</a>   22.2%  █··█●█··█··█ beats 2/5     hard · avg 32%         9.2%  typical

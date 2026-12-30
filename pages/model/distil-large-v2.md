@@ -6,7 +6,7 @@
 
 Hugging Face (Distil-Whisper) · released 2023-10 · 0.76B params · mit
 
-**score 46.6** ±2.2 · #122 of 174 · from 8 benchmark results across 3 sources
+**score 46.6** ±2.2 · #123 of 175 · from 8 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-long-form transcripti…  ▁▁●▁·▁▂█▄▁▁▁   #22 of 27*     17%      1
+long-form transcripti…  ▁▁●▁·▁▂█▄▁▁▁   #22 of 27*     16%      1
 </pre>
 
-<details><summary>long-form transcription · #22 of 27 · 17% of its score</summary>
+<details><summary>long-form transcription · #22 of 27 · 16% of its score</summary>
 
 Trails [STT En Conformer-Transducer Small](stt-en-conformer-transducer-small.md) here, though they rank lower overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>   14.7%  ▁▁●▁·▃▅█▆▁▂▂ beats 5/30   avg 11%        17%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>   14.7%  ▁▁●▁·▃▅█▆▁▂▂ beats 5/30   avg 11%        16%  typical
 </pre>
 
 </details>
@@ -51,7 +51,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="card2-distil-whisper-distil-large-v3-5"></a><a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">distil-whisper/distil-large-v3.5 model …</a>        5   58% ▇▇▇▇▇▇▇
+<a name="card2-distil-whisper-distil-large-v3-5"></a><a href="https://huggingface.co/distil-whisper/distil-large-v3.5/blob/728a7691f3ff1d3d971528d3203a6e9559165d41/README.md">distil-whisper/distil-large-v3.5 model …</a>        5   59% ▇▇▇▇▇▇▇
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   32% ▇▇▇▇
 <a name="speech-distil-whisper-readme-mit"></a><a href="https://github.com/huggingface/distil-whisper/blob/a66f5c85be1e32c504e8ed68df7802d2b96db4c0/README.md">huggingface/distil-whisper README (subm…</a>        1    8% ▇
 prior: pull toward the middle                        2% ▇

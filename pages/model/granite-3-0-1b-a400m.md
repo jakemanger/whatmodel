@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-coding          ▁▁▁●▆█▇▆▅▄▂▁   #463 of 493*     18%      2
-chat &amp; writing  ▁▁▁●▅▄▆█▆█▇▁   #399 of 417*    4.8%      1
+coding          ▁▁▁●▆██▇▅▄▂▁   #464 of 494*     18%      2
+chat &amp; writing  ▁▁▁●▅▄▆█▆▇▇▁   #400 of 418*    4.8%      1
 math            ▁▂●▆▇▄█▅▂▁▁▁   #439 of 467*     18%      2
 </pre>
 
-<details><summary>coding · #463 of 493 · 18% of its score</summary>
+<details><summary>coding · #464 of 494 · 18% of its score</summary>
 
 Beats [DeepSeek R1 Distill Qwen 7B](deepseek-r1-distill-qwen-7b.md), [Qwen3.5 2B](qwen3-5-2b.md), [DeepSeek R1 Distill Llama 8B](deepseek-r1-distill-llama-8b.md) here, though they rank higher overall.
 
@@ -33,7 +33,7 @@ test               result  vs the others in its run  difficulty        counts  w
 
 </details>
 
-<details><summary>chat &amp; writing · #399 of 417 · 4.8% of its score</summary>
+<details><summary>chat &amp; writing · #400 of 418 · 4.8% of its score</summary>
 
 Beats [Phi-2 (2.7B)](phi-2.md), [Nous-Hermes-13b](nous-hermes-13b.md), [Qwen1.5 4B Chat](qwen1-5-4b-chat.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md), [SmolLM2 360M Instruct](smollm2-360m.md), [Granite 4.0 350M](granite-4-0-350m.md) here, though they rank lower overall.
 

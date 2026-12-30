@@ -41,7 +41,7 @@ test                               result  vs the others in its run  difficulty 
 <a href="https://arxiv.org/html/2604.25578v1">MMLU</a>                                74.9%  ▄···▄▄·●█··█ beats 3/7    easy · avg 76%       15%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-Pro</a>                            57.6%  ▄····█·▄●·▄▄ beats 5/7    medium · avg 56%     11%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMLU-ProX-Lite (Marco)</a>              43.3%  █··▄··●··█·▄ beats 4/7    medium · avg 43%    7.6%  at its level
-<a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>       57.0%  ▃··▃▃··●···█ beats 4/7    medium · avg 58%    5.5%  at its level
+<a href="https://arxiv.org/html/2604.25578v1">GlobalMMLU (Marco evaluation)</a>       57.0%  ▃··▃▃··●···█ beats 4/7    medium · avg 58%    5.4%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">MMMLU (Marco evaluation)</a>            62.3%  ▄···▄·█·●·▄█ beats 4/7    medium · avg 60%    4.8%  at its level
 <a href="https://arxiv.org/html/2604.25578v1">AGIEval (Marco suite unspecified)</a>   49.0%  ▄··▄█▄··●··█ beats 5/7    medium · avg 47%    4.0%  blunt · at its level
 </pre>

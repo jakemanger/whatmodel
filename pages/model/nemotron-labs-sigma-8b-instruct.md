@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-11 · 8.49B params · nvidia-open-model
 
-**score 46.0** ±1.3 · #483 of 772 · from 8 benchmark results across 1 source · † no independently run results verified
+**score 46.0** ±1.3 · #484 of 772 · from 8 benchmark results across 1 source · † no independently run results verified
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ math    ▁▂▃●▇▄█▅▂▁▁▁   #358 of 467     46%      4
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">HumanEval (maker)</a>   82.5%  ▁▁▁▁▂▂▆▆█●▂▁ beats 187/210  very easy · avg 86%     14%  sharp · small run
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MBPP (maker)</a>        82.0%  ▁▁▁▃▅█▆▆▄●▂▁ beats 87/93    easy · avg 80%         6.1%  at its level · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MBPP (maker)</a>        82.0%  ▁▁▁▃▅█▆▆▄●▂▁ beats 88/94    easy · avg 80%         6.1%  at its level · small run
 </pre>
 
 </details>
@@ -36,10 +36,10 @@ Beats [GPT-4 (0613)](gpt-4-0613.md), [Athene-70B](athene-70b.md), [Llama 3 70B I
 
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">GSM8K (maker)</a>       92.0%  ▂▂▂▁▃▄▄▆▇█●▄ beats 193/217  very easy · avg 95%     16%  sharp · small run
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2024 (maker)</a>   23.3%  ▁▂·▂▁●▂▄█▅▆▁ beats 15/88    medium · avg 36%        12%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">GSM8K (maker)</a>       92.0%  ▂▂▂▁▃▄▄▆▇█●▄ beats 194/218  very easy · avg 95%     16%  sharp · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2024 (maker)</a>   23.3%  ▁▁·▂▁●▂▄█▅▅▁ beats 15/89    medium · avg 36%        12%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">AIME 2025 (maker)</a>   17.0%  ▄●·····▄▄··█ beats 1/5      medium · avg 49%        10%  sharp · at its level · noisy
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MATH-500 (maker)</a>    78.4%  ▁▃▂▃●▇▅▇█▄▂▁ beats 24/91    very easy · avg 88%    8.2%  typical
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MATH-500 (maker)</a>    78.4%  ▁▃▂▃●▆▄▆█▄▁▁ beats 25/93    very easy · avg 88%    8.2%  typical
 </pre>
 
 </details>
@@ -49,7 +49,7 @@ test               result  vs the others in its run    difficulty           coun
 <pre>
 test                               result  vs the others in its run    difficulty      counts  why
 <a href="https://arxiv.org/html/2610.02665v2#S7.T5">GPQA (subset unspecified) (maker)</a>   42.4%  ▄·●··▄·▄···█ beats 1/5      hard · avg 50%     24%  sharp
-<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MMLU (maker)</a>                        76.6%  ▁▁▁▁▁▂▂▅█●▅▄ beats 162/225  easy · avg 81%    9.1%  at its level · small run
+<a href="https://arxiv.org/html/2610.02665v2#S7.T5">MMLU (maker)</a>                        76.6%  ▁▁▁▁▁▂▂▅█●▆▄ beats 163/227  easy · avg 81%    9.1%  at its level · small run
 </pre>
 
 </details>

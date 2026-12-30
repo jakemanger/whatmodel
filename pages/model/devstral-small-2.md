@@ -6,7 +6,7 @@
 
 Mistral · released 2025-12 · 24B params · apache-2.0
 
-**score 59.7** ±1.9 · #230 of 772 · from 6 benchmark results across 4 sources
+**score 59.8** ±1.9 · #230 of 772 · from 6 benchmark results across 4 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others         rank  counts  tests
 agent tasks  ▁▁▄█▆●▅▃▅▂▁▁   #161 of 341     82%      3
-coding       ▁▁▁▃▆█▇●▅▄▂▁   #170 of 493     67%      2
+coding       ▁▁▁▃▆██●▅▄▂▁   #172 of 494     67%      2
 </pre>
 
 <details><summary>agent tasks · #161 of 341 · 82% of its score</summary>
@@ -33,7 +33,7 @@ test                            result  vs the others in its run   difficulty   
 
 </details>
 
-<details><summary>coding · #170 of 493 · 67% of its score</summary>
+<details><summary>coding · #172 of 494 · 67% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md), [Phi-4-reasoning 14B](phi-4-reasoning.md) here, though they rank lower overall.
 
@@ -66,7 +66,7 @@ source                                    results  share of the score
 <a name="paper-2607.21482v2-nextsteps-dataprep"></a><a href="https://arxiv.org/pdf/2607.21482v2">Agentic coding without the cloud: evalu…</a>        1   11% ▇
 <a name="paper-2608.18409v2-schedbench"></a><a href="https://arxiv.org/html/2608.18409v2">Improving Natural-Language Combinatoria…</a>        1    6% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 59.7
+weighted average                                   = 59.8
 </pre>
 
 <sub>Licences: mistralai/Devstral-Small-2-24B-Instruct-2512 model card ([Apache-2.0](../../licenses/cards-gap-NOTICE.txt)) · SERA: Soft-Verified Efficient Repository Agents ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Agentic coding without the cloud: evaluating open-weight LLMs on longitudinal data preparation tasks ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Improving Natural-Language Combinatorial-Optimization Accuracy in Resource-Constrained Language Models via Formal Abstractions ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

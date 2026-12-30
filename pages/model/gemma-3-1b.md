@@ -17,8 +17,8 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others         rank  counts  tests
 agent tasks     ●▁▄█▆▆▅▃▅▂▁▁   #341 of 341    2.3%      2
-coding          ▁▁▁●▆█▇▆▅▄▂▁   #471 of 493     10%      4
-chat &amp; writing  ▁▁▁▄▅●▆█▆█▇▁   #322 of 417    7.5%      4
+coding          ▁▁▁●▆██▇▅▄▂▁   #472 of 494     10%      4
+chat &amp; writing  ▁▁▁▄▅●▆█▆▇▇▁   #323 of 418    7.5%      4
 math            ▁▂▃●▇▄█▅▂▁▁▁   #404 of 467     34%      6
 </pre>
 
@@ -34,21 +34,21 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #471 of 493 · 10% of its score</summary>
+<details><summary>coding · #472 of 494 · 10% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Gemma 2B (base)](gemma-2b-base.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">HumanEval (maker)</a>                    41.5%  ▁▁▁▁▂▂●▆█▅▂▁ beats 70/210  easy · avg 84%      5.8%  sharp · at its level
-<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         35.2%  ▁▁▁●▅█▆▆▄▁▂▁ beats 10/93   easy · avg 72%      2.5%  at its level
+<a href="https://ai.google.dev/gemma/docs/core/model_card_3">MBPP (maker)</a>                         35.2%  ▁▁▁●▅█▆▆▄▂▂▁ beats 10/94   easy · avg 72%      2.5%  at its level
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">LiveCodeBench (version unspecifie…</a>    1.9%  ●···▁▁▁█▇▃▄▁ beats 0/39    hard · avg 24%      0.9%  too hard for it
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">BIRD-SQL (dev) (maker)</a>                6.4%  ●·······▂▂█▆ beats 0/11    medium · avg 44%    0.6%  typical
 </pre>
 
 </details>
 
-<details><summary>chat &amp; writing · #322 of 417 · 7.5% of its score</summary>
+<details><summary>chat &amp; writing · #323 of 418 · 7.5% of its score</summary>
 
 Beats [Ministral 3 14B Reasoning 2512](ministral-3-14b-reasoning.md), [Gemma 4 E4B](gemma-4-e4b.md), [OpenThinker3 7B](openthinker3-7b.md) here, though they rank higher overall. Trails [LFM2 350M](lfm2-350m.md) here, though they rank lower overall.
 
@@ -90,7 +90,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                         19.9%  ●▁▁▁▂▃▅▄▄▇█▃ beats 3/242   hard · avg 38%          2.1%  sharp · too hard for it · small run · s…
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   37.5%  ▂▄●▃█▄▃▆▃▅▂▂ beats 12/81   medium · avg 58%        2.0%  blunt · at its level
 <a href="https://huggingface.co/spaces/MIMIC-CDM/leaderboard/blob/43e1ef313f61a726cfa30655284333ce7cfa641c/data/leaderboards.json">MIMIC-CDM clinical decision makin…</a>   21.4%  ●······█··██ beats 0/3     medium · avg 62%        1.8%  at its level
-<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   15.7%  ▁▁▁●▁▂▂▃▄▆█▃ beats 5/97    hard · avg 32%          1.8%  blunt
+<a href="https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/blob/579abc27d8659fce3ca357ee9108d4e279fbeb38/leaderboards/Zero-Shot_leaderboard.json">BRIDGE clinical text, zero-shot a…</a>   15.7%  ▁▁▁●▁▂▂▃▄▆█▃ beats 5/97    hard · avg 32%          1.7%  blunt
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">Global-MMLU-Lite (maker)</a>             34.2%  ●···▂·▂▂▂▂██ beats 0/13    medium · avg 66%        1.7%  typical
 <a href="https://ai.google.dev/gemma/docs/core/model_card_3">FACTS Grounding (maker)</a>              36.4%  ●········▄·█ beats 0/3     easy · avg 73%          1.6%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2-1.2B/blob/40f3da0d0164913923aee9462c23077868b816a3/README.md">MMMLU</a>                                34.4%  ▄···●·▄▄··▄█ beats 1/6     medium · avg 58%        1.6%  typical

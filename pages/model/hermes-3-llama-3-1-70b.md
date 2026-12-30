@@ -35,13 +35,13 @@ test                               result  vs the others in its run    difficult
 <a href="https://huggingface.co/datasets/livebench/model_judgment/blob/5896e3b11081702c7f93f4733605fa4f5a072a11/data/leaderboard-00000-of-00001.parquet">LiveBench 2024-07-26</a>                40.1%  ▁▁▁▂▂▃▂█▆●▅▃ beats 44/61    medium · avg 40%     44%  at its level
 <a href="https://arxiv.org/pdf/2408.11857v1">BIG-Bench Hard (maker)</a>              67.8%  ▁▁▁▁▂▄▅▆●▃▃▁ beats 107/156  medium · avg 69%    9.1%  sharp · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">GPQA (subset unspecified) (maker)</a>   37.7%  ▂▁▂▂▄▃●▃▅█▃▃ beats 34/108   hard · avg 39%      9.1%  sharp · small run
-<a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                        79.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 170/225  easy · avg 79%      6.9%  at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">MMLU (maker)</a>                        79.1%  ▁▁▁▁▁▂▂▅█▇●▄ beats 171/227  easy · avg 79%      6.9%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">ARC Challenge (maker)</a>               65.5%  ▄▁▂▂▄▇█●▂▃▁▁ beats 114/145  medium · avg 69%    6.7%  sharp · at its level · small run
-<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                    47.2%  ▁▁·▁▁▁●▂▄▅█▁ beats 43/203   medium · avg 49%    5.6%  at its level · small run
+<a href="https://arxiv.org/pdf/2408.11857v1">MMLU-Pro (maker)</a>                    47.2%  ▁▁·▁▁▁●▂▄▅█▁ beats 43/205   medium · avg 49%    5.6%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">WinoGrande (maker)</a>                  83.2%  ▁▁▁▁▂▁▁▄▇█▃● beats 130/133  easy · avg 84%      3.9%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">OpenBookQA (maker)</a>                  49.4%  ▅▁▁▁▃▃▆●▁▃▁▁ beats 69/108   hard · avg 51%      3.5%  at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">HellaSwag (maker)</a>                   88.2%  ▁▁▁▂▂▂▄▆██▄● beats 134/137  easy · avg 88%      2.9%  small run
-<a href="https://arxiv.org/pdf/2408.11857v1">BoolQ (maker)</a>                       88.0%  ▁····▁▂█▆▅▆● beats 98/103   easy · avg 88%      2.8%  small run
+<a href="https://arxiv.org/pdf/2408.11857v1">BoolQ (maker)</a>                       88.0%  ▁····▁▂█▆▅▆● beats 99/104   easy · avg 88%      2.8%  small run
 <a href="https://arxiv.org/pdf/2408.11857v1">MuSR (maker)</a>                        50.7%  █······█···● beats 2/2      medium · avg 52%    1.6%  blunt · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">PIQA (maker)</a>                        84.4%  ▁▁▂▂▄▆█▄●▁·▁ beats 121/127  easy · avg 85%      1.1%  blunt · at its level · small run
 <a href="https://arxiv.org/pdf/2408.11857v1">TruthfulQA MC2 (maker)</a>              63.3%  █▇▇▄▂▄▁●▅▄▁▁ beats 57/79    medium · avg 60%    0.3%  blunt · at its level · small run

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others          rank  counts  tests
 agent tasks  ●▁▄█▆▆▅▃▅▂▁▁   #340 of 341*     50%      2
-coding       ▁▁▁●▆█▇▆▅▄▂▁    #469 of 493     24%      4
+coding       ▁▁▁●▆██▇▅▄▂▁    #470 of 494     24%      4
 </pre>
 
 <details><summary>agent tasks · #340 of 341 · 50% of its score</summary>
@@ -32,7 +32,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #469 of 493 · 24% of its score</summary>
+<details><summary>coding · #470 of 494 · 24% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall.
 

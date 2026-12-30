@@ -6,7 +6,7 @@
 
 HiDream · proprietary
 
-**score 73.2** ±2.7 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 72.7** ±2.7 · comparison only: no current run option verified · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,16 +14,16 @@ HiDream · proprietary
 
 <pre>
 task            vs the others        rank  counts  tests
-image to video  ▁▁▁▃█▄▃▃▃●▃▁   #12 of 78*     97%      1
+image to video  ▁▁▁▃█▄▃▃▃●▃▁   #13 of 79*     97%      1
 </pre>
 
-<details><summary>image to video · #12 of 78 · 97% of its score</summary>
+<details><summary>image to video · #13 of 79 · 97% of its score</summary>
 
-Beats [Grok Imagine Video 1.5](grok-imagine-video-1-5.md), [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall.
+Beats [HappyHorse 1.1](happyhorse-1-1.md), [Grok Imagine Video 1.5](grok-imagine-video-1-5.md) here, though they rank higher overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1457.1  ▁▁▁▄▇▄▇▃▃●▅▁ beats 34/44  avg 1205       97%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1457.1  ▁▁▁▄▇▄▇▃▃●▅▂ beats 34/45  avg 1209       97%  typical
 </pre>
 
 </details>
@@ -34,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          1   97% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             3% ▇
-weighted average                        = 73.2
+weighted average                        = 72.7
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

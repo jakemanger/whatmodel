@@ -6,21 +6,21 @@
 
 NVIDIA · released 2025-12 · 14B params · nvidia-open-model-license
 
-**score 45.7** ±2.8 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
+**score 45.5** ±2.8 · comparison only: no current run option verified · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
 <sub>● marks Cosmos-Predict2.5-14B among every model on that task or test, worst to best.</sub>
 
 <pre>
-task            vs the others        rank  counts  tests
-text to video   ▆▅▆▆●█▂▄▂▄▃▁   #57 of 99*     32%      1
-image to video  ▁▁▁●█▄▃▃▃▃▃▁   #63 of 78*     55%      2
+task            vs the others         rank  counts  tests
+text to video   ▆▅▆▆●█▂▄▂▄▃▁   #58 of 100*     32%      1
+image to video  ▁▁▁▃●▄▃▃▃▃▃▁    #64 of 79*     55%      2
 </pre>
 
-<details><summary>text to video · #57 of 99 · 32% of its score</summary>
+<details><summary>text to video · #58 of 100 · 32% of its score</summary>
 
-Beats [Wan 2.2 TI2V 5B](wan-2-2-5b.md) here, though they rank higher overall. Trails [CogVideoX-5B](cogvideox-5b.md), [Hailuo 01 (MiniMax video-01 / I2V-01)](hailuo-01.md), [Cosmos-1.0-Diffusion-7B-Text2World](cosmos-1-0-diffusion-7b-text2world.md) here, though they rank lower overall.
+Beats [Wan 2.2 TI2V 5B](wan-2-2-5b.md) here, though they rank higher overall. Trails [CogVideoX-5B](cogvideox-5b.md), [Hailuo 01 (MiniMax video-01 / I2V-01)](hailuo-01.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
@@ -29,14 +29,14 @@ test                                result  vs the others in its run  difficulty
 
 </details>
 
-<details><summary>image to video · #63 of 78 · 55% of its score</summary>
+<details><summary>image to video · #64 of 79 · 55% of its score</summary>
 
 Beats [Wan 2.2 A14B](wan-2-2-a14b.md), [LTX-2](ltx-2.md) here, though they rank higher overall. Trails [Hailuo 01 (MiniMax video-01 / I2V-01)](hailuo-01.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty           counts  why
 <a href="https://arxiv.org/html/2605.23699v1#S4.T1">CRONOS counterfactual rigid-body …</a>    8.0%  █·····●··█·█ beats 1/3    very hard · avg 13%     30%  sharp
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   83.0%  ▄·●··▄··▄▄▄█ beats 2/8    easy · avg 85%          25%  typical
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   83.0%  ▄·●··▄··▄▄▄█ beats 2/8    very easy · avg 85%     25%  typical
 </pre>
 
 </details>
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluatio…</a>   58.2%  █▄▄··●···▄·█ beats 4/7    medium · avg 58%    9.0%  blunt · at its level
+<a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround physics human evaluatio…</a>   58.2%  █▄▄··●···▄·█ beats 4/7    medium · avg 58%    9.1%  blunt · at its level
 </pre>
 
 </details>
@@ -56,11 +56,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-cosmos3-report"></a><a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos 3: Omnimodal World Models for Ph…</a>        2   57% ▇▇▇▇▇▇▇
+<a name="visual-cosmos3-report"></a><a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos 3: Omnimodal World Models for Ph…</a>        2   58% ▇▇▇▇▇▇▇
 <a name="visual-cronos-ccby"></a><a href="https://arxiv.org/html/2605.23699v1#S4.T1">CRONOS: Benchmarking Counterfactual Phy…</a>        1   30% ▇▇▇▇
 <a name="visual-phyground"></a><a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround: Benchmarking Physical Reason…</a>        1    9% ▇
 prior: pull toward the middle                        3% ▇
-weighted average                                   = 45.7
+weighted average                                   = 45.5
 </pre>
 
 <sub>Licences: Cosmos 3: Omnimodal World Models for Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · CRONOS: Benchmarking Counterfactual Physical Consistency in Video Models ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · PhyGround: Benchmarking Physical Reasoning in Generative World Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

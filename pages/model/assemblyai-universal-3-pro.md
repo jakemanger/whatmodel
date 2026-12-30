@@ -46,8 +46,8 @@ test                       result  vs the others in its run  difficulty  counts 
 test                                result  vs the others in its run  difficulty      counts  why
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.2%  ▁▁▁▃··▁▁▂██● beats 76/86  avg 8.0%           13%  blunt
 <a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    9.4%  ●▃▃▅▃···▃··▃ beats 2/9    avg 14%            10%  typical
-<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   84.5%  ▄···●··▄▄▄·█ beats 1/6    easy · avg 78%    9.3%  typical
-<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    4.3%  ▄·▄·▄·▄█···● beats 6/6    avg 12%           7.0%  typical
+<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch canonical …</a>   84.5%  ▄···●··▄▄▄·█ beats 1/6    easy · avg 78%    9.4%  typical
+<a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    4.3%  ▄·▄·▄·▄█···● beats 6/6    avg 12%           7.1%  typical
 </pre>
 
 </details>

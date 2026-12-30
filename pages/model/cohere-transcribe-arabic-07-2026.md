@@ -6,7 +6,7 @@
 
 Cohere · released 2026-07 · 2.07B params · apache-2.0
 
-**score 62.4** ±3.0 · #23 of 174 · from 4 benchmark results across 3 sources
+**score 62.4** ±3.1 · #24 of 175 · from 4 benchmark results across 3 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

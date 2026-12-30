@@ -22,9 +22,9 @@ Score within the [LAMBADA (OpenAI version), last-word accuracy](https://whatmode
 
 <pre>
 test                                result  vs the others in its run    difficulty            counts  why
-<a href="https://arxiv.org/html/2203.15556v1">MMLU (maker)</a>                         67.6%  ▁▁▁▁▁▂▂▅●▇▅▄ beats 124/225  very hard · avg 31%      31%  sharp · at its level · small run
+<a href="https://arxiv.org/html/2203.15556v1">MMLU (maker)</a>                         67.6%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 124/227  very hard · avg 31%      31%  sharp · at its level · small run
 <a href="https://arxiv.org/html/2203.15556v1">WinoGrande (maker)</a>                   74.9%  ▁▁▁▁▂▁▁▄▇█●▁ beats 113/133  hard · avg 58%          8.7%  at its level · small run
-<a href="https://arxiv.org/html/2203.15556v1">BoolQ (maker)</a>                        83.7%  ▁····▁▂█▆▅●▄ beats 86/103   hard · avg 64%          8.7%  at its level · small run
+<a href="https://arxiv.org/html/2203.15556v1">BoolQ (maker)</a>                        83.7%  ▁····▁▂█▆▅●▄ beats 87/104   hard · avg 64%          8.7%  at its level · small run
 <a href="https://arxiv.org/html/2203.15556v1">TriviaQA (maker)</a>                     67.0%  ▁▁▂▂▄▄▃▆▅●▅▃ beats 63/82    hard · avg 25%          8.5%  at its level · small run
 <a href="https://arxiv.org/html/2203.15556v1">Natural Questions (closed book) (…</a>   16.6%  ▂▁▁▁▂▄▄▃●█▅▁ beats 36/68    very hard · avg 3.3%    8.5%  small run
 <a href="https://arxiv.org/html/2203.15556v1">HellaSwag (maker)</a>                    80.8%  ▁▁▁▂▂▂▄▆█●▄▂ beats 115/137  medium · avg 55%        8.2%  small run

@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▅██▆●▃▂▁   #143 of 593*     92%      1
+coding  ▁▁▁▃▅▇█▆●▃▂▁   #144 of 594*     92%      1
 </pre>
 
-<details><summary>coding · #143 of 593 · 92% of its score</summary>
+<details><summary>coding · #144 of 594 · 92% of its score</summary>
 
 Beats [Grok 4.20 (0309 reasoning)](grok-4-20.md), [Grok 4.3](grok-4-3.md), [o3](o3.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [o1 (2024-12-17)](o1-2024-12-17.md), [o4-mini](o4-mini.md) here, though they rank lower overall.
 

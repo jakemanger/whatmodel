@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃▆█▇●▅▄▂▁   #195 of 493*    3.7%      1
+coding  ▁▁▁▃▆██●▅▄▂▁   #196 of 494*    3.7%      1
 math    ▁▂▃▆▇●█▅▂▁▁▁    #215 of 467     59%      3
 </pre>
 
-<details><summary>coding · #195 of 493 · 3.7% of its score</summary>
+<details><summary>coding · #196 of 494 · 3.7% of its score</summary>
 
 Beats [Gemini 2.5 Pro](gemini-2-5-pro.md), [Gemini 3.1 Flash-Lite](gemini-3-1-flash-lite.md), [Grok 4.1 Fast (Reasoning)](grok-4-1-fast-reasoning.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -37,8 +37,8 @@ Beats [MiniMax-M2.1](minimax-m2-1.md), [Mistral Medium 3.5 (128B)](mistral-mediu
 
 <pre>
 test               result  vs the others in its run   difficulty           counts  why
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2024 (maker)</a>   68.0%  ▁▂·▂▁▂▂●█▅▆▁ beats 36/88   medium · avg 58%        25%  sharp · at its level · several runs
-<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">MATH-500 (maker)</a>    90.6%  ▁▃▂▃▆▇●▇█▄▂▁ beats 46/91   very easy · avg 86%     18%  several runs
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2024 (maker)</a>   68.0%  ▁▁·▂▁▂▂●█▅▅▁ beats 36/89   medium · avg 58%        25%  sharp · at its level · several runs
+<a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">MATH-500 (maker)</a>    90.6%  ▁▃▂▃▆▆●▆█▄▁▁ beats 47/93   very easy · avg 86%     18%  several runs
 <a href="https://huggingface.co/open-thoughts/OpenThinker2-32B/blob/0aefafe3ee27e073e14fb94a0563795fddf38c50/README.md">AIME 2025 (maker)</a>   49.3%  ▁·▁▁▂▃●▇█▆▃▂ beats 37/144  medium · avg 38%        17%  sharp · at its level
 </pre>
 

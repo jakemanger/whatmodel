@@ -6,7 +6,7 @@
 
 Show Lab / NUS · released 2023-10 · 6B params · cc-by-nc-4.0
 
-**score 26.4** ±2.3 · #92 of 96 · from 4 benchmark results across 1 source
+**score 26.7** ±2.3 · #92 of 96 · from 4 benchmark results across 1 source
 
 ## What it's good at
 
@@ -23,10 +23,10 @@ Beats [Open-Sora 1.2](open-sora-1-2.md) here, though they rank higher overall.
 
 <pre>
 test                                     result  vs the others in its run  difficulty                counts  why
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     53.74 / 100  ▄····▄█●··▄▄ beats 5/7    easy · avg 84.19 / 100       26%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     52.19 / 100  ●█·····▄·█▄▄ beats 0/7    very easy · avg 87.03 /…     25%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  60.83 / 100  ▄···▄▄▄▄●··█ beats 5/7    very easy · avg 87.85 /…     24%  at its level
-<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  62.07 / 100  ▂··▂▂·····▂● beats 7/7    very easy · avg 87.07 /…     23%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 motion quality</a>     53.74 / 100  ▄····▄█●··▄▄ beats 5/7    easy · avg 83.92 / 100       26%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 visual quality</a>     52.19 / 100  ●█·····▄·█▄▄ beats 0/7    very easy · avg 86.79 /…     25%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 temporal consist…</a>  60.83 / 100  ▄···▄▄▄▄●··█ beats 5/7    very easy · avg 87.61 /…     24%  at its level
+<a href="https://arxiv.org/html/2310.11440v3">EvalCrafter 2023 text-video align…</a>  62.07 / 100  ▂··▂▂·····▂● beats 7/7    very easy · avg 86.83 /…     23%  at its level
 </pre>
 
 </details>
@@ -39,7 +39,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-evalcrafter-2023"></a><a href="https://arxiv.org/html/2310.11440v3">EvalCrafter: original 2023 text-to-vide…</a>        4   98% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 26.4
+weighted average                                   = 26.7
 </pre>
 
 <sub>Licences: EvalCrafter: original 2023 text-to-video evaluations ([CC-BY-4.0](../../licenses/visual-evalcrafter-2023.txt))</sub>

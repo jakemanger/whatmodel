@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others          rank  counts  tests
-coding  ▁▁▁▃●█▇▆▅▄▂▁   #377 of 493*     18%      1
+coding  ▁▁▁▃●██▇▅▄▂▁   #378 of 494*     18%      1
 math    ▁▂▃▆●▄█▅▂▁▁▁   #325 of 467*     21%      1
 </pre>
 
-<details><summary>coding · #377 of 493 · 18% of its score</summary>
+<details><summary>coding · #378 of 494 · 18% of its score</summary>
 
 Beats [LFM2.5 2.6B](lfm2-5-2-6b.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [Qwen3-VL 2B Thinking](qwen3-vl-2b-thinking.md) here, though they rank higher overall.
 

@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task    vs the others      rank  counts  tests
 coding  ●··········█    #2 of 2     25%      3
-math    ●··········█   #2 of 2*     28%      2
+math    ●··········█   #2 of 2*     29%      2
 </pre>
 
 <details><summary>coding · #2 of 2 · 25% of its score</summary>
@@ -25,13 +25,13 @@ math    ●··········█   #2 of 2*     28%      2
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">HumanEval (maker)</a>                    66.5%  ▁▁▁▁▂▂▆▆●▅▂▁ beats 128/210  easy · avg 80%     14%  sharp · at its level · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (maker)</a>                         56.6%  ▁▁▁▃▅█●▆▄▁▂▁ beats 54/93    easy · avg 70%    6.9%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MBPP (maker)</a>                         56.6%  ▁▁▁▃▅█●▆▄▂▂▁ beats 54/94    easy · avg 70%    6.9%  at its level · small run
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">LiveCodeBench v5 (window unspecif…</a>   18.6%  ●▃·····▃█··▅ beats 0/7      hard · avg 34%    4.4%  small run
 </pre>
 
 </details>
 
-<details><summary>math · #2 of 2 · 28% of its score</summary>
+<details><summary>math · #2 of 2 · 29% of its score</summary>
 
 <pre>
 test               result  vs the others in its run  difficulty      counts  why
@@ -46,8 +46,8 @@ test               result  vs the others in its run  difficulty      counts  why
 <pre>
 test                                result  vs the others in its run   difficulty        counts  why
 <a href="https://huggingface.co/spaces/opll-org/Open-Persian-LLM-Leaderboard/blob/0167a4aa7f90054c5d24c3ec8fd2ea89f0a60365/leaderboard_data.jsonl">Open Persian LLM Leaderboard v2 a…</a>   52.0%  ▂▄▂▃█●▃▆▃▅▂▂ beats 36/81   medium · avg 58%     11%  blunt · at its level
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU (maker)</a>                         60.1%  ▁▁▁▁▁▂▂▅●▇▅▄ beats 90/225  medium · avg 72%     10%  at its level · small run
-<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU-Pro (maker)</a>                     40.5%  ▁▁·▁▁▁●▂▄▅█▁ beats 28/203  medium · avg 55%    8.0%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU (maker)</a>                         60.1%  ▁▁▁▁▁▂▂▅●▇▆▄ beats 90/227  medium · avg 72%     10%  at its level · small run
+<a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">MMLU-Pro (maker)</a>                     40.5%  ▁▁·▁▁▁●▂▄▅█▁ beats 28/205  medium · avg 55%    8.0%  at its level · small run
 <a href="https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/788e0e7aa84b7dee80fc3aa3960beafb9e508ec9/data/leaderboard.csv.gz">Open PT-LLM Leaderboard average (…</a>   56.3%  ▃▁▁▁▁▁▁▁●█▅▁ beats 80/276  medium · avg 73%    5.2%  at its level · noisy
 <a href="https://ai.google.dev/gemma/docs/gemma-3n/model_card">Global-MMLU (maker)</a>                  55.1%  ●▄▂▂···▂▂▄█▄ beats 1/15    medium · avg 65%    4.5%  at its level · small run
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   66.4%  ▃·▁▁▂▁▂▅●▇▄▁ beats 42/100  medium · avg 68%    4.1%  sharp · at its level · noisy

@@ -26,9 +26,9 @@ web search   ●··········█   #2 of 2*    3.6%      1
 
 <pre>
 test                        result  vs the others in its run   difficulty        counts  why
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">Terminal-Bench 2.1 (maker)</a>   31.8%  ▁·▁·▁▁▄●▅█▇█ beats 16/85   hard · avg 23%       17%  at its level · several runs
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">Terminal-Bench 2.1 (maker)</a>   31.8%  ▁·▁·▁▁▄●▅▇▆█ beats 16/87   hard · avg 23%       17%  at its level · several runs
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">τ²-bench Telecom (maker)</a>     93.9%  ▁·▄█▆▄▂▃●▂▃▁ beats 77/93   easy · avg 81%       11%  sharp · small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">τ³-bench Banking (maker)</a>     38.7%  ▂▂▂▆▆▅▃▆█▅●▂ beats 30/33   hard · avg 18%      6.4%  sharp · at its level · small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">τ³-bench Banking (maker)</a>     38.7%  ▂▂▂█▆▃▅█▆▅●▃ beats 30/34   hard · avg 18%      6.4%  sharp · at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">τ²-bench Airline (maker)</a>     75.3%  ▁▁▁▁▃▂▁█▄▂▁● beats 47/47   medium · avg 64%    5.0%  small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">SWE-bench Verified (maker)</a>   64.0%  ▁▁▁▁▁▁▂▄●▆▁▁ beats 74/152  medium · avg 56%    4.8%  at its level · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">τ²-bench Retail (maker)</a>      70.8%  ▁····▂▁▃▆●▃▁ beats 27/48   medium · avg 61%    4.3%  at its level · small run
@@ -52,7 +52,7 @@ test                                result  vs the others in its run   difficult
 
 <pre>
 test               result  vs the others in its run    difficulty           counts  why
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">AIME 2026 (maker)</a>   95.6%  ▁▁▁▁▂▁▆█●▂·▁ beats 59/65    very easy · avg 91%    6.2%  maxed out · small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">AIME 2026 (maker)</a>   95.6%  ▁▁▁▁▂▁▆█●▂·▁ beats 60/66    very easy · avg 91%    6.2%  maxed out · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">AIME 2025 (maker)</a>   95.6%  ▁·▁▁▂▃▅▇█▆▃● beats 139/144  very easy · avg 92%    6.0%  maxed out · small run
 </pre>
 
@@ -71,11 +71,11 @@ test                result  vs the others in its run  difficulty      counts  wh
 
 <pre>
 test                                result  vs the others in its run    difficulty      counts  why
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">IFBench prompt-level (loose) (mak…</a>   78.8%  ▃·······▂█●▅ beats 9/13     easy · avg 66%    9.1%  sharp · small run
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">IFBench prompt-level (loose) (mak…</a>   78.8%  ▃·····▂·▂█●▅ beats 10/14    easy · avg 66%    9.1%  sharp · small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini/blob/ac68e8c826de5646c44fd1f5e1ecb5e02bb6781f/README.md">GPQA Diamond (maker)</a>                 85.6%  ▁▁▁▁▁▃▄▆▇●█▂ beats 249/374  easy · avg 80%    5.0%  blunt · small run · several runs
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">FRAMES (maker)</a>                       71.3%  ▄···●▄··▄··█ beats 1/6      easy · avg 67%    4.6%  small run
 <a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1/blob/bedf8f6910453e42025b63ce207366ecd13b8609/README.md">BeyondAIME (maker)</a>                   81.1%  ▄▂·▂▄▂▄█▆▄▂● beats 19/20    easy · avg 72%    4.2%  small run
-<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md">MMLU-Pro (maker)</a>                     80.0%  ▁▁·▁▁▁▃▂▄▅●▁ beats 134/203                       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-1/blob/89dc958db810bb8d6371403b129b246d88095ddb/README.md">MMLU-Pro (maker)</a>                     80.0%  ▁▁·▁▁▁▃▂▄▅●▁ beats 136/205                       —  not counted yet: no other model in the …
 </pre>
 
 </details>

@@ -6,7 +6,7 @@
 
 Lightricks · released 2025-10 · 19B params · ltx-2-community
 
-**score 47.9** ±1.6 · #57 of 96 · from 4 benchmark results across 3 sources
+**score 47.6** ±1.6 · #57 of 96 · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -15,7 +15,7 @@ Lightricks · released 2025-10 · 19B params · ltx-2-community
 <pre>
 task            vs the others        rank  counts  tests
 text to video   ▅▃▅▃●█▂▂▁▃▃▁   #38 of 72*     63%      2
-image to video  ▁▂·●█▆▃▆▅▃▆▁   #50 of 53*     33%      1
+image to video  ▁▂·●█▆▄▅▅▄▆▁   #50 of 53*     33%      1
 </pre>
 
 <details><summary>text to video · #38 of 72 · 63% of its score</summary>
@@ -24,8 +24,8 @@ Beats [Wan 2.2 A14B](wan-2-2-a14b.md) here, though they rank higher overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1156.1  ▂▂●█▅·▅▂▄▄▂▁ beats 7/46   avg 1162       56%  typical
-<a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradle…</a>  1479.0  █···█●·█··██ beats 2/5    avg 1484      6.8%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1156.1  ▂▂●█▅·▅▂▄▄▂▂ beats 7/47   avg 1167       56%  typical
+<a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen human preference (Bradle…</a>  1479.0  █···█●·█··██ beats 2/5    avg 1487      6.6%  typical
 </pre>
 
 </details>
@@ -36,7 +36,7 @@ Trails [Wan 2.1 I2V Turbo](wan-2-1-i2v-turbo.md), [HunyuanVideo-I2V](hunyuanvide
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1161.3  ▁▁▁●▇▄▇▃▃█▅▁ beats 3/44   avg 1205       33%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1161.3  ▁▁▁●▇▄▇▃▃█▅▂ beats 3/45   avg 1209       33%  typical
 </pre>
 
 </details>
@@ -56,11 +56,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   89% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   89% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-worldjen"></a><a href="https://arxiv.org/html/2605.03475v2#S5.T1">WorldJen: An End-to-End Multi-Dimension…</a>        1    7% ▇
 <a name="visual-phyground"></a><a href="https://arxiv.org/html/2605.10806v1#S4.T2">PhyGround: Benchmarking Physical Reason…</a>        1    3% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 47.9
+weighted average                                   = 47.6
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · WorldJen: An End-to-End Multi-Dimensional Benchmark for Generative Video Models ([CC-BY-4.0](../../licenses/visual-worldjen.txt)) · PhyGround: Benchmarking Physical Reasoning in Generative World Models ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

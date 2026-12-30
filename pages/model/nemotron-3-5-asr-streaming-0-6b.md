@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-05 · 0.64B params · openmdw-1.1
 
-**score 42.5** ±2.4 · #140 of 174 · from 9 benchmark results across 5 sources
+**score 42.5** ±2.5 · #141 of 175 · from 9 benchmark results across 5 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -24,12 +24,12 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 test                                result  vs the others in its run  difficulty  counts  why
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/nemotron-3.5-asr-streaming-0.6b.json">LibriSpeech test-clean WER</a>            3.0%  ▁···▁▁▂·●▄██ beats 11/56  avg 2.2%       29%  blunt · several runs
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   47.4%  ▁▁···●▁▃█▂▃▂ beats 2/21   avg 31%        11%  blunt
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/nemotron-3.5-asr-streaming-0.6b.json">FLEURS English test WER</a>               7.9%  ▁··▁▁▁▁●▁▃█▁ beats 8/56   avg 5.6%       10%  blunt
 <a href="https://github.com/Picovoice/speech-to-text-benchmark/blob/aea7914706d44d3163c1c0283e05700900abe7af/README.md">Picovoice STT benchmark · English…</a>    7.8%  █·█···▄▄▄··● beats 7/7    avg 7.8%       10%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/nemotron-3.5-asr-streaming-0.6b.json">FLEURS English test WER</a>               7.9%  ▁··▁▁▁▁●▁▃█▁ beats 8/56   avg 5.6%       10%  blunt
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/nemotron-3.5-asr-streaming-0.6b.json">FLEURS Mandarin test error rate</a>      18.9%  ▂▂··▂●▂▂·▆██ beats 4/17   avg 11%        10%  blunt
 <a href="https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard/blob/667db1e1e40c38f1c5667f7dca1a90eac113231d/app.py">Open Universal Arabic ASR Leaderb…</a>   35.9%  ▃▁▄▅●▄▁▄▁·▃▃ beats 15/27  avg 38%       9.4%  blunt
-<a href="https://arxiv.org/html/2609.02812v2">GigaSpeech test WER</a>                  11.8%  ▁····▁·●█▅▂▁ beats 2/18   avg 9.5%      8.9%  small run
-<a href="https://arxiv.org/html/2609.02812v2">LibriSpeech test-other WER</a>            6.8%  ▁···▁▁▁●▆█▆▂ beats 8/59   avg 4.6%      8.9%  small run
+<a href="https://arxiv.org/html/2609.02812v2">GigaSpeech test WER</a>                  11.8%  ▁····▁·●█▅▂▁ beats 2/18   avg 9.5%      9.0%  small run
+<a href="https://arxiv.org/html/2609.02812v2">LibriSpeech test-other WER</a>            6.8%  ▁···▁▁▁●▆█▆▂ beats 8/59   avg 4.5%      9.0%  small run
 </pre>
 
 </details>

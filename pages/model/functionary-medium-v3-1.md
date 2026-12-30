@@ -6,7 +6,7 @@
 
 MeetKai · released 2024-08 · 70.55B params · mit
 
-**score 57.3** ±5.9 · #300 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 57.3** ±6.0 · #300 of 1006 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 

@@ -6,7 +6,7 @@
 
 OpenAI · released 2025-03 · proprietary
 
-**score 54.6** ±1.8 · #75 of 174 · from 16 benchmark results across 4 sources
+**score 54.6** ±1.8 · #76 of 175 · from 16 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -55,11 +55,11 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2602.11298v1">Voxtral report · English short-fo…</a>    7.9%  █··█·●·····█ beats 2/3     avg 11%       7.4%  typical
 <a href="https://arxiv.org/html/2507.13264v1">Earnings-22 10-minute long-form W…</a>   12.3%  █····█·●···█ beats 2/3     avg 19%       7.2%  typical
 <a href="https://arxiv.org/html/2507.13264v1">GigaSpeech test WER</a>                  14.8%  ▁····●·▁█▅▂▁ beats 1/18    avg 17%       6.7%  typical
-<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   22.2%  ▁▁···▂▁▃█●▃▂ beats 15/21   avg 31%       6.2%  blunt
+<a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   22.2%  ▁▁···▂▁▃█●▃▂ beats 15/21   avg 31%       6.1%  blunt
 <a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-other WER</a>            4.7%  ▁···▁▁▁▆●█▆▂ beats 29/59   avg 5.6%      6.1%  typical
 <a href="https://arxiv.org/html/2507.13264v1">VoxPopuli English test WER</a>            7.3%  ▅▂●█▅▃·····▂ beats 4/17    avg 10%       3.7%  typical
 <a href="https://arxiv.org/html/2507.13264v1">LibriSpeech test-clean WER</a>            1.9%  ▁·▁·▁▁▁▂▅●█▃ beats 62/105  avg 2.2%      1.8%  blunt
-<a href="https://arxiv.org/html/2507.13264v1">FLEURS English test WER</a>               3.2%  ▁··▁▁▁▁▂▄█●▁ beats 65/69   avg 4.6%      1.6%  blunt
+<a href="https://arxiv.org/html/2507.13264v1">FLEURS English test WER</a>               3.2%  ▁··▁▁▁▁▂▄█●▂ beats 65/71   avg 4.6%      1.6%  blunt
 </pre>
 
 </details>

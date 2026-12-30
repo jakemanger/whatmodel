@@ -6,7 +6,7 @@
 
 Alibaba (Qwen) · released 2026-01 · 0.94B params · apache-2.0
 
-**score 53.4** ±1.4 · #86 of 174 · from 23 benchmark results across 8 sources
+**score 53.4** ±1.4 · #87 of 175 · from 23 benchmark results across 8 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -35,12 +35,12 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-0.6b.json">LibriSpeech test-clean WER</a>            2.1%  ▁···▁▁▂·▄●██ beats 23/56  avg 2.2%       10%  blunt · several runs
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-0.6b.json">LibriSpeech test-clean WER</a>            2.1%  ▁···▁▁▂·▄●██ beats 23/56  avg 2.2%      9.5%  blunt · several runs
 <a href="https://github.com/huggingface/open_asr_leaderboard/blob/16743c6dabc69abcb8fd5bf529a95e3c6c16ac3c/scripts/data/en_shortform.csv">Open ASR English short-form WER (…</a>    6.4%  ▁▁▁▃··▁▁▂██● beats 70/86  avg 8.0%      6.4%  blunt
 <a href="https://arxiv.org/html/2607.14846v1/avg_wer_bar_top10.svg">RW-Voice-EQ ASR · 4 real-world En…</a>    8.8%  █▃▃●▃···▃··▃ beats 5/9    avg 14%       5.2%  typical
-<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-0.6b.json">FLEURS Mandarin test error rate</a>       7.6%  ▂▂··▂▄▂▂·▆█● beats 16/17  avg 11%       4.8%  blunt · several runs
 <a href="https://huggingface.co/spaces/Reza2kn/PersianASR-TrippleThreat/blob/63e7e3f8b3754a92d6c0ac2a9db84344cf7e49bb/results.json">Persian ASR Triple Threat · Visua…</a>   52.2%  ●·········██ beats 0/2    avg 38%       4.7%  sharp · noisy · small run
-<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">Multilingual LibriSpeech English …</a>    6.0%  ●······█·█·█ beats 0/3    avg 7.2%      4.3%  typical
+<a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-0.6b.json">FLEURS Mandarin test error rate</a>       7.6%  ▂▂··▂▄▂▂·▆█● beats 16/17  avg 11%       4.7%  blunt · several runs
+<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">Multilingual LibriSpeech English …</a>    6.0%  ●······█·█·█ beats 0/3    avg 7.2%      4.4%  typical
 <a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/qwen3-asr-0.6b.json">FLEURS English test WER</a>               4.2%  ▁··▁▁▁▁▁▁▃●▁ beats 46/56  avg 5.6%      4.1%  blunt · several runs
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">AISHELL-2 test error rate (maker)</a>     3.1%  █··█·····●·█ beats 2/3    avg 5.3%      4.0%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">WenetSpeech test_net error rate (…</a>    6.0%  █···█·····●█ beats 2/3    avg 12%       4.0%  typical
@@ -51,7 +51,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">Common Voice Mandarin error rate …</a>    6.9%  █·······●█·█ beats 1/3    avg 10%       2.8%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">GigaSpeech test WER (maker)</a>           8.9%  ▁····▁·▁█▅●▁ beats 16/18  avg 16%       2.6%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">WenetSpeech test_meeting error ra…</a>    6.9%  █··█······●█ beats 2/3    avg 19%       2.5%  sharp · noisy
-<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">VoxPopuli English test WER (maker)</a>   10.0%  ●▂▅█▅▃·····▂ beats 1/17   avg 12%       2.2%  typical
+<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">VoxPopuli English test WER (maker)</a>   10.0%  ●▂▅█▅▃·····▂ beats 1/17   avg 12%       2.3%  typical
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B/blob/7278e1e70fe206f11671096ffdd38061171dd6e5/README.md">TED-LIUM test WER (short-form) (m…</a>    3.9%  ▁·▁▇█▃·▃▁▃●▄ beats 23/28  avg 6.1%      0.2%  blunt
 </pre>
 

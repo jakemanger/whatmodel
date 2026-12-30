@@ -16,12 +16,12 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task         vs the others          rank  counts  tests
-agent tasks  ▁▁▄█▆●▅▃▅▂▁▁    #176 of 341     51%      5
-coding       ▁▁▁▃▆█▇●▅▄▂▁   #166 of 493*     15%      3
+agent tasks  ▁▁▄█▆●▅▃▅▂▁▁    #177 of 341     51%      5
+coding       ▁▁▁▃▆██●▅▄▂▁   #167 of 494*     15%      3
 math         ▁▂▃▆▇▄●▅▂▁▁▁   #139 of 467*     10%      2
 </pre>
 
-<details><summary>agent tasks · #176 of 341 · 51% of its score</summary>
+<details><summary>agent tasks · #177 of 341 · 51% of its score</summary>
 
 Beats [Inkling Small (266B-A12B)](inkling-small.md), [Qwen3 235B-A22B Thinking 2507](qwen3-235b-a22b-thinking-2507.md), [o4-mini](o4-mini.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Mini](jamba-1-5-mini.md), [Jamba 1.5 Large](jamba-1-5-large.md) here, though they rank lower overall.
 
@@ -36,7 +36,7 @@ test                         result  vs the others in its run   difficulty      
 
 </details>
 
-<details><summary>coding · #166 of 493 · 15% of its score</summary>
+<details><summary>coding · #167 of 494 · 15% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [Phi-4-reasoning 14B](phi-4-reasoning.md), [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md) here, though they rank lower overall.
 
@@ -66,8 +66,8 @@ test                        result  vs the others in its run  difficulty        
 <pre>
 test                               result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">GPQA (subset unspecified) (maker)</a>   78.6%  ▄·▄··▄·▄···● beats 4/5      hard · avg 50%           20%  sharp · at its level
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">Humanity's Last Exam (maker)</a>        16.5%  ▁▁▁▄▆●▅█▆▂▂▁ beats 43/122   very hard · avg 5.7%    7.5%  small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">MMLU-Pro (maker)</a>                    82.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 155/203  medium · avg 60%        5.2%  small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">Humanity's Last Exam (maker)</a>        16.5%  ▁▁▁▄▆●▅█▆▂▂▁ beats 43/122   very hard · avg 5.7%    7.6%  small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">MMLU-Pro (maker)</a>                    82.4%  ▁▁·▁▁▁▃▂▄▅●▁ beats 157/205  medium · avg 60%        5.2%  small run
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">IFBench prompt-level (maker)</a>        71.9%  ▄·····▄●█▄▄▄ beats 3/8      medium · avg 58%        2.2%  at its level · small run
 </pre>
 

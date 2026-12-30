@@ -6,7 +6,7 @@
 
 Google · released 2026-11 · proprietary
 
-**score 80.0** ±1.6 · #2 of 96 · from 3 benchmark results across 1 source
+**score 79.4** ±1.6 · #2 of 96 · from 3 benchmark results across 1 source
 
 ## What it's good at
 
@@ -15,7 +15,7 @@ Google · released 2026-11 · proprietary
 <pre>
 task            vs the others       rank  counts  tests
 text to video   ▅▃▅▃▅█▂▂▁▃●▁   #2 of 72*     55%      1
-image to video  ▁▂·▃█▆▃▆▅▃●▁   #4 of 53*     33%      1
+image to video  ▁▂·▄█▆▄▅▅▄●▁   #4 of 53*     33%      1
 video editing   ▄·▄▄·▄·▄●█▄▄   #5 of 11*     11%      1
 </pre>
 
@@ -23,7 +23,7 @@ video editing   ▄·▄▄·▄·▄●█▄▄   #5 of 11*     11%      1
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1539.0  ▂▂▃█▅·▅▂▄▄●▁ beats 45/46  avg 1162       55%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1539.0  ▂▂▃█▅·▅▂▄▄●▂ beats 45/47  avg 1167       55%  typical
 </pre>
 
 </details>
@@ -34,7 +34,7 @@ Trails [MiniMax H3](minimax-h3.md), [Gemini Omni 1.1 Flash](gemini-omni-1-1-flas
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1510.8  ▁▁▁▄▇▄▇▃▃█●▁ beats 43/44  avg 1205       33%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1510.8  ▁▁▁▄▇▄▇▃▃█●▂ beats 43/45  avg 1209       33%  typical
 </pre>
 
 </details>
@@ -45,7 +45,7 @@ Trails [MiniMax H3](minimax-h3.md), [Dreamina Seedance 2.5](seedance-2-5.md), [W
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1387.6  █·▄▄·▄·█▄●█▄ beats 8/12   avg 1134       11%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1387.6  █·▄▄·▄·█▄●██ beats 8/13   avg 1138       11%  typical
 </pre>
 
 </details>
@@ -56,9 +56,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 80.0
+weighted average                        = 79.4
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

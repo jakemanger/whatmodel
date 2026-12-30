@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #243 of 417*    0.0%      1
+chat &amp; writing  ▁▁▁▄▅▄▆●▆▇▇▁   #244 of 418*    0.0%      1
 math            ▁▂●▆▇▄█▅▂▁▁▁    #435 of 467     24%      2
 </pre>
 
-<details><summary>chat &amp; writing · #243 of 417 · 0.0% of its score</summary>
+<details><summary>chat &amp; writing · #244 of 418 · 0.0% of its score</summary>
 
 Beats [Granite 4.2 8B](granite-4-2-8b.md), [Mistral Small 4 (119B-A6.5B)](mistral-small-4.md), [Olmo 3.1 32B Think](olmo-3-1-32b-think.md) here, though they rank higher overall.
 
@@ -37,7 +37,7 @@ Beats [Command R (03-2024)](command-r-03-2024.md), [Molmo 7B-D (0924)](molmo-7b-
 
 <pre>
 test          result  vs the others in its run   difficulty        counts  why
-<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▁▃●▄▆▇█▇▄ beats 44/217  medium · avg 51%     16%  sharp · several runs
+<a href="https://arxiv.org/html/2305.17306v1">GSM8K</a>          16.1%  ▂▂▂▁▃●▄▆▇█▇▄ beats 44/218  medium · avg 51%     16%  sharp · several runs
 <a href="https://arxiv.org/html/2210.11416v5">MGSM (maker)</a>    4.9%  ▆·▂·●▂▂▂▂█▄▆ beats 5/18    medium · avg 50%    7.1%  sharp
 </pre>
 

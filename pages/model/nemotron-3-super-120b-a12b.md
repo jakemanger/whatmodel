@@ -16,14 +16,14 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others            rank  counts  tests
-agent tasks     ▁▁▄█▆●▅▃▅▂▁▁      #168 of 341     25%     10
-coding          ▁▁▁▃▆█▇●▅▄▂▁      #150 of 493     17%      7
-chat &amp; writing  ▁▁▁▄▅▄▆█●█▇▁     #169 of 417*    5.7%      1
+agent tasks     ▁▁▄█▆●▅▃▅▂▁▁      #169 of 341     25%     10
+coding          ▁▁▁▃▆██●▅▄▂▁      #151 of 494     17%      7
+chat &amp; writing  ▁▁▁▄▅▄▆█●▇▇▁     #170 of 418*    5.7%      1
 math            ▁▂▃▆▇▄●▅▂▁▁▁      #170 of 467     34%      7
 web search                     not ranked yet       —      2
 </pre>
 
-<details><summary>agent tasks · #168 of 341 · 25% of its score</summary>
+<details><summary>agent tasks · #169 of 341 · 25% of its score</summary>
 
 Beats [Inkling Small (266B-A12B)](inkling-small.md), [Inkling (975B-A41B)](inkling.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [SmolLM3 3B](smollm3-3b.md), [Jamba 1.5 Large](jamba-1-5-large.md), [GPT-4o (2024-05-13)](gpt-4o-2024-05-13.md) here, though they rank lower overall.
 
@@ -43,7 +43,7 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>coding · #150 of 493 · 17% of its score</summary>
+<details><summary>coding · #151 of 494 · 17% of its score</summary>
 
 Beats [Qwen3-Coder-Next (80B-A3B)](qwen3-coder-next.md), [Qwen3.5 Plus](qwen3-5-plus.md), [Gemini 2.5 Pro](gemini-2-5-pro.md) here, though they rank higher overall. Trails [Llama 3.1 Nemotron Ultra 253B v1](llama-3-1-nemotron-ultra-253b.md), [Solar Pro 4](solar-pro-4.md) here, though they rank lower overall.
 
@@ -60,13 +60,13 @@ test                                result  vs the others in its run   difficult
 
 </details>
 
-<details><summary>chat &amp; writing · #169 of 417 · 5.7% of its score</summary>
+<details><summary>chat &amp; writing · #170 of 418 · 5.7% of its score</summary>
 
 Beats [INTELLECT-3](intellect-3.md) here, though they rank higher overall. Trails [LFM2.5 1.2B Thinking](lfm2-5-1-2b-thinking.md), [LFM2.5 8B-A1B](lfm2-5-8b-a1b.md), [LFM2.5 2.6B](lfm2-5-2-6b.md) here, though they rank lower overall.
 
 <pre>
 test            result  vs the others in its run    difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1360.0  ▁▁▁▃▃▂▄▇●█▇▁ beats 203/400  avg 1267      5.7%  blunt
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena (text)</a>  1359.9  ▁▁▁▃▃▂▄▇●█▇▁ beats 203/401  avg 1267      5.7%  blunt
 </pre>
 
 </details>
@@ -81,7 +81,7 @@ test                                result  vs the others in its run  difficulty
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath February 2026…</a>   30.5%  ▁▁▁▁●▇▄▃▁▃·▃ beats 5/24   very hard · avg 10%    6.5%  at its level
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-0126_outputs/blob/306b8e8d1e91c40beb6b2b003adb89e7951bd204/data/train-00000-of-00001.parquet">MathArena ArXivMath January 2026 …</a>   48.9%  ▂··▄▂●█▆▆▄▄█ beats 4/23   hard · avg 25%         5.8%  at its level
 <a href="https://arxiv.org/html/2603.19220v2">IMO-AnswerBench (maker)</a>              77.2%  ▁▁·▁▁▁▃●█▄▃▃ beats 19/47  medium · avg 46%       4.1%  typical
-<a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>                    89.8%  ▁▁▁▁▂▁●██▂·▁ beats 25/65  easy · avg 68%         3.9%  sharp
+<a href="https://arxiv.org/html/2603.19220v2">AIME 2026 (maker)</a>                    89.8%  ▁▁▁▁▂▁●██▂·▁ beats 26/66  easy · avg 68%         3.9%  sharp
 <a href="https://huggingface.co/datasets/MathArena/arxivmath-1225_outputs/blob/6e427c4860254adc93ee95ebd37dc2b6c6028b4a/data/train-00000-of-00001.parquet">MathArena ArXivMath December 2025…</a>   33.8%  ▃·●▃█▁·▄·▁▁▁ beats 3/18   hard · avg 20%         3.7%  at its level
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">HMMT February 2025 (maker)</a>           94.2%  ▁▁▁▂▁▅▅▂█●▁▃ beats 25/32  easy · avg 77%         2.6%  maxed out · small run
 </pre>
@@ -104,7 +104,7 @@ test                                result  vs the others in its run  difficulty
 test                               result  vs the others in its run    difficulty            counts  why
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">GPQA (subset unspecified) (maker)</a>   80.5%  ▄·▄··▄·▄···● beats 5/5      hard · avg 50%           10%  sharp · at its level
 <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">Humanity's Last Exam (maker)</a>        18.5%  ▁▁▁▄▆●▅█▆▂▂▁ beats 53/122   very hard · avg 5.7%    3.8%  small run
-<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">MMLU-Pro (maker)</a>                    83.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 172/203  medium · avg 60%        2.5%  small run
+<a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Puzzle-75B-A9B-BF16/blob/8fe5546888e9bd03fdbf52d808adebdfca901b52/README.md#benchmarks">MMLU-Pro (maker)</a>                    83.8%  ▁▁·▁▁▁▃▂▄▅●▁ beats 174/205  medium · avg 60%        2.5%  small run
 <a href="https://arxiv.org/html/2603.19220v2">MultiChallenge (maker)</a>              55.2%  ▁·▁·▂▄▇▃●▃█▅ beats 22/39    hard · avg 29%          1.9%  at its level · small run
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">WideSearch corrected dataset</a>        19.5%  ●······▃▃▃█▃ beats 0/7      hard · avg 25%          1.8%  at its level · noisy
 <a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">SkillsBench 87-task subset</a>          20.3%  ▄··●▄▄···█·█ beats 1/7      very hard · avg 11%     1.6%  at its level
@@ -123,7 +123,7 @@ source                                    results  share of the score
 <a name="first-party-nvidia-scores"></a><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16/blob/2dc98e2afe4face0e4ce40972a915c45368bd34a/README.md#benchmarks">NVIDIA vendor-reported benchmark scores…</a>       12   49% ▇▇▇▇▇▇
 <a name="report-2603.19220v2"></a><a href="https://arxiv.org/html/2603.19220v2">NVIDIA (submitted / maker-reported)</a>             8   26% ▇▇▇
 <a name="matharena-arxiv-outputs-bysa"></a><a href="https://huggingface.co/datasets/MathArena/arxivmath-0226_outputs/blob/92e08f2fb94f5fd7fdbf02b335f5ce6ff9a589a8/data/train-00000-of-00001.parquet">MathArena ArXivMath / BrokenArXiv / ArX…</a>        3   16% ▇▇
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    6% ▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/3d1ce1904b8452159035df739af7ec47b849c77b/text_style_control/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1    6% ▇
 <a name="card-final-ling-3-0-flash"></a><a href="https://huggingface.co/inclusionAI/Ling-3.0-flash/blob/ef06d91fe382109ae82647da88ff99b0f11745b0/README.md">inclusionAI/Ling-3.0-flash model card</a>           2    3% ▇
 prior: pull toward the middle                        0% ▇
 weighted average                                   = 62.5

@@ -6,25 +6,25 @@
 
 ShengShu (Vidu) · released 2024-11 · proprietary
 
-**score 37.8** ±3.1 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 37.8** ±3.0 · comparison only: no current run option verified · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
 <sub>● marks Vidu 1.5 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others        rank  counts  tests
-text to video  ▆▅●▆▆█▂▄▂▄▃▁   #73 of 99*     96%      2
+task           vs the others         rank  counts  tests
+text to video  ▆▅●▆▆█▂▄▂▄▃▁   #74 of 100*     96%      2
 </pre>
 
-<details><summary>text to video · #73 of 99 · 96% of its score</summary>
+<details><summary>text to video · #74 of 100 · 96% of its score</summary>
 
 Trails [LTX-2.3](ltx-2-3.md), [T2V-Turbo-v2](t2v-turbo-v2.md), [T2V-Turbo (VC2)](t2v-turbo-vc2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   54.6%  ▄▄·█··█▄●▄▄▄ beats 7/10   easy · avg 74%     61%  at its level
-<a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   58.3%  ▄▄·█▄█▄··▄●▄ beats 9/10   easy · avg 71%     35%  at its level
+<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   54.6%  ▄▄·█··█▄●▄▄▄ beats 7/10   easy · avg 75%     61%  at its level
+<a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   58.3%  ▄▄·█▄█▄··▄●▄ beats 9/10   easy · avg 71%     36%  at its level
 </pre>
 
 </details>

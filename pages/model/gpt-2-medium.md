@@ -44,7 +44,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN concept identification in c…</a>   32.0%  ▃···▃●·▃·▃·█ beats 2/7     easy · avg 81%         3.5%  too hard for it
 <a href="https://aclanthology.org/2023.findings-emnlp.180.pdf">Social IQA</a>                           41.4%  ▁·▁●█▄▅▁▂▃▇▂ beats 12/61   medium · avg 72%       2.2%  blunt
 <a href="https://aclanthology.org/2022.acl-long.565.pdf">PIQA</a>                                 67.6%  ▁▁▂●▄▆█▄▂▁·▁ beats 15/127  easy · avg 89%         1.9%  blunt · at its level
-<a href="https://aclanthology.org/2022.acl-long.565.pdf">BoolQ</a>                                56.6%  ▁····▁●█▆▅▆▄ beats 4/103   easy · avg 91%         1.6%  noisy
+<a href="https://aclanthology.org/2022.acl-long.565.pdf">BoolQ</a>                                56.6%  ▁····▁●█▆▅▆▄ beats 4/104   easy · avg 91%         1.6%  noisy
 <a href="https://aclanthology.org/2022.emnlp-main.335.pdf">COPEN conceptual similarity judgm…</a>   10.5%  ▄···█···●█·▄ beats 4/7     hard · avg 22%         0.5%  blunt · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">SVAMP</a>                                 0.0%  ●·▆▂▄▂▂····▂ beats 1/12    easy · avg 72%         0.4%  sharp · too hard for it
 <a href="https://aclanthology.org/2023.acl-long.830.pdf">StrategyQA</a>                            0.1%  ●········▁▃▁ beats 1/9     hard · avg 62%         0.3%  too hard for it · noisy

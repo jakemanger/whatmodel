@@ -26,7 +26,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://arxiv.org/html/2606.12250v1">Polish medical board exams, bias-…</a>   37.8%  ▄·▂●▂··█▂▄·▄ beats 3/13    hard · avg 48%       26%  at its level
 <a href="https://huggingface.co/spaces/speakleash/polish_eq-bench/blob/ec5fcb7c7b9b9ee2fdc3e56651e59e2eb12c5765/benchmark_results.csv">Polish EQ-Bench v2 (SpeakLeash) (…</a>   56.2%  ▁··▁▁▂▂▆▅●█▆ beats 32/70   medium · avg 63%     26%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   72.2%  ▃·▁▁▂▁▂▅●▇▄▁ beats 56/100  medium · avg 68%    8.2%  sharp · at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   80.5%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 69/146  easy · avg 83%      5.5%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   80.5%  ▁▁▁▁▁▁▁▂▄●▄▃ beats 69/146  easy · avg 83%      5.4%  at its level · noisy
 </pre>
 
 </details>

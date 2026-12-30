@@ -6,7 +6,7 @@
 
 NVIDIA · released 2026-05 · 64B params · openmdw-1.1
 
-**score 56.8** ±4.3 · #33 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
+**score 56.4** ±4.3 · #33 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional · † no independently run results verified
 
 ## What it's good at
 
@@ -15,7 +15,7 @@ NVIDIA · released 2026-05 · 64B params · openmdw-1.1
 <pre>
 task            vs the others        rank  counts  tests
 text to video   ▅▃▅▃▅█●▂▁▃▃▁   #23 of 72*     51%      1
-image to video  ▁▂·▃█▆●▆▅▃▆▁   #29 of 53*     42%      1
+image to video  ▁▂·▄█▆●▅▅▄▆▁   #29 of 53*     42%      1
 </pre>
 
 <details><summary>text to video · #23 of 72 · 51% of its score</summary>
@@ -34,8 +34,8 @@ test                                result  vs the others in its run  difficulty
 Trails [Runway Gen-4.5](runway-gen-4-5.md) here, though they rank lower overall.
 
 <pre>
-test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   89.6%  ▄·█··▄··▄▄▄● beats 7/8    easy · avg 85%     42%  typical
+test                                result  vs the others in its run  difficulty           counts  why
+<a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos HUE human evaluation, imag…</a>   89.6%  ▄·█··▄··▄▄▄● beats 7/8    very easy · avg 85%     42%  typical
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-cosmos3-report"></a><a href="https://arxiv.org/html/2606.02800v4#S6.T14">Cosmos 3: Omnimodal World Models for Ph…</a>        2   92% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        8% ▇
-weighted average                                   = 56.8
+weighted average                                   = 56.4
 </pre>
 
 <sub>Licences: Cosmos 3: Omnimodal World Models for Physical AI ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/))</sub>

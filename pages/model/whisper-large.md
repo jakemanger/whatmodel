@@ -6,7 +6,7 @@
 
 OpenAI · released 2022-09 · 1.55B params · apache-2.0
 
-**score 48.2** ±2.4 · #117 of 174 · from 7 benchmark results across 4 sources
+**score 48.2** ±2.4 · #118 of 175 · from 7 benchmark results across 4 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -16,16 +16,16 @@ Score within the [Open ASR English short-form WER (March 2026)](https://whatmode
 
 <pre>
 task                    vs the others        rank  counts  tests
-long-form transcripti…  ▁▁▄▁·▁▂●▄▁▁▁   #11 of 27*     20%      1
+long-form transcripti…  ▁▁▄▁·▁▂●▄▁▁▁   #11 of 27*     21%      1
 </pre>
 
-<details><summary>long-form transcription · #11 of 27 · 20% of its score</summary>
+<details><summary>long-form transcription · #11 of 27 · 21% of its score</summary>
 
 Beats [Chirp 3](google-chirp-3.md), [Parakeet TDT 1.1B](parakeet-tdt-1-1b.md), [Parakeet RNNT 1.1B](parakeet-rnnt-1-1b.md) here, though they rank higher overall.
 
 <pre>
 test                            result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>    9.4%  ▁▁▅▁·▃▅●▆▁▂▂ beats 17/30  avg 11%        20%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR English long-form WER</a>    9.4%  ▁▁▅▁·▃▅●▆▁▂▂ beats 17/30  avg 11%        21%  typical
 </pre>
 
 </details>

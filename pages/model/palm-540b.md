@@ -25,7 +25,7 @@ math    ▁▂▃▆●▅█▄▂▁▁▁   #302 of 567     21%      3
 <pre>
 test               result  vs the others in its run   difficulty        counts  why
 <a href="https://arxiv.org/html/2204.02311v5">HumanEval (maker)</a>   26.2%  ▁▁▁▁▂●▆▆█▅▂▁ beats 39/210  medium · avg 48%    1.8%  sharp · at its level
-<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        36.8%  ▁▁▁●▅█▆▆▄▁▂▁ beats 14/93   medium · avg 51%    0.8%  at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">MBPP (maker)</a>        36.8%  ▁▁▁●▅█▆▆▄▂▂▁ beats 14/94   medium · avg 51%    0.8%  at its level · small run
 </pre>
 
 </details>
@@ -60,7 +60,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">Natural Questions (closed book) (…</a>   21.2%  ▂▁▁▁▂▄▄▃▅●▅▁ beats 43/68    hard · avg 33%          2.0%  at its level · several runs
 <a href="https://arxiv.org/html/2204.02311v5">TriviaQA (maker)</a>                     76.9%  ▁▁▂▂▄▄▃▆▅█●▃ beats 75/82    easy · avg 81%          1.8%  several runs
 <a href="https://arxiv.org/html/2201.11903v6">BIG-bench Date Understanding (mak…</a>   49.0%  ▃·▅·▅▃▅·▃▃·● beats 11/12    medium · avg 53%        1.7%  at its level
-<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        88.0%  ▁····▁▂█▆▅▆● beats 97/103   easy · avg 90%          1.4%  several runs
+<a href="https://arxiv.org/html/2204.02311v5">BoolQ (maker)</a>                        88.0%  ▁····▁▂█▆▅▆● beats 98/104   easy · avg 90%          1.4%  several runs
 <a href="https://arxiv.org/html/2201.11903v6">StrategyQA (maker)</a>                   68.6%  █·····▅▃▃▅▃● beats 12/12    medium · avg 70%        1.4%  at its level · several runs
 <a href="https://arxiv.org/html/2206.14858v2">MMLU-STEM (Minerva subset) (maker)</a>   58.7%  ▄······▄▄·▄● beats 4/5      medium · avg 63%        1.4%  at its level
 <a href="https://arxiv.org/html/2212.13138v1">MedQA USMLE 4-option (few-shot pr…</a>   58.9%  ▄······▄▄▄·● beats 4/5      medium · avg 59%        1.2%  at its level
@@ -90,7 +90,7 @@ test                                result  vs the others in its run    difficul
 <a href="https://arxiv.org/html/2204.02311v5">QuAC (prompted, F1) (maker)</a>          45.2%  ▅··▃▃█··▃▅·● beats 10/10    medium · avg 54%        0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">RACE-middle (maker)</a>                  68.1%  ▄▄····▄█·██● beats 10/10    easy · avg 75%          0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">RACE-high (maker)</a>                    49.1%  ▂▄·▂▂▂▂▂▆▄▂● beats 17/17    medium · avg 53%        0.2%  blunt · at its level · small run
-<a href="https://arxiv.org/html/2204.02311v5">DROP (maker)</a>                         69.4%  ▃▅█▅·▃·▆●▂▁▃ beats 35/44    medium · avg 62%        0.2%  blunt · at its level · small run
+<a href="https://arxiv.org/html/2204.02311v5">DROP (maker)</a>                         69.4%  ▃▅█▅·▃·▇●▂▁▃ beats 36/45    medium · avg 62%        0.2%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">ReCoRD (SuperGLUE, prompted) (mak…</a>   92.9%  ▄·▄···▄███▄● beats 10/10    very easy · avg 95%     0.1%  blunt · maxed out · small run
 <a href="https://arxiv.org/html/2204.02311v5">CommitmentBank (prompted) (maker)</a>    51.8%  ▂▃·▂█▂▂●·▂·▂ beats 11/13    medium · avg 60%        0.1%  blunt · at its level · small run
 <a href="https://arxiv.org/html/2204.02311v5">WebQuestions (closed book) (maker)</a>   10.6%  ▅▅▃▅▃·▃▃▅●▅▃ beats 13/17    very hard · avg 4.2%    0.0%  blunt · too hard for it · small run

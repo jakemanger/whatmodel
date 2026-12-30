@@ -6,7 +6,7 @@
 
 NVIDIA · released 2023-06 · 0.115B params · cc-by-4.0
 
-**score 44.3** ±3.2 · #133 of 174 · from 4 benchmark results across 2 sources
+**score 44.3** ±3.2 · #133 of 175 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

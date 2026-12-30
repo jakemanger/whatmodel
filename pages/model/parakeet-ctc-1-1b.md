@@ -6,7 +6,7 @@
 
 NVIDIA · released 2024-01 · 1.06B params · cc-by-4.0
 
-**score 53.7** ±2.8 · #84 of 174 · from 4 benchmark results across 2 sources
+**score 53.7** ±2.8 · #85 of 175 · from 4 benchmark results across 2 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="open-asr"></a><a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/en_longform.csv">Open ASR Leaderboard</a>                            2   51% ▇▇▇▇▇▇
-<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-ctc-1.1b.json">transcribe.cpp model catalog · LibriSpe…</a>        2   46% ▇▇▇▇▇▇
+<a name="speech-stt-transcribecpp-mit"></a><a href="https://github.com/handy-computer/transcribe.cpp/blob/c1fee503219ea82dc2e42917150198a31b2ecc2a/catalog/parakeet-ctc-1.1b.json">transcribe.cpp model catalog · LibriSpe…</a>        2   46% ▇▇▇▇▇
 prior: pull toward the middle                        3% ▇
 weighted average                                   = 53.7
 </pre>

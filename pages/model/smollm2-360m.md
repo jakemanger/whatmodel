@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▆█▇▁   #368 of 417*    9.4%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▆▇▇▁   #368 of 418*    9.4%      1
 math            ●··········█       #2 of 2*     36%      1
 </pre>
 
-<details><summary>chat &amp; writing · #368 of 417 · 9.4% of its score</summary>
+<details><summary>chat &amp; writing · #368 of 418 · 9.4% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [Phi-3-mini-4k-instruct (June 2024 update)](phi-3-mini-4k-instruct-june-2024.md) here, though they rank higher overall. Trails [Gemma 3 270M IT](gemma-3-270m.md) here, though they rank lower overall.
 
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test           result  vs the others in its run   difficulty      counts  why
-<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K (maker)</a>    7.4%  ▂▂▂●▃▄▄▆▇█▇▄ beats 29/217  easy · avg 83%     36%  sharp · small run
+<a href="https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct/blob/a10cc1512eabd3dde888204e902eca88bddb4951/README.md">GSM8K (maker)</a>    7.4%  ▂▂▂●▃▄▄▆▇█▇▄ beats 29/218  easy · avg 83%     36%  sharp · small run
 </pre>
 
 </details>

@@ -16,18 +16,18 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁●▃▅██▇▅▃▂▁   #549 of 563    6.4%      2
+coding  ▁▁●▃▅▇█▆▅▃▂▁   #549 of 564    6.4%      2
 math    ▁▂●▆█▅█▄▂▁▁▁   #501 of 567     11%      3
 </pre>
 
-<details><summary>coding · #549 of 563 · 6.4% of its score</summary>
+<details><summary>coding · #549 of 564 · 6.4% of its score</summary>
 
-Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [OpenAssistant SFT-4 Pythia 12B](oasst-sft-4-pythia-12b.md), [Falcon3 1B Instruct](falcon3-1b.md), [Gemma 2B IT](gemma-2b.md) here, though they rank lower overall.
+Beats [Molmo 7B-D (0924)](molmo-7b-d.md), [DeepSeek R1 Distill Qwen 1.5B](deepseek-r1-distill-qwen-1-5b.md), [Qwen3 0.6B](qwen3-0-6b.md) here, though they rank higher overall. Trails [Falcon3 1B Instruct](falcon3-1b.md), [Gemma 2B IT](gemma-2b.md), [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md) here, though they rank lower overall.
 
 <pre>
 test          result  vs the others in its run  difficulty        counts  why
 <a href="https://github.com/declare-lab/instruct-eval/blob/49bbd2ce7e3a5bdc4024ba62a5c9c68c107ee966/README.md">HumanEval</a>      10.3%  ▄··▄····▄▄●▄ beats 4/6    medium · avg 65%    5.4%  sharp · several runs
-<a href="https://arxiv.org/html/2302.13971v1">MBPP (maker)</a>   17.7%  ●▁▁▃▅█▆▆▄▁▂▁ beats 2/93   medium · avg 60%    1.0%  typical
+<a href="https://arxiv.org/html/2302.13971v1">MBPP (maker)</a>   17.7%  ●▁▁▃▅█▆▆▄▂▂▁ beats 2/94   medium · avg 60%    1.0%  typical
 </pre>
 
 </details>

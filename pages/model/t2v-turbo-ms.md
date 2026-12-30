@@ -13,11 +13,11 @@ UC Santa Barbara · released 2024-05 · cc-by-4.0
 <sub>● marks T2V-Turbo (MS) among every model on that task or test, worst to best.</sub>
 
 <pre>
-task           vs the others        rank  counts  tests
-text to video  ▆▅▆●▆█▂▄▂▄▃▁   #68 of 99*     83%      1
+task           vs the others         rank  counts  tests
+text to video  ▆▅▆●▆█▂▄▂▄▃▁   #69 of 100*     83%      1
 </pre>
 
-<details><summary>text to video · #68 of 99 · 83% of its score</summary>
+<details><summary>text to video · #69 of 100 · 83% of its score</summary>
 
 Beats [Mochi 1](mochi-1.md) here, though they rank higher overall. Trails [LTX-2.3](ltx-2-3.md), [T2V-Turbo-v2](t2v-turbo-v2.md) here, though they rank lower overall.
 

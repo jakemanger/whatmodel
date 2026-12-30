@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task         vs the others          rank  counts  tests
 agent tasks  ▁▁▄█●▆▅▃▅▂▁▁    #187 of 341     57%      3
-coding       ▁▁▁▃▆█●▆▅▄▂▁   #220 of 493*    9.0%      1
+coding       ▁▁▁▃▆█●▇▅▄▂▁   #222 of 494*    9.0%      1
 math         ▁▂▃▆●▄█▅▂▁▁▁   #266 of 467*     27%      1
 </pre>
 
@@ -34,7 +34,7 @@ test                             result  vs the others in its run  difficulty   
 
 </details>
 
-<details><summary>coding · #220 of 493 · 9.0% of its score</summary>
+<details><summary>coding · #222 of 494 · 9.0% of its score</summary>
 
 Beats [Gemini 2.5 Flash](gemini-2-5-flash.md), [Devstral 2 (2512)](devstral-2.md), [Qwen3 30B-A3B Thinking 2507](qwen3-30b-a3b-thinking-2507.md) here, though they rank higher overall. Trails [QwQ-32B-Preview](qwq-32b-preview.md), [DeepSeek-Coder-V2 Instruct (0724)](deepseek-coder-v2-0724.md), [Ministral 3 8B Reasoning 2512](ministral-3-8b-reasoning.md) here, though they rank lower overall.
 
@@ -60,7 +60,7 @@ test               result  vs the others in its run   difficulty        counts  
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   36.0%  ●·······▂█▅▅ beats 0/13   medium · avg 45%    5.6%  at its level · small run
+<a href="https://cohere.com/blog/command-a-plus">IFBench prompt-level (loose) (mak…</a>   36.0%  ●·····▂·▂█▅▅ beats 0/14   medium · avg 45%    5.6%  at its level · small run
 </pre>
 
 </details>

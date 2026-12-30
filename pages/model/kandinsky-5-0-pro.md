@@ -6,7 +6,7 @@
 
 Sber · released 2025-11 · 19B params · mit
 
-**score 50.9** ±2.1 · #49 of 96 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
+**score 50.5** ±2.1 · #50 of 96 · from 2 benchmark results across 2 sources · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,17 +14,17 @@ Sber · released 2025-11 · 19B params · mit
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅▃▅●▂▂▁▃▃▁   #34 of 72*     98%      2
+text to video  ▅▃▅▃▅●▂▂▁▃▃▁   #35 of 72*     98%      2
 </pre>
 
-<details><summary>text to video · #34 of 72 · 98% of its score</summary>
+<details><summary>text to video · #35 of 72 · 98% of its score</summary>
 
-Beats [Kling 2.1 Master](kling-2-1-master.md) here, though they rank higher overall. Trails [Cosmos3-Nano](cosmos3-nano.md) here, though they rank lower overall.
+Beats [Kling 2.1 Master](kling-2-1-master.md) here, though they rank higher overall. Trails [LongCat-Video](longcat-video.md), [Cosmos3-Nano](cosmos3-nano.md) here, though they rank lower overall.
 
 <pre>
-test              result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1173.2  ▂▂▃●▅·▅▂▄▄▂▁ beats 11/46  avg 1162           95%  typical
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   86.5%  ▂··▂··█●▂··▆ beats 7/11   easy · avg 85%    2.6%  blunt
+test              result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>     1173.2  ▂▂▃●▅·▅▂▄▄▂▂ beats 11/47  avg 1167                96%  typical
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>   86.5%  ▂··▂··█●▂··▆ beats 7/11   very easy · avg 85%    2.5%  blunt
 </pre>
 
 </details>
@@ -35,10 +35,10 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   95% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   96% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    3% ▇
 prior: pull toward the middle                        2% ▇
-weighted average                                   = 50.9
+weighted average                                   = 50.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt))</sub>

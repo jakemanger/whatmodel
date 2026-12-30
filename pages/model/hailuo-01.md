@@ -6,7 +6,7 @@
 
 MiniMax · released 2024-08 · closed weights
 
-**score 45.0** ±3.9 · #65 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
+**score 44.9** ±3.9 · #65 of 96 · from 2 benchmark results across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,13 +14,13 @@ MiniMax · released 2024-08 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▅▃▅▃●█▂▂▁▃▃▁   #44 of 72*     47%      1
-image to video  ▁▂·▃●▆▃▆▅▃▆▁   #44 of 53*     47%      1
+text to video   ▅▃▅▃●█▂▂▁▃▃▁   #45 of 72*     47%      1
+image to video  ▁▂·▄●▆▄▅▅▄▆▁   #44 of 53*     47%      1
 </pre>
 
-<details><summary>text to video · #44 of 72 · 47% of its score</summary>
+<details><summary>text to video · #45 of 72 · 47% of its score</summary>
 
-Beats [Wan 2.2 TI2V 5B](wan-2-2-5b.md) here, though they rank higher overall.
+Beats [Wan 2.2 TI2V 5B](wan-2-2-5b.md) here, though they rank higher overall. Trails [CogVideoX-5B](cogvideox-5b.md) here, though they rank lower overall.
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
@@ -35,7 +35,7 @@ Beats [HunyuanVideo 1.5](hunyuanvideo-1-5.md), [Wan 2.2 A14B](wan-2-2-a14b.md), 
 
 <pre>
 test                               result  vs the others in its run  difficulty        counts  why
-<a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-Bench I2V (human rating)</a>   61.0%  ▄···●······█ beats 1/3    medium · avg 67%     47%  at its level
+<a href="https://arxiv.org/html/2504.13074v3#S6.T7">SkyReels-Bench I2V (human rating)</a>   61.0%  ▄···●······█ beats 1/3    medium · avg 68%     47%  at its level
 </pre>
 
 </details>
@@ -48,7 +48,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 source                                    results  share of the score
 <a name="visual-skyreels-v2"></a><a href="https://arxiv.org/html/2504.13074v3#S5.T5">SkyReels-V2: Infinite-length Film Gener…</a>        2   94% ▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle                        6% ▇
-weighted average                                   = 45.0
+weighted average                                   = 44.9
 </pre>
 
 <sub>Licences: SkyReels-V2: Infinite-length Film Generative Model ([CC-BY-4.0](../../licenses/visual-skyreels-v2.txt))</sub>

@@ -6,7 +6,7 @@
 
 Microsoft AI · released 2026-06 · closed weights
 
-**score 61.4** ±7.2 · #26 of 174 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 61.4** ±7.2 · #27 of 175 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 

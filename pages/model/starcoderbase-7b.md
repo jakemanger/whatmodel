@@ -16,11 +16,11 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task    vs the others         rank  counts  tests
-coding  ▁▁▁●▆█▇▆▅▄▂▁   #468 of 493     94%      9
+coding  ▁▁▁●▆██▇▅▄▂▁   #469 of 494     94%      9
 math    ▁▂●▆▇▄█▅▂▁▁▁   #429 of 467    5.8%      2
 </pre>
 
-<details><summary>coding · #468 of 493 · 94% of its score</summary>
+<details><summary>coding · #469 of 494 · 94% of its score</summary>
 
 Beats [Qwen3.5 2B](qwen3-5-2b.md), [Molmo 7B-D (0924)](molmo-7b-d.md), [Tulu 2 7B](tulu-2-7b.md) here, though they rank higher overall. Trails [Granite 3.0 1B-A400M Instruct](granite-3-0-1b-a400m.md), [Llama 3.2 1B Instruct](llama-3-2-1b.md) here, though they rank lower overall.
 

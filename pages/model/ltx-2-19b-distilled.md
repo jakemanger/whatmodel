@@ -6,7 +6,7 @@
 
 Lightricks · released 2026-01 · 19B params · ltx-2-community
 
-**score 46.2** ±7.4 · #60 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
+**score 45.9** ±7.4 · #60 of 96 · from 1 benchmark result across 1 source · \* thinly tested, treat the rank as provisional
 
 ## What it's good at
 
@@ -14,14 +14,16 @@ Lightricks · released 2026-01 · 19B params · ltx-2-community
 
 <pre>
 task           vs the others        rank  counts  tests
-text to video  ▅▃▅▃●█▂▂▁▃▃▁   #41 of 72*     76%      1
+text to video  ▅▃▅▃●█▂▂▁▃▃▁   #42 of 72*     77%      1
 </pre>
 
-<details><summary>text to video · #41 of 72 · 76% of its score</summary>
+<details><summary>text to video · #42 of 72 · 77% of its score</summary>
+
+Trails [Cosmos-1.0-Diffusion-7B-Text2World](cosmos-1-0-diffusion-7b-text2world.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   42.4%  ▅·●█▃·▅▃▅▃▃▃ beats 2/14   hard · avg 45%     76%  blunt · at its level
+<a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench testmini (expert human…</a>   42.4%  ▅·●█▃·▅▃▅▃▃▃ beats 2/14   hard · avg 45%     77%  blunt · at its level
 </pre>
 
 </details>
@@ -32,9 +34,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1   76% ▇▇▇▇▇▇▇▇▇
-prior: pull toward the middle                       24% ▇▇▇
-weighted average                                   = 46.2
+<a name="visual-scivbench"></a><a href="https://arxiv.org/html/2608.09873v1#S5.T4">Sci-VBench: Evaluating Knowledge- and R…</a>        1   77% ▇▇▇▇▇▇▇▇▇
+prior: pull toward the middle                       23% ▇▇▇
+weighted average                                   = 45.9
 </pre>
 
 <sub>Licences: Sci-VBench: Evaluating Knowledge- and Reasoning-Intensive Video Generation in Science Domains ([CC-BY-4.0](../../licenses/visual-scivbench.txt))</sub>

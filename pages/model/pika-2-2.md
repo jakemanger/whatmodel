@@ -6,7 +6,7 @@
 
 Pika · released 2025-02 · proprietary
 
-**score 35.1** ±1.6 · #81 of 96 · from 4 benchmark results across 3 sources
+**score 34.9** ±1.6 · #82 of 96 · from 4 benchmark results across 3 sources
 
 ## What it's good at
 
@@ -15,18 +15,18 @@ Pika · released 2025-02 · proprietary
 <pre>
 task            vs the others        rank  counts  tests
 text to video   ▅▃●▃▅█▂▂▁▃▃▁    #55 of 72     65%      3
-image to video  ●▂·▃█▆▃▆▅▃▆▁   #53 of 53*     34%      1
+image to video  ●▂·▄█▆▄▅▅▄▆▁   #53 of 53*     34%      1
 </pre>
 
 <details><summary>text to video · #55 of 72 · 65% of its score</summary>
 
-Beats [CogVideoX-2B](cogvideox-2b.md), [CogVideoX1.5-5B](cogvideox-1-5-5b.md) here, though they rank higher overall.
+Beats [CogVideoX-2B](cogvideox-2b.md), [CogVideoX1.5-5B](cogvideox-1-5-5b.md), [Allegro](allegro.md) here, though they rank higher overall.
 
 <pre>
-test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1009.3  ●▂▃█▅·▅▂▄▄▂▁ beats 1/46   avg 1162             58%  typical
-<a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical cons…</a>   32.0%  █··●·█·····█ beats 1/3    medium · avg 47%    4.9%  at its level
-<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                     81.6%  ▂··●··█▄▂··▆ beats 1/11   easy · avg 85%      2.0%  blunt
+test                                result  vs the others in its run  difficulty           counts  why
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1009.3  ●▂▃█▅·▅▂▄▄▂▂ beats 1/47   avg 1167                58%  typical
+<a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical cons…</a>   32.0%  █··●·█·····█ beats 1/3    medium · avg 48%       4.7%  at its level
+<a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore (T2V)</a>                     81.6%  ▂··●··█▄▂··▆ beats 1/11   very easy · avg 85%    2.0%  blunt
 </pre>
 
 </details>
@@ -35,7 +35,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>   998.5  ●▁▁▄▇▄▇▃▃█▅▁ beats 0/44   avg 1205       34%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>   998.5  ●▁▁▄▇▄▇▃▃█▅▂ beats 0/45   avg 1209       34%  typical
 </pre>
 
 </details>
@@ -46,11 +46,11 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     2   92% ▇▇▇▇▇▇▇▇▇▇▇
 <a name="visual-t2vphysbench"></a><a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench: A First-Principles Benchm…</a>        1    5% ▇
 <a name="visual-humanscore"></a><a href="https://arxiv.org/html/2604.20157v1#S3.T1">HumanScore: Benchmarking Human Motions …</a>        1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 35.1
+weighted average                                   = 34.9
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · T2VPhysBench: A First-Principles Benchmark for Physical Consistency in Text-to-Video Generation ([CC-BY-4.0](../../licenses/visual-t2vphysbench.txt)) · HumanScore: Benchmarking Human Motions in Generated Videos ([CC-BY-4.0](../../licenses/visual-humanscore.txt))</sub>

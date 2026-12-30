@@ -6,7 +6,7 @@
 
 OpenAI · released 2024-12 · closed weights
 
-**score 41.0** ±1.6 · comparison only: no current run option verified · from 6 benchmark results across 5 sources
+**score 40.8** ±1.6 · comparison only: no current run option verified · from 6 benchmark results across 5 sources
 
 ## What it's good at
 
@@ -14,29 +14,29 @@ OpenAI · released 2024-12 · closed weights
 
 <pre>
 task            vs the others        rank  counts  tests
-text to video   ▆▅▆●▆█▂▄▂▄▃▁    #64 of 99     87%      4
-image to video  ▁▁●▃█▄▃▃▃▃▃▁   #73 of 78*    6.0%      1
+text to video   ▆▅▆●▆█▂▄▂▄▃▁   #65 of 100     88%      4
+image to video  ▁▁●▃█▄▃▃▃▃▃▁   #74 of 79*    5.9%      1
 </pre>
 
-<details><summary>text to video · #64 of 99 · 87% of its score</summary>
+<details><summary>text to video · #65 of 100 · 88% of its score</summary>
 
 Trails [T2V-Turbo-v2](t2v-turbo-v2.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty        counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1069.3  ▂●▃█▅·▅▂▄▄▂▁ beats 3/46   avg 1162             56%  typical
-<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   62.1%  ▄▄·█··█▄▄▄▄● beats 10/10  easy · avg 74%       16%  at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>                       1069.3  ▂●▃█▅·▅▂▄▄▂▂ beats 3/47   avg 1167             57%  typical
+<a href="https://arxiv.org/html/2505.12098v1#A6.T8">AIGVE-60K human perception MOS (L…</a>   62.1%  ▄▄·█··█▄▄▄▄● beats 10/10  easy · avg 75%       16%  at its level
 <a href="https://arxiv.org/html/2505.12098v1#A6.T9">AIGVE-60K human text-video corres…</a>   59.7%  ▄▄·█▄█▄··▄▄● beats 10/10  easy · avg 71%       10%  at its level
-<a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical cons…</a>   28.0%  ●··█·█·····█ beats 0/3    medium · avg 47%    5.3%  at its level
+<a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench (human physical cons…</a>   28.0%  ●··█·█·····█ beats 0/3    medium · avg 48%    5.0%  at its level
 </pre>
 
 </details>
 
-<details><summary>image to video · #73 of 78 · 6.0% of its score</summary>
+<details><summary>image to video · #74 of 79 · 5.9% of its score</summary>
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>   903.0  ●·····▄█··▄▄ beats 0/5    avg 1051      6.0%  typical
+<a href="https://arxiv.org/html/2504.08685v2#S4.T3">MagicArena image-to-video Elo (Se…</a>   903.0  ●·····▄█··▄▄ beats 0/5    avg 1054      5.9%  typical
 </pre>
 
 </details>
@@ -45,7 +45,7 @@ test                                result  vs the others in its run  difficulty
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-14B/blob/a064a6c71f5be440641209c07bf2a5ce7a2ff5e4/README.md">Wan-Bench (Wan2.1 release) weight…</a>   70.0%  █·······●··█ beats 1/2    easy · avg 78%    5.4%  at its level · small run
+<a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-14B/blob/a064a6c71f5be440641209c07bf2a5ce7a2ff5e4/README.md">Wan-Bench (Wan2.1 release) weight…</a>   70.0%  █·······●··█ beats 1/2    easy · avg 79%    5.2%  at its level · small run
 </pre>
 
 </details>
@@ -56,13 +56,13 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   56% ▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     1   57% ▇▇▇▇▇▇▇
 <a name="video-love-aigve60k"></a><a href="https://arxiv.org/html/2505.12098v1#A6.T8">LOVE: Benchmarking and Evaluating Text-…</a>        2   26% ▇▇▇
 <a name="video-seaweed-7b"></a><a href="https://arxiv.org/html/2504.08685v2#S4.T3">Seaweed-7B: Cost-Effective Training of …</a>        1    6% ▇
 <a name="card2-wan-ai-wan2-1-t2v-14b"></a><a href="https://huggingface.co/Wan-AI/Wan2.1-T2V-14B/blob/a064a6c71f5be440641209c07bf2a5ce7a2ff5e4/README.md">Wan-AI/Wan2.1-T2V-14B model card</a>                1    5% ▇
 <a name="visual-t2vphysbench"></a><a href="https://arxiv.org/html/2505.00337v1#S4.T2">T2VPhysBench: A First-Principles Benchm…</a>        1    5% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 41.0
+weighted average                                   = 40.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · LOVE: Benchmarking and Evaluating Text-to-Video Generation and Video-to-Text Interpretation ([CC-BY-4.0](../../licenses/video-love-aigve60k.txt)) · Seaweed-7B: Cost-Effective Training of Video Generation Foundation Model ([CC-BY-4.0](../../licenses/video-seaweed-7b.txt)) · Wan-AI/Wan2.1-T2V-14B model card ([Apache-2.0](../../licenses/Wan-AI--Wan2.1-T2V-14B.txt)) · T2VPhysBench: A First-Principles Benchmark for Physical Consistency in Text-to-Video Generation ([CC-BY-4.0](../../licenses/visual-t2vphysbench.txt))</sub>

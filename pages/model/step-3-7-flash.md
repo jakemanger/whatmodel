@@ -6,7 +6,7 @@
 
 StepFun · released 2026-05 · 198B params (11B active) · apache-2.0
 
-**score 64.0** ±1.0 · #171 of 772 · from 13 benchmark results across 2 sources
+**score 64.0** ±1.0 · #172 of 772 · from 13 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -25,7 +25,7 @@ math         ▁▂▃▆▇▄●▅▂▁▁▁      #151 of 467     94%     1
 
 <pre>
 test                                result  vs the others in its run  difficulty            counts  why
-<a href="https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/README.md">Terminal-Bench 2.1 (maker)</a>           59.5%  ▁·▁·▁▁▄▃●█▇█ beats 33/85  very hard · avg 8.2%       —  not counted yet: no other model in the …
+<a href="https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/README.md">Terminal-Bench 2.1 (maker)</a>           59.5%  ▁·▁·▁▁▄▃●▇▆█ beats 33/87  very hard · avg 8.2%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/README.md">SWE-bench Pro (split unspecified)…</a>   56.3%  ▁·▁▁▁▁▁▄●▁▁▁ beats 38/66  very hard · avg 4.1%       —  not counted yet: no other model in the …
 <a href="https://huggingface.co/stepfun-ai/Step-3.7-Flash/blob/5f6244077ac62e04eec3f320501ff8c2b293373a/README.md">Toolathlon (Tool Decathlon) (make…</a>   49.5%  ▂▂▄▂▄▄▆▂●▆██ beats 16/27                             —  not counted yet: no other model in the …
 </pre>

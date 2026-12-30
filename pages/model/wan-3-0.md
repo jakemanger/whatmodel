@@ -6,7 +6,7 @@
 
 Alibaba · released 2026-08 · proprietary
 
-**score 77.1** ±1.4 · #7 of 96 · from 8 benchmark results across 6 sources
+**score 76.5** ±1.4 · #7 of 96 · from 8 benchmark results across 6 sources
 
 ## What it's good at
 
@@ -14,42 +14,42 @@ Alibaba · released 2026-08 · proprietary
 
 <pre>
 task            vs the others       rank  counts  tests
-text to video   ▅▃▅▃▅█▂▂▁●▃▁   #9 of 72*     41%      1
-image to video  ▁▂·▃█▆▃▆▅●▆▁   #10 of 53     36%      3
-video editing   ▄·▄▄·▄·▄██●▄   #2 of 11*    7.9%      1
+text to video   ▅▃▅▃▅█▂▂▁●▃▁   #9 of 72*     42%      1
+image to video  ▁▂·▄█▆▄▅▅●▆▁   #10 of 53     35%      3
+video editing   ▄·▄▄·▄·▄██●▄   #2 of 11*    8.2%      1
 </pre>
 
-<details><summary>text to video · #9 of 72 · 41% of its score</summary>
+<details><summary>text to video · #9 of 72 · 42% of its score</summary>
 
 Trails [Grok Imagine Video 1.5](grok-imagine-video-1-5.md), [Dreamina Seedance 2.5](seedance-2-5.md), [Dreamina Seedance 2.0](seedance-2-0.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1475.8  ▂▂▃█▅·▅▂▄●▂▁ beats 38/46  avg 1162       41%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1475.8  ▂▂▃█▅·▅▂▄●▂▂ beats 38/47  avg 1167       42%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #10 of 53 · 36% of its score</summary>
+<details><summary>image to video · #10 of 53 · 35% of its score</summary>
 
 Trails [FLUX 3 Video](flux-3-video.md), [MiniMax H3](minimax-h3.md), [Dreamina Seedance 2.5](seedance-2-5.md) here, though they rank lower overall.
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1483.6  ▁▁▁▄▇▄▇▃▃●▅▁ beats 38/44  avg 1205       25%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1183.0  ▂··▂▂▆█▆●▂▆▄ beats 13/19  avg 781        10%  sharp
-<a href="https://huggingface.co/datasets/Rapidata/camera-movement/blob/7e12622bf6a39b07bfead20e2cede1ae056459ea/README.md#overall-ranking-elo-on-the-movement-leaderboard">Rapidata camera movement (I2V)</a>      1249.2  ▄···▄▄▄█··▄● beats 7/8    avg 766       0.9%  noisy
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1483.6  ▁▁▁▄▇▄▇▃▃●▅▂ beats 38/45  avg 1209       25%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1183.0  ▂··▂▂▆█▆●▂▆▄ beats 13/19  avg 788        10%  sharp
+<a href="https://huggingface.co/datasets/Rapidata/camera-movement/blob/7e12622bf6a39b07bfead20e2cede1ae056459ea/README.md#overall-ranking-elo-on-the-movement-leaderboard">Rapidata camera movement (I2V)</a>      1249.2  ▄···▄▄▄█··▄● beats 7/8    avg 769       0.9%  noisy
 </pre>
 
 </details>
 
-<details><summary>video editing · #2 of 11 · 7.9% of its score</summary>
+<details><summary>video editing · #2 of 11 · 8.2% of its score</summary>
 
 Beats [Gemini Omni 1.2 Flash](gemini-omni-1-2-flash.md), [Gemini Omni Flash](gemini-omni-flash.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1424.6  █·▄▄·▄·█▄█●▄ beats 11/12  avg 1134      7.9%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1424.6  █·▄▄·▄·█▄█●█ beats 11/13  avg 1138      8.2%  typical
 </pre>
 
 </details>
@@ -58,9 +58,9 @@ test              result  vs the others in its run  difficulty  counts  why
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata relative camera movement…</a>  1383.4  █···▄▄██·█▄● beats 11/12  avg 687       8.9%  sharp · noisy
-<a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata image-to-video realism (…</a>  1250.0  ▂······▃▂▃●█ beats 6/12   avg 900       3.8%  sharp · noisy
-<a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench (overall El…</a>  1045.9  ▃▃·▅·▃·▃··▃● beats 7/9    avg 904       1.7%  blunt
+<a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata relative camera movement…</a>  1383.4  █···▄▄██·█▄● beats 11/12  avg 696       8.7%  sharp · noisy
+<a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata image-to-video realism (…</a>  1250.0  ▂······▃▂▃●█ beats 6/12   avg 906       3.7%  sharp · noisy
+<a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench (overall El…</a>  1045.9  ▃▃·▅·▃·▃··▃● beats 7/9    avg 905       1.7%  blunt
 </pre>
 
 </details>
@@ -71,14 +71,14 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   74% ▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   74% ▇▇▇▇▇▇▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   10% ▇
 <a name="visual-rapid-relative-camera"></a><a href="https://huggingface.co/datasets/Rapidata/relative-camera-movement-human-preference-900k/blob/e03ac787593bada12ac6b088d3d35da4716517c7/README.md#overall-ranking-elo-on-the-alignment-leaderboard">Rapidata/relative-camera-movement-human…</a>        1    9% ▇
 <a name="visual-rapid-i2v-realism"></a><a href="https://huggingface.co/datasets/Rapidata/image-to-video-realism/blob/d7abf89e71cb45fff0b08d70df389026cb78024f/README.md#overall-ranking">Rapidata/image-to-video-realism publish…</a>        1    4% ▇
 <a name="visual-datapoint-video-bench"></a><a href="https://huggingface.co/datasets/datapointai/text-to-video-human-preferences-326k/blob/49295b5d625c04480c92c33a2b4c502bf571110b/README.md#leaderboard">Datapoint Video Bench leaderboard</a>               1    2% ▇
 <a name="visual-rapid-camera"></a><a href="https://huggingface.co/datasets/Rapidata/camera-movement/blob/7e12622bf6a39b07bfead20e2cede1ae056459ea/README.md#overall-ranking-elo-on-the-movement-leaderboard">Rapidata/camera-movement published data…</a>        1    1% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 77.1
+weighted average                                   = 76.5
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/world-model-physics published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-physics.txt)) · Rapidata/relative-camera-movement-human-preference-900k published dataset-card rankings ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/image-to-video-realism published dataset-card rankings ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Datapoint Video Bench leaderboard ([CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/camera-movement published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-camera.txt))</sub>

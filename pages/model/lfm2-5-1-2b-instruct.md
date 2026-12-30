@@ -6,7 +6,7 @@
 
 Liquid AI · released 2026-01 · 1.17B params · lfm1.0
 
-**score 44.0** ±1.6 · #524 of 772 · from 10 benchmark results across 2 sources
+**score 44.0** ±1.6 · #523 of 772 · from 10 benchmark results across 2 sources
 
 Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=set) comparison set only.
 
@@ -17,7 +17,7 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 <pre>
 task            vs the others          rank  counts  tests
 agent tasks     ▁▁▄●▆▆▅▃▅▂▁▁   #288 of 341*    3.0%      1
-chat &amp; writing  ▁▁▁▄▅▄▆●▆█▇▁   #183 of 417*     10%      1
+chat &amp; writing  ▁▁▁▄▅▄▆●▆▇▇▁   #184 of 418*     10%      1
 math            ▁▂▃●▇▄█▅▂▁▁▁    #354 of 467     46%      3
 </pre>
 
@@ -32,7 +32,7 @@ test             result  vs the others in its run  difficulty        counts  why
 
 </details>
 
-<details><summary>chat &amp; writing · #183 of 417 · 10% of its score</summary>
+<details><summary>chat &amp; writing · #184 of 418 · 10% of its score</summary>
 
 Beats [MiniMax-M2](minimax-m2.md), [MiniCPM5 2B](minicpm5-2b.md), [Granite 4.2 30B](granite-4-2-30b.md) here, though they rank higher overall.
 
@@ -64,7 +64,7 @@ test                                result  vs the others in its run   difficult
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">MMLU-Pro (maker)</a>                     44.4%  █···█·██·●██ beats 4/6     medium · avg 54%     11%  at its level
 <a href="https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking/blob/f313478934a7612d22991f752959d7a1a8756fec/README.md">IFBench (aggregation unspecified)…</a>   47.3%  ▄·█·█······● beats 6/6     medium · avg 43%    8.9%  at its level
 <a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval HellaSwag (English), tes…</a>   32.5%  ▃·▁▁●▁▂▅█▇▄▁ beats 15/100  medium · avg 68%    5.2%  sharp · at its level · noisy
-<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   61.2%  ▁▁▁▁▁▁▁●▄█▄▃ beats 31/146  easy · avg 83%      4.2%  at its level · noisy
+<a href="https://github.com/EuroEval/leaderboards/blob/1a77f1d2f8ba1ba05ab73287fb090d76bf41b2e0/leaderboards/english_all.csv">EuroEval Life in the UK (English …</a>   61.2%  ▁▁▁▁▁▁▁●▄█▄▃ beats 31/146  easy · avg 83%      4.1%  at its level · noisy
 </pre>
 
 </details>

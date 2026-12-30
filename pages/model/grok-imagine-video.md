@@ -6,7 +6,7 @@
 
 xAI · released 2026-01 · proprietary
 
-**score 66.4** ±1.5 · #20 of 96 · from 6 benchmark results across 4 sources
+**score 65.8** ±1.4 · #21 of 96 · from 6 benchmark results across 4 sources
 
 ## What it's good at
 
@@ -15,17 +15,15 @@ xAI · released 2026-01 · proprietary
 <pre>
 task            vs the others        rank  counts  tests
 text to video   ▅▃▅▃▅█▂●▁▃▃▁   #16 of 72*     47%      1
-image to video  ▁▂·▃█▆▃▆●▃▆▁    #16 of 53     43%      4
-video editing   ▄·●▄·▄·▄██▄▄   #10 of 11*    9.0%      1
+image to video  ▁▂·▄█▆▄▅●▄▆▁    #16 of 53     43%      4
+video editing   ▄·●▄·▄·▄██▄▄   #10 of 11*    9.2%      1
 </pre>
 
 <details><summary>text to video · #16 of 72 · 47% of its score</summary>
 
-Trails [Veo 3.1 Fast](veo-3-1-fast.md) here, though they rank lower overall.
-
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1340.2  ▂▂▃█▅·●▂▄▄▂▁ beats 27/46  avg 1162       47%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1340.2  ▂▂▃█▅·●▂▄▄▂▂ beats 27/47  avg 1167       47%  typical
 </pre>
 
 </details>
@@ -36,21 +34,21 @@ Beats [HappyHorse 1.1](happyhorse-1-1.md), [Veo 3.1](veo-3-1.md), [Kling 3.0 Pro
 
 <pre>
 test                                result  vs the others in its run  difficulty      counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1406.5  ▁▁▁▄▇▄▇▃●█▅▁ beats 29/44  avg 1205           28%  typical
-<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1118.0  ▂··▂▂▆█●▂▂▆▄ beats 10/19  avg 781            11%  sharp
-<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   51.7%  █·▄····▄···● beats 5/5    hard · avg 29%    2.3%  blunt · at its level
-<a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-pr…</a>   34.8%  ██···█··█·█● beats 5/5    hard · avg 25%    1.9%  blunt · at its level
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>                1406.5  ▁▁▁▄▇▄▇▃●█▅▂ beats 29/45  avg 1209           28%  typical
+<a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata physics realism (I2V, wi…</a>  1118.0  ▂··▂▂▆█●▂▂▆▄ beats 10/19  avg 788            11%  sharp
+<a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World causal-intervention…</a>   51.7%  █·▄····▄···● beats 5/5    hard · avg 29%    2.2%  blunt · at its level
+<a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified (I2V, best-pr…</a>   34.8%  ██···█··█·█● beats 5/5    hard · avg 26%    1.9%  blunt · at its level
 </pre>
 
 </details>
 
-<details><summary>video editing · #10 of 11 · 9.0% of its score</summary>
+<details><summary>video editing · #10 of 11 · 9.2% of its score</summary>
 
 Trails [Kling O3 Pro](kling-o3-pro.md) here, though they rank lower overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1247.6  █·●▄·▄·█▄██▄ beats 2/12   avg 1134      9.0%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1247.6  █·●▄·▄·█▄███ beats 2/13   avg 1138      9.2%  typical
 </pre>
 
 </details>
@@ -61,12 +59,12 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                                    results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   83% ▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>                     3   84% ▇▇▇▇▇▇▇▇▇▇
 <a name="visual-rapid-physics"></a><a href="https://huggingface.co/datasets/Rapidata/world-model-physics/blob/cf0e0724866405b3b7fb8faae3e59b9f7569138b/README.md#rankings">Rapidata/world-model-physics published …</a>        1   11% ▇
 <a name="visual-whatif-world-ccby"></a><a href="https://arxiv.org/html/2605.27589v1#S4.T2">What-If World: A Causal Benchmark for G…</a>        1    2% ▇
 <a name="visual-physics-verified"></a><a href="https://arxiv.org/html/2606.18943v1#A5.T4">Physics-IQ Verified</a>                             1    2% ▇
 prior: pull toward the middle                        1% ▇
-weighted average                                   = 66.4
+weighted average                                   = 65.8
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Rapidata/world-model-physics published dataset-card rankings ([CC-BY-4.0](../../licenses/visual-rapid-physics.txt)) · What-If World: A Causal Benchmark for General World Models in Embodied Scenarios ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) · Physics-IQ Verified ([CC-BY-4.0](../../licenses/visual-physics-verified.txt))</sub>

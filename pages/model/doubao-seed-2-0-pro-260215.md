@@ -85,8 +85,8 @@ test                          result  vs the others in its run    difficulty    
 <a href="https://epoch.ai/data/benchmark_data.zip#gpqa_diamond.csv">GPQA Diamond</a>                   88.2%  ▁▁▁▁▂▃▅▄▄●█▃ beats 168/242  hard · avg 40%           26%  sharp · several runs
 <a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Chess Puzzles (Epoch)</a>          20.0%  █▁▁▁▂●▃▆▂▁▁▁ beats 80/180   very hard · avg 5.7%     17%  sharp · noisy
 <a href="https://seed.bytedance.com/en/seed2">Humanity's Last Exam (maker)</a>   32.4%  ▁▁▁▄▆▇▅●▆▂▂▁ beats 89/122   very hard · avg 5.2%    5.7%  at its level · small run
-<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              39.4%  ▁▃▂▂▆●▄▄▄·▁▁ beats 47/114   very hard · avg 6.6%    4.9%  at its level · noisy
-<a href="https://seed.bytedance.com/en/seed2">MultiChallenge (maker)</a>         68.3%  ▁·▁·▂▄▇▃▆▃█● beats 37/39    hard · avg 34%          3.1%  at its level · small run
+<a href="https://epoch.ai/data/benchmark_data.zip#simpleqa_verified.csv">SimpleQA Verified</a>              39.4%  ▁▃▂▂▆●▄▄▄·▁▁ beats 47/114   very hard · avg 6.5%    4.9%  at its level · noisy
+<a href="https://seed.bytedance.com/en/seed2">MultiChallenge (maker)</a>         68.3%  ▁·▁·▂▄▇▃▆▃█● beats 37/39    hard · avg 34%          3.0%  at its level · small run
 <a href="https://seed.bytedance.com/en/seed2">SuperGPQA (maker)</a>              68.7%  ▃▁▂▂▄▅▃▆▆▅█● beats 53/55    medium · avg 38%        2.9%  at its level · small run
 </pre>
 
@@ -99,7 +99,7 @@ Each result implies a score on its own, after adjusting for how hard that test i
 <pre>
 source                                    results  share of the score
 <a name="first-party-bytedance-seed-scores"></a><a href="https://seed.bytedance.com/en/seed2">ByteDance Seed model page (submitted / …</a>       11   58% ▇▇▇▇▇▇▇
-<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        4   41% ▇▇▇▇▇
+<a name="epoch-internal"></a><a href="https://epoch.ai/data/benchmark_data.zip#chess_puzzles.csv">Epoch AI</a>                                        4   42% ▇▇▇▇▇
 prior: pull toward the middle                        1% ▇
 weighted average                                   = 68.9
 </pre>

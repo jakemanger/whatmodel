@@ -6,7 +6,7 @@
 
 ElevenLabs · released 2026-01 · proprietary
 
-**score 65.4** ±1.4 · #15 of 174 · from 21 benchmark results across 15 sources
+**score 65.4** ±1.4 · #14 of 175 · from 21 benchmark results across 15 sources
 
 Score within the [Open ASR English short-form WER (March 2026)](https://whatmodel.sh/stt?set=open-asr-wer&score=set) comparison set only.
 
@@ -35,8 +35,8 @@ Beats [Cohere Transcribe 2](cohere-transcribe-2-0.md), [Universal-3.5 Pro](assem
 
 <pre>
 test                                result  vs the others in its run  difficulty  counts  why
-<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             2.7%  ▂··▂▃▂█▃█▂▁● beats 29/29  avg 8.2%       24%  typical
-<a href="https://arxiv.org/html/2609.35645v1">CoSE-E enterprise code-switching …</a>    3.0%  █··██···█··● beats 4/4    avg 12%       6.0%  typical
+<a href="https://github.com/huggingface/open_asr_leaderboard/blob/090df1224774bb3c152b57ed3f99898e679222e5/scripts/data/multilingual.csv">Open ASR multilingual WER</a>             2.7%  ▂··▂▃▂█▃█▂▁● beats 29/29  avg 8.2%       23%  typical
+<a href="https://arxiv.org/html/2609.35645v1">CoSE-E enterprise code-switching …</a>    3.0%  █··██···█··● beats 4/4    avg 12%       6.2%  typical
 <a href="https://arxiv.org/html/2609.32082v1">mu-bench voice-agent caller utter…</a>   17.3%  █·····●····▄ beats 2/3    avg 37%       2.8%  typical
 <a href="https://arxiv.org/html/2609.36920v1">Iberian ASR benchmark · 7-languag…</a>    6.5%  █▃▃··▅▃▃··▃● beats 10/10  avg 35%       1.0%  noisy
 </pre>
@@ -55,10 +55,10 @@ test                                result  vs the others in its run  difficulty
 <a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 7 Arabic dialec…</a>   41.1%  █··█·██··●·█ beats 4/5    avg 74%           3.9%  typical
 <a href="https://huggingface.co/datasets/RyeAI/danish-asr-leaderboard/blob/344e5a7047d9b5f3b1c8248050ae5e1dba186f43/data/results.parquet">Danish ASR Leaderboard · mean WER…</a>   13.3%  ▁▁···▂▁▃█▂▃● beats 21/21  avg 31%           3.7%  blunt
 <a href="https://arxiv.org/html/2608.28916v2">VoiceCodeBench · batch WER (300 E…</a>    6.9%  ▄·▄·●·▄█···▄ beats 2/6    avg 12%           3.6%  typical
-<a href="https://github.com/argmaxinc/OpenBench/blob/e13108070b9693f2646e4a3e22e4b2d0130d779f/BENCHMARKS.md">Argmax OpenBench · earnings22-key…</a>   10.5%  █··········● beats 2/2    avg 27%           3.3%  small run
+<a href="https://github.com/argmaxinc/OpenBench/blob/e13108070b9693f2646e4a3e22e4b2d0130d779f/BENCHMARKS.md">Argmax OpenBench · earnings22-key…</a>   10.5%  █··········● beats 2/2    avg 26%           3.3%  small run
 <a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 12 English doma…</a>   16.2%  ▄·······●·█▄ beats 1/4    avg 26%           3.2%  typical
 <a href="https://arxiv.org/pdf/2605.19069v3">Perle code-switching benchmark · …</a>   13.2%  █··········● beats 2/2    avg 51%           3.2%  small run
-<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    3.9%  ▃····▃···▅●█ beats 4/7    avg 7.4%          3.0%  typical
+<a href="https://huggingface.co/datasets/koedesk/stt-bench/blob/c97de119c0511900d559bde5024c2fdc31be0b2c/scores.json">koedesk FLEURS first-200 · 9-lang…</a>    3.9%  ▃····▃···▅●█ beats 4/7    avg 7.4%          3.1%  typical
 <a href="https://arxiv.org/html/2608.24916v1">BOTNOI report · FLEURS Thai CER</a>       6.2%  █··█·······● beats 2/2    avg 16%           3.0%  small run
 <a href="https://arxiv.org/html/2606.28884v1">GigaSpeechBench · 6 English accen…</a>   21.9%  ▄······●··▄█ beats 1/4    avg 33%           2.7%  typical
 <a href="https://arxiv.org/html/2608.24916v1">BOTNOI Thai telephony · CER</a>          19.7%  █·······●··█ beats 1/2    avg 48%           2.6%  small run

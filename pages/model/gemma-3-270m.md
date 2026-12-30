@@ -16,10 +16,10 @@ Score within the [LMArena (text)](https://whatmodel.sh/?set=lmarena-text&score=s
 
 <pre>
 task            vs the others          rank  counts  tests
-chat &amp; writing  ▁▁▁▄●▄▆█▆█▇▁   #362 of 417*     44%      1
+chat &amp; writing  ▁▁▁▄●▄▆█▆▇▇▁   #363 of 418*     44%      1
 </pre>
 
-<details><summary>chat &amp; writing · #362 of 417 · 44% of its score</summary>
+<details><summary>chat &amp; writing · #363 of 418 · 44% of its score</summary>
 
 Beats [Code Llama 70B Instruct](codellama-70b-instruct.md), [Gemma 4 E2B](gemma-4-e2b.md), [QwQ-32B-Preview](qwq-32b-preview.md) here, though they rank higher overall.
 

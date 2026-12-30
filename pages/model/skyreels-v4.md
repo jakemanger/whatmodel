@@ -6,48 +6,48 @@
 
 Skywork AI · released 2026-02 · proprietary
 
-**score 74.9** ±1.6 · comparison only: no current run option verified · from 3 benchmark results across 1 source
+**score 74.3** ±1.6 · comparison only: no current run option verified · from 3 benchmark results across 1 source
 
 ## What it's good at
 
 <sub>● marks SkyReels V4 among every model on that task or test, worst to best.</sub>
 
 <pre>
-task            vs the others        rank  counts  tests
-text to video   ▆▅▆▆▆█▂▄▂●▃▁   #11 of 99*     55%      1
-image to video  ▁▁▁▃█▄▃▃▃●▃▁   #10 of 78*     33%      1
-video editing   █·▄▄·▄·●▄██▄    #7 of 13*     11%      1
+task            vs the others         rank  counts  tests
+text to video   ▆▅▆▆▆█▂▄▂●▃▁   #13 of 100*     55%      1
+image to video  ▁▁▁▃█▄▃▃▃●▃▁    #10 of 79*     33%      1
+video editing   █·▄▄·▄·●▄███     #8 of 14*     11%      1
 </pre>
 
-<details><summary>text to video · #11 of 99 · 55% of its score</summary>
+<details><summary>text to video · #13 of 100 · 55% of its score</summary>
 
 Beats [MiniMax H3](minimax-h3.md), [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall. Trails [FLUX 3 Video](flux-3-video.md) here, though they rank lower overall.
 
 <pre>
 test           result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1457.3  ▂▂▃█▅·▅▂●▄▂▁ beats 36/46  avg 1162       55%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena video</a>  1457.3  ▂▂▃█▅·▅▂●▄▂▂ beats 36/47  avg 1167       55%  typical
 </pre>
 
 </details>
 
-<details><summary>image to video · #10 of 78 · 33% of its score</summary>
+<details><summary>image to video · #10 of 79 · 33% of its score</summary>
 
-Beats [Wan 3.0](wan-3-0.md), [Grok Imagine Video 1.5](grok-imagine-video-1-5.md), [HappyHorse 1.1](happyhorse-1-1.md) here, though they rank higher overall. Trails [FLUX 3 Video](flux-3-video.md) here, though they rank lower overall.
+Beats [Wan 3.0](wan-3-0.md), [HappyHorse 1.1](happyhorse-1-1.md), [Grok Imagine Video 1.5](grok-imagine-video-1-5.md) here, though they rank higher overall.
 
 <pre>
 test                  result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1478.4  ▁▁▁▄▇▄▇▃▃●▅▁ beats 36/44  avg 1205       33%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/image_to_video/latest-00000-of-00001.parquet">Arena image-to-video</a>  1478.4  ▁▁▁▄▇▄▇▃▃●▅▂ beats 36/45  avg 1209       33%  typical
 </pre>
 
 </details>
 
-<details><summary>video editing · #7 of 13 · 11% of its score</summary>
+<details><summary>video editing · #8 of 14 · 11% of its score</summary>
 
 Beats [Dreamina Seedance 2.0](seedance-2-0.md) here, though they rank higher overall.
 
 <pre>
 test              result  vs the others in its run  difficulty  counts  why
-<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1362.2  █·▄▄·▄·●▄██▄ beats 6/12   avg 1134       11%  typical
+<a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/video_edit/latest-00000-of-00001.parquet">Arena video edit</a>  1362.2  █·▄▄·▄·●▄███ beats 6/13   avg 1138       11%  typical
 </pre>
 
 </details>
@@ -58,9 +58,9 @@ Each result implies a score on its own, after adjusting for how hard that test i
 
 <pre>
 source                         results  share of the score
-<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/70449207fc59b03d3f41b4ad976e4f849596d83f/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
+<a name="lmarena-dataset"></a><a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset/blob/f75317c18490a8c9b37ec514b6812d2223fb4f00/text_to_video/latest-00000-of-00001.parquet">LMArena leaderboard dataset</a>          3   99% ▇▇▇▇▇▇▇▇▇▇▇▇
 prior: pull toward the middle             1% ▇
-weighted average                        = 74.9
+weighted average                        = 74.3
 </pre>
 
 <sub>Licences: LMArena leaderboard dataset ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))</sub>
