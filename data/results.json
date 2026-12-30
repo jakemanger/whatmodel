@@ -575925,5 +575925,133 @@
     "date": "2026-12-10",
     "note": "Google blog 'Gemini Transcribe 1' (2026-12-10), FLEURS table image ('Lower is better'), column 'Gemini Transcribe Live 1 (Streaming) WER/CER', row 'zh-CN (Mandarin) (CER)' = 7.01 (CER %). Methodology link on the table: deepmind.google/models/evals-methodology/gemini-transcribe-1 (Google ran the evals against its default APIs); text normalisation and FLEURS split not stated. Read by hand from the table image.",
     "source_id": "first-party-google-scores"
+  },
+  {
+    "model": "oruk-fourier-2b",
+    "bench": "librispeech-test-clean-wer",
+    "score": 0.014,
+    "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "by": "lab",
+    "date": "2026-11-25",
+    "mode": "3-beam",
+    "note": "Oruk's own run of Fourier 2B on LibriSpeech (clean), test split: 1.40% WER, divided by 100. BF16 weights at 8c2a887, H200, the published 3-beam generation config, standard jiwer scoring (merge_compounds=False). The card's lower figure with merged compounds is not used.",
+    "source_id": "first-party-oruk-scores"
+  },
+  {
+    "model": "oruk-fourier-2b",
+    "bench": "librispeech-test-other-wer",
+    "score": 0.026,
+    "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "by": "lab",
+    "date": "2026-11-25",
+    "mode": "3-beam",
+    "note": "Oruk's own run of Fourier 2B on LibriSpeech (other), test split: 2.60% WER, divided by 100. BF16 weights at 8c2a887, H200, the published 3-beam generation config, standard jiwer scoring (merge_compounds=False). The card's lower figure with merged compounds is not used.",
+    "source_id": "first-party-oruk-scores"
+  },
+  {
+    "model": "oruk-fourier-2b",
+    "bench": "tedlium-wer",
+    "score": 0.0233,
+    "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "by": "lab",
+    "date": "2026-11-25",
+    "mode": "3-beam",
+    "note": "Oruk's own run of Fourier 2B on TED-LIUM 3, test split: 2.33% WER, divided by 100. BF16 weights at 8c2a887, H200, the published 3-beam generation config, standard jiwer scoring (merge_compounds=False). The card's lower figure with merged compounds is not used.",
+    "source_id": "first-party-oruk-scores"
+  },
+  {
+    "model": "oruk-fourier-2b",
+    "bench": "ami-wer",
+    "score": 0.0799,
+    "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "by": "lab",
+    "date": "2026-11-25",
+    "mode": "3-beam",
+    "note": "Oruk's own run of Fourier 2B on AMI (v1), test split: 7.99% WER, divided by 100. BF16 weights at 8c2a887, H200, the published 3-beam generation config, standard jiwer scoring (merge_compounds=False). The card's lower figure with merged compounds is not used.",
+    "source_id": "first-party-oruk-scores"
+  },
+  {
+    "model": "oruk-fourier-2b",
+    "bench": "gigaspeech-wer",
+    "score": 0.0714,
+    "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "by": "lab",
+    "date": "2026-11-25",
+    "mode": "3-beam",
+    "note": "Oruk's own run of Fourier 2B on GigaSpeech (v1), test split: 7.14% WER, divided by 100. BF16 weights at 8c2a887, H200, the published 3-beam generation config, standard jiwer scoring (merge_compounds=False). The card's lower figure with merged compounds is not used.",
+    "source_id": "first-party-oruk-scores"
+  },
+  {
+    "model": "oruk-fourier-2b",
+    "bench": "earnings22-wer",
+    "score": 0.0891,
+    "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "by": "lab",
+    "date": "2026-11-25",
+    "mode": "3-beam",
+    "note": "Oruk's own run of Fourier 2B on Earnings-22 (v1), test split: 8.91% WER, divided by 100. BF16 weights at 8c2a887, H200, the published 3-beam generation config, standard jiwer scoring (merge_compounds=False). The card's lower figure with merged compounds is not used.",
+    "source_id": "first-party-oruk-scores"
+  },
+  {
+    "model": "oruk-fourier-2b",
+    "bench": "voxpopuli-en-wer",
+    "score": 0.0729,
+    "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "by": "lab",
+    "date": "2026-11-25",
+    "mode": "3-beam",
+    "note": "Oruk's own run of Fourier 2B on VoxPopuli EN (v1), test split: 7.29% WER, divided by 100. BF16 weights at 8c2a887, H200, the published 3-beam generation config, standard jiwer scoring (merge_compounds=False). The card's lower figure with merged compounds is not used.",
+    "source_id": "first-party-oruk-scores"
+  },
+  {
+    "model": "oruk-fourier-2b",
+    "bench": "fleurs-en-wer",
+    "score": 0.0334,
+    "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "by": "lab",
+    "date": "2026-11-25",
+    "mode": "3-beam",
+    "note": "Oruk's own run of Fourier 2B on FLEURS (en_us), test split: 3.34% WER, divided by 100. BF16 weights at 8c2a887, H200, the published 3-beam generation config, standard jiwer scoring (merge_compounds=False). The card's lower figure with merged compounds is not used.",
+    "source_id": "first-party-oruk-scores"
+  },
+  {
+    "model": "lfm3-1-7b",
+    "bench": "bfcl-v4",
+    "score": 0.7139,
+    "source": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#benchmarks",
+    "by": "lab",
+    "date": "2026-10-27",
+    "note": "Liquid AI LFM3-1.7B model card (LFM Open License v1.0, pinned ac2586a), '### Benchmarks' table, row 'BFCL V4', column 'LFM3 1.7B' = 71.39; divided by 100. Liquid own-model run: 'All models were served with vLLM in BF16 at their full context length'. Greedy decoding, up to 32,768 output tokens. Submitted in issue #27.",
+    "source_id": "card3-liquidai-lfm3-1-7b"
+  },
+  {
+    "model": "gemma-4-e4b",
+    "bench": "bfcl-v4",
+    "score": 0.4825,
+    "source": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#benchmarks",
+    "by": "independent",
+    "date": "2026-10-27",
+    "note": "Liquid AI LFM3-1.7B model card (LFM Open License v1.0, pinned ac2586a), '### Benchmarks' table, row 'BFCL V4', column 'Gemma 4 E4B' = 48.25; divided by 100. Liquid ran the comparison models itself: 'All models were served with vLLM in BF16 at their full context length'. Greedy decoding, up to 32,768 output tokens. Thinking mode not stated. Submitted in issue #30.",
+    "source_id": "card3-liquidai-lfm3-1-7b"
+  },
+  {
+    "model": "lfm3-1-7b",
+    "bench": "livecodebench-pro-2025q2",
+    "score": 0.3174,
+    "source": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#benchmarks",
+    "by": "lab",
+    "date": "2026-10-27",
+    "note": "Liquid AI LFM3-1.7B model card (LFM Open License v1.0, pinned ac2586a), '### Benchmarks' table, row 'LiveCodeBench Pro 25Q2', column 'LFM3 1.7B' = 31.74; divided by 100. Liquid own-model run: 'All models were served with vLLM in BF16 at their full context length'. Temperature 0.6, top_p 0.95, no output cap below the context length. Submitted in issue #29.",
+    "source_id": "card3-liquidai-lfm3-1-7b"
+  },
+  {
+    "model": "gemma-4-e4b",
+    "bench": "livecodebench-pro-2025q2",
+    "score": 0.2994,
+    "source": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#benchmarks",
+    "by": "independent",
+    "date": "2026-10-27",
+    "note": "Liquid AI LFM3-1.7B model card (LFM Open License v1.0, pinned ac2586a), '### Benchmarks' table, row 'LiveCodeBench Pro 25Q2', column 'Gemma 4 E4B' = 29.94; divided by 100. Liquid ran the comparison models itself: 'All models were served with vLLM in BF16 at their full context length'. Temperature 0.6, top_p 0.95, no output cap below the context length. Thinking mode not stated. Submitted in issue #32.",
+    "source_id": "card3-liquidai-lfm3-1-7b"
   }
 ]

@@ -10517,6 +10517,30 @@
     "local": null
   },
   {
+    "id": "speechify-simba-3-5",
+    "name": "Simba 3.5",
+    "provider": "Speechify",
+    "category": "tts",
+    "released": "2026-10",
+    "released_source": "https://speechify.ai/blog/simba-3-5",
+    "open_weights": false,
+    "license": "proprietary",
+    "identity_sources": [
+      "https://speechify.ai/blog/simba-3-5",
+      "https://speechify.ai/models"
+    ],
+    "identity_note": "SpeechifyAI API model id simba-3.5, launched 2026-10-21, 48 languages under one model id. Distinct from Simba 3.2 (speechify-simba-3-2, English) and Simba 3.0 (6 languages).",
+    "api": {
+      "url": "https://speechify.ai/pricing",
+      "provider": "Speechify",
+      "price": 10,
+      "unit": "1M-chars",
+      "price_source": "https://speechify.ai/pricing",
+      "price_note": "USD per 1M characters: SpeechifyAI lists Simba 3.5 at $10 per 1M characters on Scale ($499/month, lowest published rate), $12 on Pro, $15 on Starter. The launch price ended 21 Nov 2026. Product: SpeechifyAI text-to-speech API. API model: simba-3.5. Settings: Scale-plan list rate. Price basis: published list rate. Exclusions: monthly plan fee. Currency: USD. Speechify official API pricing page, observed 2026-12-23."
+    },
+    "local": null
+  },
+  {
     "id": "elevenlabs-v3-conversational",
     "name": "Eleven v3 Conversational",
     "provider": "ElevenLabs",
@@ -55163,6 +55187,46 @@
     ]
   },
   {
+    "id": "oruk-fourier-2b",
+    "name": "Oruk Fourier 2B",
+    "provider": "Oruk AI",
+    "category": "stt",
+    "released": "2026-11",
+    "released_source": "https://huggingface.co/api/models/oruk/oruk-fourier-2b",
+    "open_weights": true,
+    "license": "cc-by-nc-4.0",
+    "params_b": 2.04,
+    "params_b_source": "https://huggingface.co/oruk/oruk-fourier-2b/tree/f6380e78e53e25c29f011548dcb86fee7548e10a",
+    "params_note": "Hugging Face safetensors metadata: 2,038,052,480 parameters, BF16.",
+    "api": {
+      "url": "https://oruk.ai/models/fourier-2b",
+      "provider": "Oruk AI",
+      "price": 0.008,
+      "unit": "audio-minute",
+      "price_source": "https://oruk.ai/models/fourier-2b",
+      "price_note": "USD per audio minute: Oruk lists a prepaid reference rate of $0.0080 per minute with a one-second minimum. Product: Oruk Speech API, hosted preview. API model: oruk-fourier-2b. Price basis: published list rate. Exclusions: subscription allowances and overage. Currency: USD. Oruk official model page, observed 2026-12-23."
+    },
+    "local": {
+      "variants": [
+        {
+          "quant": "q8_0-gguf (transcribe.cpp)",
+          "gb": 2.19,
+          "gb_estimated": true,
+          "gb_source": "https://huggingface.co/oruk/oruk-fourier-2b/tree/f6380e78e53e25c29f011548dcb86fee7548e10a",
+          "cmd": "git clone https://github.com/handy-computer/transcribe.cpp.git && cd transcribe.cpp && cmake -B build && cmake --build build && hf download oruk/oruk-fourier-2b Fourier-2B-Q8_0.gguf --local-dir models/fourier && build/bin/transcribe-cli -m models/fourier/Fourier-2B-Q8_0.gguf -l en audio.wav",
+          "platform": "any",
+          "source": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/examples/handy-gguf/README.md",
+          "note": "Oruk's own Q8_0 file (2,185,030,848 bytes) in transcribe.cpp (MIT, ggml), per Oruk's transcribe.cpp guide. Input must be 16 kHz mono WAV. Needs git, cmake, a C++ compiler and the hf CLI. gb is the file size; runtime memory is higher."
+        }
+      ]
+    },
+    "model_repo": "https://huggingface.co/oruk/oruk-fourier-2b",
+    "identity_note": "oruk/oruk-fourier-2b: English recogniser fine-tuned from Qwen/Qwen3-ASR-1.7B (card front matter base_model). Weights are CC BY-NC 4.0: commercial integration and hosted inference need a separate Oruk licence. Submitted by Oruk in issue #16.",
+    "identity_sources": [
+      "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md"
+    ]
+  },
+  {
     "id": "parakeet-unified-en-0-6b",
     "name": "Parakeet Unified EN 0.6B",
     "provider": "NVIDIA",
@@ -98993,9 +99057,16 @@
     "license": "proprietary",
     "availability": "preview",
     "availability_source": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
-    "api": null,
+    "api": {
+      "url": "https://kling.ai/document-api/pricing/base/video.md",
+      "provider": "Kling AI",
+      "price": 0.246,
+      "unit": "video-second",
+      "price_source": "https://kling.ai/document-api/pricing/base/video.md",
+      "price_note": "USD per second of generated video, Kling 4.5 Preview, 1080p, no input video: 1.57 units ($0.246)/s. No 720p tier is offered, so the 720p convention of other Kling rows cannot be followed; 480p draft $0.066/s, and turning a draft into 1080p is billed again at $0.246/s. API model: kling-4.5-preview. Currency: USD. Kling AI official API pricing page, observed 2026-12-30."
+    },
     "local": null,
-    "identity_note": "Kling AI blog, Dec 14, 2026: 'Kling 4.5 Preview is here! Now open to subscribers, with API access for select enterprise customers and developers, plus MCP and CLI support.' Up to 45 seconds per generation; 480p Draft Mode, 1080p output. No public API model id or price yet.",
+    "identity_note": "Kling AI blog, Dec 14, 2026: 'Kling 4.5 Preview is here! Now open to subscribers, with API access for select enterprise customers and developers, plus MCP and CLI support.' Up to 45 seconds per generation; 480p Draft Mode, 1080p output. Kling API update 12/15/2026: 'Kling 4.5 Preview API Beta Launch', text-to-video, image-to-video and draft-to-video paths /…/kling-4.5-preview. API price prompted by issue #49.",
     "identity_sources": [
       "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
     ]

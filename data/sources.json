@@ -21903,5 +21903,57 @@
       "huggingface.co/internlm/Sage-NCP-Preview-9B-Agent/blob/95298e17918412fa16e9fcd45cfb0b8c74e3ca01/README.md",
       "huggingface.co/internlm/Sage-NCP-Preview-9B-Blender/blob/d410d8c2afd75270f40832f1106a164ecc90b246/README.md"
     ]
+  },
+  {
+    "id": "first-party-oruk",
+    "name": "Oruk official pricing and model documentation",
+    "kind": "first-party",
+    "match": [
+      "oruk.ai/models/fourier-2b"
+    ],
+    "exact": true,
+    "license": "Factual list price (not licensed content)",
+    "terms_url": "https://oruk.ai/models/fourier-2b",
+    "verdict": "allowed",
+    "checked": "2026-12-23",
+    "icon": "oruk.ai",
+    "attribution": "Oruk official model page, observed 2026-12-23",
+    "quote": "Owner policy 2026-09-25: the vendor's own published list price/context limit for its own service, recorded manually as a fact with link and observation date; no page text or compilation reproduced; not scraped."
+  },
+  {
+    "id": "first-party-oruk-scores",
+    "name": "Oruk vendor-reported WER for Fourier 2B (model card)",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md"
+    ],
+    "exact": true,
+    "license": "Factual vendor-reported score (not licensed content)",
+    "terms_url": "https://huggingface.co/oruk/oruk-fourier-2b/blob/f6380e78e53e25c29f011548dcb86fee7548e10a/README.md",
+    "verdict": "allowed",
+    "checked": "2026-12-23",
+    "icon": "huggingface.co",
+    "attribution": "Oruk, oruk-fourier-2b model card at f6380e7. Individual WER figures for Oruk's own model recorded by hand, percent/100. Lab-reported. No endorsement.",
+    "scope": "Oruk's own BF16 runs of Fourier 2B only. The base-model comparison column is not used.",
+    "quote": "Owner rule (b), approved 2026-10-07 (UPDATING.md 'Vendor-reported scores'): a vendor's own published score for its own model, recorded by hand, one figure at a time, with the exact page URL, date and printed settings. Never other makers' rows; removed if the vendor objects."
+  },
+  {
+    "id": "card3-liquidai-lfm3-1-7b",
+    "name": "LiquidAI/LFM3-1.7B model card",
+    "kind": "first-party",
+    "match": [
+      "huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md#benchmarks"
+    ],
+    "exact": true,
+    "license": "LFM Open License v1.0",
+    "license_url": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/LICENSE",
+    "terms_url": "https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/LICENSE",
+    "quote": "Same licence and treatment as the ledger's card3-liquidai-lfm2-5-2-6b: the card front matter (license: other, license_name: lfm1.0, license_link: LICENSE) links the LFM Open License v1.0, which covers documentation and grants reproduction, adaptation, display and distribution subject to its terms (Section 5 commercial revenue / Legal Entity conditions apply to recipients).",
+    "conditions": "LFM Open License v1.0 includes commercial revenue and Legal Entity conditions. Downstream users must assess their own eligibility; this compilation does not remove these restrictions.",
+    "attribution": "Liquid AI. LiquidAI/LFM3-1.7B model card. Source: https://huggingface.co/LiquidAI/LFM3-1.7B/blob/ac2586a34f1a1c03329dbdcdefabd8b6478ddaa7/README.md. Licensed under LFM Open License v1.0. Modified for whatmodel.sh: selected cells, percentages to fractions. No endorsement.",
+    "scope": "'### Benchmarks' table: LFM3 1.7B and Gemma 4 E4B columns for BFCL V4 and LiveCodeBench Pro 25Q2, submitted in issues #27, #29, #30 and #32. AA-LCR and AA-Omniscience rows excluded: Artificial Analysis benchmarks, and the card does not state the AA-LCR version (1.0 and 1.1 scores are not comparable).",
+    "verdict": "allowed",
+    "checked": "2026-12-23",
+    "icon": "huggingface.co"
   }
 ]
